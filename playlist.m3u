@@ -1,9 +1,9 @@
 #EXTM3U
 #EXTM3U
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030544/1796191970890461_UEL_MD6_Hapoel-Beer-Sheva-FC-vs-Juventus_live_landscape_thumb.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", Hapoel Beer-Sheva FC vs Juventus - 10 Dec 2026 [ENG] - UEFA Europa League 2026-27
-https://sonyeventsglobal.akamaized.net/hls/live/2120303/Footlive1012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796968742~acl=/*~id=76928346839874228740497146725693~hmac=75f513c8b173644f84e630efaf1c8cb56a293c933a783fc59393c5d0c6505983
+https://sonyeventsglobal.akamaized.net/hls/live/2120303/Footlive1012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796969352~acl=/*~id=63693901908316574065848032062215~hmac=31f2475b30b6b6b9a06302043cf5d6ec932275eb206c222fe2616425fe89b144
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030544/1796192399581461_UEL_MD6_Jagiellonia-Bialystok-vs-Crystal-Palace-FC_live_landscape_thumb.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", Jagiellonia Białystok vs Crystal Palace FC - 10 Dec 2026 [ENG] - UEFA Europa League 2026-27
-https://sonyeventsglobal.akamaized.net/hls/live/2120304/Footlive1012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796968742~acl=/*~id=76928346839874228740497146725693~hmac=75f513c8b173644f84e630efaf1c8cb56a293c933a783fc59393c5d0c6505983
+https://sonyeventsglobal.akamaized.net/hls/live/2120304/Footlive1012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796969352~acl=/*~id=63693901908316574065848032062215~hmac=31f2475b30b6b6b9a06302043cf5d6ec932275eb206c222fe2616425fe89b144
 #EXTINF:-1 tvg-id="4250655" tvg-name="Bangladesh Vs South Africa" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Cricket_FC-Web123.png" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Bangladesh Vs South Africa
 https://in-mc-vod.fancode.com/mumbai/4250655_english_hls_d0870eb8d191286_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 tvg-id="4251073" tvg-name="Gulf Giants Vs Dubai Capitals" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251073_53162_DC_GG_FC-APP.jpg" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Gulf Giants Vs Dubai Capitals
@@ -70,24 +70,12 @@ https://2nd.sm-monirul.top/@sm_iptv_bd/exp.php?id=20999&sm=.m3u8
 https://2nd.sm-monirul.top/@sm_iptv_bd/exp.php?id=20998&sm=.m3u8
 #EXTINF:-1 tvg-id="20997" tvg-name="Ararat-Armenia vs NEC" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796838818540x302.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Ararat-Armenia vs NEC
 https://2nd.sm-monirul.top/@sm_iptv_bd/exp.php?id=20997&sm=.m3u8
-#EXTINF:-1 tvg-id="amzn1.dv.gti.9ffd6322-958d-4da3-ad30-66a0fa77614c" tvg-name="Kon Honaar Crorepati" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.9ffd6322-958d-4da3-ad30-66a0fa77614c/1/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Kon Honaar Crorepati
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=f3392061b444ae28fb6340b9f0d34cb0:48c8f227b1f190eac4741374b62e6da4
-https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/tgi4lw0rp7/out/v1/898cbaffa3654e0d935b570fb16d9028/cenc.mpd
-#EXTINF:-1 tvg-id="amzn1.dv.gti.d0a5847c-f091-483b-a6f3-2b01ba772723" tvg-name="Kaun Banega Crorepati" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.d0a5847c-f091-483b-a6f3-2b01ba772723/1/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Kaun Banega Crorepati
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=114c222a5a71201c3cfa289460798e60:a1333eaff3f68c87558af71ee0828b10
-https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/wldze0inls/out/v1/d3091ca0146d49879f259690977a7abc/cenc.mpd
 #EXTINF:-1 tvg-id="amzn1.dv.gti.f6aa86b0-c7ac-439a-8873-e944e7eda5b8" tvg-name="Kairat vs. Universitatea Craiova" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.f6aa86b0-c7ac-439a-8873-e944e7eda5b8/2/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Kairat vs. Universitatea Craiova
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=aaeef9cda5868a50f155a6f77da1f5b4:902d1b0cb79e57bdb44113614bf5dd3e
-https://a96aivottlinear-a.akamaihd.net/OTTB/fra-nitro/live/clients/dash/enc/k6auh2bfh3/out/v1/935ce11625bc4ca0b732c613d7f78da5/cenc.mpd
+https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/k6auh2bfh3/out/v1/935ce11625bc4ca0b732c613d7f78da5/cenc.mpd
 #EXTINF:-1 tvg-id="amzn1.dv.gti.13cbe5a9-89db-4c4e-a82b-4e05f7da078a" tvg-name="Alkmaar vs. Sturm Graz" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.13cbe5a9-89db-4c4e-a82b-4e05f7da078a/3/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Alkmaar vs. Sturm Graz
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -129,7 +117,7 @@ https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=aa8474f7544ec917f2e2186102c7ca3b:2e2b751509f0d099c8e6cd5dbe68bb87
-https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/j5uhev8xnc/out/v1/478fd622f1ce42d3a6abd5e2c3af287a/cenc.mpd
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/j5uhev8xnc/out/v1/478fd622f1ce42d3a6abd5e2c3af287a/cenc.mpd
 #EXTINF:-1 tvg-id="amzn1.dv.gti.8f9df97f-ce3c-4697-9790-f1e012ba63f8" tvg-name="Marseille vs. Celta Vigo" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.8f9df97f-ce3c-4697-9790-f1e012ba63f8/3/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Marseille vs. Celta Vigo
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -141,7 +129,7 @@ https://ABKWPI7AAAAAAAAMEPXWLN7KS2EHI.ta-enf.bia-cf.live.pv-cdn.net/$T$2D3RhEOhA
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=44573708c8598009365ee8b1efa82a8f:b2115cadbfde7241a623bd18bb61fab4
-https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/qilln6cuh8/out/v1/d6755abb350f48c58c97547fcbe04484/cenc.mpd
+https://a96aivottlinear-a.akamaihd.net/OTTB/fra-nitro/live/clients/dash/enc/qilln6cuh8/out/v1/d6755abb350f48c58c97547fcbe04484/cenc.mpd
 #EXTINF:-1 tvg-id="amzn1.dv.gti.95b6d69b-6514-4926-8c7b-c5745b31efab" tvg-name="Lincoln Red Imps vs. Midtjylland" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.95b6d69b-6514-4926-8c7b-c5745b31efab/3/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Lincoln Red Imps vs. Midtjylland
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -429,6 +417,8 @@ https://pixeldrain.dev/api/file/Yz2oyVPy?download
 https://pub-35244532857443728bcd0ba8811fde5e.r2.dev/kifhle/%28FilmyFly.CA%29%20Aadarsha%20Kutumbam%20House%20No%2047%20-%20AK47%20%282026%29%20%28Hindi%20%2B%20Telugu%29%20Dual%20Audio%20UnCut%20South%20Movie%20HD%20720p%20ESub.mkv?expired=H6b1ac16b661b37.34231399c305c0a623403d33&userid=2247753118616&vaid=6b1ac16b661dc5.99687743
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6127.png"  group-title="🎬 new 4k",Dark S01 (2017) (Hindi HQ + English) Dual Audio Completed Web Series HEVC ESub [🔥 Episode -08]
 https://pixeldrain.dev/api/file/jt7wryrn?download
+#EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6159.png"  group-title="🎬 new 4k",Bouma (2026) (Hindi + Malayalam) Dual Audio UnCut South Movie HD ESub [720p]
+https://pixeldrain.dev/api/file/ssUBKHAY?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6158.png"  group-title="🎬 new 4k",Sahan (2026) Bollywood Hindi Movie HD ESub
 https://pixeldrain.dev/api/file/gWuW2dgz?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6157.png"  group-title="🎬 new 4k",In a Holidaze (2026) (Hindi + English) Dual Audio Hollywood Movie HD ESub
@@ -534,7 +524,7 @@ https://pixeldrain.dev/api/file/pRsgT2H5?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6085.png"  group-title="🎬 new 4k",Haiku (2026) (Hindi + Tamil) Dual Audio UnCut South Movie HD ESub [720p]
 https://pixeldrain.dev/api/file/xaSHjtFW?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6083.png"  group-title="🎬 new 4k",Drones (2026) (Hindi + Tamil) Dual Audio UnCut South Movie HD ESub [720p]
-https://pub-35244532857443728bcd0ba8811fde5e.r2.dev/0zb3zy/%28FilmyFly.CA%29%20Drones%20%282026%29%20%28Hindi%20%2B%20Tamil%29%20Dual%20Audio%20UnCut%20South%20Movie%20HD%20720p%20ESub.mkv?expired=H6b1ae628cc2180.28901471b399ee202e16fdc6&userid=6639998777759&vaid=6b1ae628cc2319.41588350
+https://pub-35244532857443728bcd0ba8811fde5e.r2.dev/0zb3zy/%28FilmyFly.CA%29%20Drones%20%282026%29%20%28Hindi%20%2B%20Tamil%29%20Dual%20Audio%20UnCut%20South%20Movie%20HD%20720p%20ESub.mkv?expired=H6b1aea01d651b5.222601564ff51af917069fa8&userid=6392399903918&vaid=6b1aea01d652b2.20221031
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6089.png"  group-title="🎬 new 4k",Perfect Liars (Perfectos Mentirosos) (2026) (Hindi + English) Dual Audio Hollywood Movie HD ESub [720p]
 https://pixeldrain.dev/api/file/4H2uSoNy?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6084.png"  group-title="🎬 new 4k",418 (2026) (Hindi + Telugu) Dual Audio UnCut South Movie HD ESub [720p]
@@ -556,7 +546,7 @@ https://pixeldrain.dev/api/file/z2UyUuFd?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6078.png"  group-title="🎬 new 4k",Kiku Chiranjeevi (2026) (Hindi + Telugu) Dual Audio UnCut South Movie HD ESub
 https://pixeldrain.dev/api/file/kFcw1iUx?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6077.png?dl1"  group-title="🎬 new 4k",Premada Oorali (2026) (Hindi + Kannada) Dual Audio UnCut South Movie HD ESub [720p]
-https://pub-35244532857443728bcd0ba8811fde5e.r2.dev/xd2a3f/%28FilmyFly.CA%29%20Premada%20Oorali%20%282026%29%20%28Hindi%20%2B%20Kannada%29%20Dual%20Audio%20UnCut%20South%20Movie%20HD%20720p%20ESub.mkv?expired=H6b1ae6429a5b00.5219672190338cd050742a43&userid=9527197471707&vaid=6b1ae6429a60e1.37375131
+https://pub-35244532857443728bcd0ba8811fde5e.r2.dev/xd2a3f/%28FilmyFly.CA%29%20Premada%20Oorali%20%282026%29%20%28Hindi%20%2B%20Kannada%29%20Dual%20Audio%20UnCut%20South%20Movie%20HD%20720p%20ESub.mkv?expired=H6b1aea035130e5.490290825b54ff32c6946926&userid=7707312448918&vaid=6b1aea035133e5.78464349
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6088.png"  group-title="🎬 new 4k",Marrow (2026) (Hindi + English) Dual Audio Hollywood Movie HD ESub
 https://pixeldrain.dev/api/file/rJCVbe3g?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5750.png"  group-title="🎬 new 4k",Raakaasa (2026) (Hindi + Telugu) Dual Audio UnCut South Movie HD ESub [720p]
@@ -1071,8 +1061,6 @@ https://pixeldrain.dev/api/file/hD2AnbF7?download
 https://pixeldrain.dev/api/file/qkZsXjKa?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5571.png"  group-title="🎬 new 4k",Our Sticky Love S01 (2026) (Hindi + English) Dual Audio Completed Web Series HEVC ESub
 https://pixeldrain.dev/api/file/GTdgpPKy?download
-#EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6159.png"  group-title="🎬 new 4k",Bouma (2026) (Hindi + Malayalam) Dual Audio UnCut South Movie HD ESub [720p]
-https://pixeldrain.dev/api/file/ssUBKHAY?download
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030753/1796653348551650_AC26_womens_U19_india_vs_indonesia_dated_landscape_thumb.jpg" group-title="✨Upcoming Events✨", Upcoming India vs Indonesia DP World Women's U Cup 2026 | 19 Asia
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030819/1796778648145133_UEL26_Milan_vs_Sunderland_tonight_landscape_thumb.jpg" group-title="✨Upcoming Events✨", Upcoming - Matchday 6 - UEFA Europa League 2026-27 | 10 Dec Upcoming
