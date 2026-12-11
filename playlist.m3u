@@ -36,20 +36,18 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xggmfctqgb/out/v1
 https://live-emt-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWIimAWpwcmltZXZpZGVvBBprL_MlBhprHCylA2ZmYXN0bHkCeChmaWQ6MDFhMjY2MGUtNjZhMS03MDY4LWExM2ItMDQyODdkZTAwNGM4GQE4oQWhAngzL2liMWpzajh4ZDIvb3V0L3YxL2U4NWE4MjYyNjIwYzQ4YTBiN2M0YjE4NWE1M2MyOGU1WCDXbOkFthoRWkjqpQdMBWB4nsOZX6UAG1i7a-fZcRo7rg/CMH/c637e40a93cd4368ae24c85f12da7687/v1/dash/159325541587/imdb_ottera_amzn1_dv_live_csid_610ccc26-479b-4d79-8c18-5ac0e6ceff38_us-east-1_cmh_dash_h264_none_stereo/startover/clients/dash/manipulated-manifest-iad-prod/enc/ib1jsj8xd2/out/v1/e85a8262620c48a0b7c4b185a53c28e5/c55b63da-9b15-48a7-84bb-460d180d4739-cenc.mpd?aws.sessionId=be0d5b5f-5bba-49b5-94f3-26489aed4c3e
 #EXTINF:-1 tvg-id="21091" tvg-name="Zouad vs Diani" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796641922540x302.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Zouad vs Diani
 https://2nd.sm-monirul.top/@sm_iptv_bd/exp.php?id=21091&sm=.m3u8
+#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://assets.dishhomego.com.np/f_webp,q_85,w_250/dhome/posters/44c5d57c-c3bd-4ea6-a367-52c4388e5287.jpg",Live-FC Bayern Mnchen vs. 1. FC Nrnberg-Women&#039;s Bundesliga Soccer
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=https://raw.githubusercontent.com/Prtstream820894/Prt-live/refs/heads/main/key.json
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest.type=mpd
+https://ottlive.dishhome.com.np/protected/jATOzZkB0RDJ74Ryniuo/dash/manifest.mpd
 #EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPmrDTFULS06Piyyf6jVUULReD8DPSFDL52Spf3yNH6RBmW__2rRv1lB0y&s=10",Live-PFL MENA 12-PFL MENA 12
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest.type=mpd
 https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd
-#EXTINF:-1 tvg-name="Sony Sports 3 Hindi" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/24_274.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Live-Indian Softball Cricket League-Indian Softball Cricket League
-https://dishmt.slivcdn.com/hls/live/2020592/TEN3SD/master.m3u8?hdnea=exp=1797049435~acl=/*~id=43265279360328121924677089287404~hmac=9ef3ef19fb30a00bb5bd5e6839fa62111bfbab5ab3423967879b5354c384817b
-#EXTINF:-1 tvg-name="Sony Sports 1" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/20_262.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Live-Prime Volleyball League-Prime Volleyball League
-https://dishmt.slivcdn.com/hls/live/2011739/TEN1SD/master.m3u8?hdnea=exp=1797049435~acl=/*~id=43265279360328121924677089287404~hmac=9ef3ef19fb30a00bb5bd5e6839fa62111bfbab5ab3423967879b5354c384817b
-#EXTINF:-1 tvg-name="Sony Sports 4 Tamil" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/38_275.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Live-Prime Volleyball League-Prime Volleyball League
-https://dishmt.slivcdn.com/hls/live/2020437/ten4sd/master.m3u8?hdnea=exp=1797049435~acl=/*~id=43265279360328121924677089287404~hmac=9ef3ef19fb30a00bb5bd5e6839fa62111bfbab5ab3423967879b5354c384817b
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/cricket.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Sharjah Warriors – MI Emirates
-https://prtstream-sports-channel.poonamchouhan076.workers.dev/?m9symdzo9rjw6s53gzw6/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Dubai – Besiktas
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?yr168x1669ki24l83nci/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Cayirova – Petkim Spor
@@ -59,25 +57,23 @@ https://prtstream-sports-channel.poonamchouhan076.workers.dev/?a2o9t5kdpz7v2accl
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Pro Tour, Itapema
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?ld19z5yedu6dyxmc21xn/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Premier Padel Finals: Barcelona
-https://prtstream-sports-channel.poonamchouhan076.workers.dev/?48kx9c0nfuh3k96om6oi/index.m3u8
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?e2jqp0pia72xrz8osve7/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",ONE Friday Fights 182
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?v6c1153bianb7rwju25q/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/mhl.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Loko – Taifun
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?7c4em45zutg2bq9lnyyd/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/speed.jpeg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",World Cup, Stavanger
-https://prtstream-sports-channel.poonamchouhan076.workers.dev/?5cbb9okssrhmg8q9o4u5/index.m3u8
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?wn6n00t5cy45h4d0zw8k/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",World Cup, Innsbruck
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?0ecq6bo4gk0ihpsvrh27/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/plusliga.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Wroclaw (W) – Bielsko-Biala (W)
-https://prtstream-sports-channel.poonamchouhan076.workers.dev/?n045s6n3x6oo4o915oph/index.m3u8
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?u108a50sno17txgo6yw3/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Wisla Plock – Rakow
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?n6hxh0ccc4671t9zb9ks/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/tr.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Corum – Amed
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?l42o36o78mbzn869qr1h/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",World Cup, Davos
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?xj9lcfgwcvleg448doii/index.m3u8
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",PLER-Budapest – Tatabanya
-https://prtstream-sports-channel.poonamchouhan076.workers.dev/?y6kgcoj0d9rx9klgoovr/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Primorac – Tirreno Adriatico
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?77ondv1cz1cf24xnb40n/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Norway – Latvia
@@ -301,7 +297,7 @@ https://pixeldrain.dev/api/file/u8wDDhZd?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6126.png"  group-title="🎬 new 4k",He Is Psychometric S01 (2019) (Hindi + Korean) Dual Audio Completed Web Series HEVC ESub
 https://pixeldrain.dev/api/file/nbcGxHXY?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6113.png"  group-title="🎬 new 4k",Gunmaaster G9 (2026) Bollywood Hindi Movie PreDvD
-https://pub-35244532857443728bcd0ba8811fde5e.r2.dev/smkjv1/%28FilmyFly.CA%29%20Gunmaaster%20G9%20%282026%29%20Bollywood%20Hindi%20Movie%20PreDvD%201080p.mkv?expired=H6b1bf48ddb6fe1.67991255cdb0879a506efc37&userid=5066616306995&vaid=6b1bf48ddb7196.76715221
+https://pub-35244532857443728bcd0ba8811fde5e.r2.dev/smkjv1/%28FilmyFly.CA%29%20Gunmaaster%20G9%20%282026%29%20Bollywood%20Hindi%20Movie%20PreDvD%201080p.mkv?expired=H6b1c2cf515e340.25700542dc194bb87f26a991&userid=2644447493122&vaid=6b1c2cf515e530.22029213
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6124.png"  group-title="🎬 new 4k",The Narmada Story (2026) Bollywood Hindi Movie HD ESub
 https://pixeldrain.dev/api/file/qTjiywFf?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6123.png"  group-title="🎬 new 4k",Ishaara - A Campus Beats Movie (2026) Bollywood Hindi Movie HD ESub [720p]
@@ -349,7 +345,7 @@ https://pixeldrain.dev/api/file/yrZw57sR?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6097.png"  group-title="🎬 new 4k",Mayookha (2026) (Hindi + Telugu) Dual Audio UnCut South Movie HD ESub
 https://pixeldrain.dev/api/file/hgs79WNX?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6096.png"  group-title="🎬 new 4k",O.M - Operation Mole (2026) South Hindi Dubbed Movie HQCam
-https://pub-35244532857443728bcd0ba8811fde5e.r2.dev/73jpt3/%28FilmyFly.CA%29%20O.M%20-%20Operation%20Mole%20%282026%29%20South%20Hindi%20Dubbed%20Movie%20UHQCam%201080p.mkv?expired=H6b1bf7952816c6.82642825eab238c2f6c2f62c&userid=6204916681869&vaid=6b1bf795281966.91193701
+https://pub-35244532857443728bcd0ba8811fde5e.r2.dev/73jpt3/%28FilmyFly.CA%29%20O.M%20-%20Operation%20Mole%20%282026%29%20South%20Hindi%20Dubbed%20Movie%20UHQCam%201080p.mkv?expired=H6b1c2fe2007e21.67269558264943eef368d4c2&userid=6591528894454&vaid=6b1c2fe2008082.28216891
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6093.png"  group-title="🎬 new 4k",Son Of (2026) (Hindi + Telugu) Dual Audio UnCut South Movie HD ESub [720p]
 https://pub-35244532857443728bcd0ba8811fde5e.r2.dev/n182rk/%28FilmyFly.CA%29%20Son%20Of%20%282026%29%20%28Hindi%20%2B%20Telugu%29%20Dual%20Audio%20UnCut%20South%20Movie%20HD%20720p%20ESub.mkv?expired=H6b1c2bc12c1753.888780001c479bde3d0fd5d8&userid=2775282120826&vaid=6b1c2bc12c1a38.77594784
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6081.png"  group-title="🎬 new 4k",Anbil Avan (2026) (Hindi + Tamil) Dual Audio UnCut South Movie HD ESub [720p]
@@ -435,7 +431,7 @@ https://pixeldrain.dev/api/file/sc9RnwZo?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6049.png"  group-title="🎬 new 4k",Mahendragiri Vaaraahi (2026) (Hindi + Telugu) Dual Audio UnCut South Movie HD ESub [720p]
 https://pixeldrain.dev/api/file/XsBGe43a?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6037.png?dl2"  group-title="🎬 new 4k",Ramayana - Rise of a Legend V2 (2026) Bollywood Hindi Movie HQCam
-https://pub-35244532857443728bcd0ba8811fde5e.r2.dev/tk6dvk/%28FilmyFly.CA%29%20Ramayana%20-%20Rise%20of%20a%20Legend%20V2%20%282026%29%20Bollywood%20Hindi%20Movie%20UHQCam%201080p.mkv?expired=H6b1bf7207342a4.4986667839eac870dc2ad588&userid=2144773439919&vaid=6b1bf720734653.58952835
+https://pub-35244532857443728bcd0ba8811fde5e.r2.dev/tk6dvk/%28FilmyFly.CA%29%20Ramayana%20-%20Rise%20of%20a%20Legend%20V2%20%282026%29%20Bollywood%20Hindi%20Movie%20UHQCam%201080p.mkv?expired=H6b1c2ff3dd4cc0.36116149e6259d22a2d065d9&userid=3734618686804&vaid=6b1c2ff3dd4e51.42907098
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6048.png?dl1"  group-title="🎬 new 4k",Madraskaaran (2025) (Hindi + Tamil) Dual Audio UnCut South Movie HD ESub [720p]
 https://pixeldrain.dev/api/file/jpKmsg4m?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6151.png"  group-title="🎬 new 4k",Ozark S03 (2020) (Hindi + English) Dual Audio Completed Web Series HEVC ESub
@@ -868,8 +864,6 @@ https://pixeldrain.dev/api/file/sZDia8AQ?download
 https://pixeldrain.dev/api/file/xoe9RwrC?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5596.png"  group-title="🎬 new 4k",Vampires Of The Velvet Lounge (2026) (Hindi + English) Dual Audio Hollywood Movie HD ESub [720p]
 https://pixeldrain.dev/api/file/WjtvtgPc?download
-#EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5593.png"  group-title="🎬 new 4k",Oru Durooha Saahacharyathil (2026) (Hindi HQ + Malayalam) Dual Audio UnCut South Movie HD ESub [720p]
-https://pixeldrain.dev/api/file/T9GqF9Ww?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5600.png"  group-title="🎬 new 4k",Our Hero Balthazar (2025) (Hindi + English) Dual Audio Hollywood Movie HD ESub [720p]
 https://pixeldrain.dev/api/file/KsDQvVsr?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5592.png"  group-title="🎬 new 4k",Creation of the Gods II - Demon Force (2025) (Hindi + Chinese) Dual Audio Hollywood Movie HD ESub [720p]
