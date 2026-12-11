@@ -52,22 +52,14 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/vax19ewjes/out/v1
 https://2nd.sm-monirul.top/@sm_iptv_bd/exp.php?id=21091&sm=.m3u8
 #EXTINF:-1 tvg-id="20675" tvg-name="Al Kholood vs Al-Hilal" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796978723540x302.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Al Kholood vs Al-Hilal
 https://2nd.sm-monirul.top/@sm_iptv_bd/exp.php?id=20675&sm=.m3u8
-#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/270/1782998020270-h",Live-Majhi Mumbai vs. Tiigers of Kolkata-Indian Street Premier League
+#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/2523/1783001062523-h",Everton v Liverpool-Premier League Soccer
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=c57bd6cb156c47c1bf86a6c4171d0000:e75d26242c9944aeb91e055d0f29ee4b
+#KODIPROP:inputstream.adaptive.license_key=f718ac1c70414b7ead6ebffa05fa0000:7b3a3cb3eda946de88aa44bbaaa179bb
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest.type=mpd
 #EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)
 #EXTHTTP:{"Cookie":"hdntl=exp=1797076859~acl=%2f*~id=8a1aad05e83337c5a82515e57b88f599~data=hdntl~hmac=929adda8700bf7896554dd8bd3782a1cc6ba20fa6d483c80cd56938a10b9265d","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
-https://livetv.hotstar.com/mp2/gec-india-1540073624/4a56d383d1074f3d908a7f9b7a3321f1/index.mpd
-#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/7266/1783001217266-h",Live-ONE Championship-ONE Championship
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=9bced3f4d794419e99012ad6c1090000:c4c7f22fc71445c28ea15cb3fdb1b3be
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest.type=mpd
-#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)
-#EXTHTTP:{"Cookie":"hdntl=exp=1797076859~acl=%2f*~id=8a1aad05e83337c5a82515e57b88f599~data=hdntl~hmac=929adda8700bf7896554dd8bd3782a1cc6ba20fa6d483c80cd56938a10b9265d","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
-https://livetv.hotstar.com/mp2/gec-india-1540068726/07582d46912e46cbb5f802923a0257d1/index.mpd
+https://livetv.hotstar.com/mp1/gec-india-1540068301/c776132a964441e1b929b2c0451222af/index.mpd
 #EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPmrDTFULS06Piyyf6jVUULReD8DPSFDL52Spf3yNH6RBmW__2rRv1lB0y&s=10",Live-PFL MENA 12-PFL MENA 12
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814
@@ -78,8 +70,6 @@ https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd
 https://dishmt.slivcdn.com/hls/live/2020592/TEN3SD/master.m3u8?hdnea=exp=1797013283~acl=/*~id=18992880261841653992425283184923~hmac=716835b46b47222d1a3af7e2059e54cba1b78313aec8ef3fd8b96c19fbbd6dc1
 #EXTINF:-1 tvg-name="Sony Sports 1" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/20_262.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Live-Prime Volleyball League-Prime Volleyball League
 https://dishmt.slivcdn.com/hls/live/2011739/TEN1SD/master.m3u8?hdnea=exp=1797013283~acl=/*~id=18992880261841653992425283184923~hmac=716835b46b47222d1a3af7e2059e54cba1b78313aec8ef3fd8b96c19fbbd6dc1
-#EXTINF:-1 tvg-name="Sony Sports 2" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/22_261.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",UFC 335 Countdown: Oliveira vs. Lopes-UFC Countdown
-https://dishmt.slivcdn.com/hls/live/2020590/TEN2SD/master.m3u8?hdnea=exp=1797013283~acl=/*~id=18992880261841653992425283184923~hmac=716835b46b47222d1a3af7e2059e54cba1b78313aec8ef3fd8b96c19fbbd6dc1
 #EXTINF:-1 tvg-name="Sony Sports 4 Tamil" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/38_275.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Live-Prime Volleyball League-Prime Volleyball League
 https://dishmt.slivcdn.com/hls/live/2020437/ten4sd/master.m3u8?hdnea=exp=1797013283~acl=/*~id=18992880261841653992425283184923~hmac=716835b46b47222d1a3af7e2059e54cba1b78313aec8ef3fd8b96c19fbbd6dc1
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/cricket.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Sharjah Warriors – MI Emirates
@@ -883,6 +873,8 @@ https://pixeldrain.dev/api/file/6nZE1PpC?download
 https://pixeldrain.dev/api/file/rDWvs8ty?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5635.png"  group-title="🎬 new 4k",Close To Me (2024) (Hindi + Italian) Dual Audio Hollywood Movie HD ESub [720p]
 https://pixeldrain.dev/api/file/1vc9UWQ4?download
+#EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5628.png"  group-title="🎬 new 4k",Batwara 1947 (2026) Bollywood Hindi Movie HQCam [720p]
+https://pixeldrain.dev/api/file/A7FgUhb7?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5634.png"  group-title="🎬 new 4k",Bagha Jatin (2023) (Hindi + Bengali) Dual Audio UnCut Movie HD ESub [720p]
 https://pixeldrain.dev/api/file/dKbTukph?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5615.png"  group-title="🎬 new 4k",Cocktail 2 (2026) Bollywood Hindi Movie HD ESub [720p]
@@ -943,8 +935,6 @@ https://pixeldrain.dev/api/file/xoe9RwrC?download
 https://pixeldrain.dev/api/file/WjtvtgPc?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5593.png"  group-title="🎬 new 4k",Oru Durooha Saahacharyathil (2026) (Hindi HQ + Malayalam) Dual Audio UnCut South Movie HD ESub [720p]
 https://pixeldrain.dev/api/file/T9GqF9Ww?download
-#EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5600.png"  group-title="🎬 new 4k",Our Hero Balthazar (2025) (Hindi + English) Dual Audio Hollywood Movie HD ESub [720p]
-https://pixeldrain.dev/api/file/KsDQvVsr?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5592.png"  group-title="🎬 new 4k",Creation of the Gods II - Demon Force (2025) (Hindi + Chinese) Dual Audio Hollywood Movie HD ESub [720p]
 https://pixeldrain.dev/api/file/gPBh7xen?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5588.png"  group-title="🎬 new 4k",House of the Dragon S03 (2026) (Hindi + English) Dual Audio Completed Web Series HEVC ESub
@@ -987,9 +977,9 @@ https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_6
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Australia-vs-New-Zealand-Test-Series-Web-psd.png" group-title="✨Upcoming Events✨", Australia vs New Zealand (New Zealand tour of Australia, 2026-27) | 07:50:00 AM 09-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251267_53175_REN_SCO_fc-web_1796900346476.jpg" group-title="✨Upcoming Events✨", Melbourne Renegades vs Perth Scorchers (Big Bash League, 2026/27) | 03:20:00 PM 12-12-
-https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250989_53025_ITT_AAS_FC-Web_1795077036189.png" group-title="✨Upcoming Events✨", Al-Ittihad vs Al-Ahli Saudi FC (Roshn Saudi League 2026-2027) | 11:00:00 PM 11-12-
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251267_53175_REN_SCO_fc-web_1796900346476.jpg" group-title="✨Upcoming Events✨", Melbourne Renegades vs Perth Scorchers (Big Bash League, 2026/27) | 03:20:00 PM 12-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4247723_53004_ELC_SEV_FC-Web.png" group-title="✨Upcoming Events✨", Elche CF vs Sevilla FC (LALIGA 2026-27) | 01:30:00 AM 12-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
@@ -1003,7 +993,7 @@ https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_6
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251097_53163_MUT_MAT_fc-web.jpg" group-title="✨Upcoming Events✨", Muscat Thunderers vs Majees Titans (Oman D20 2026) | 11:30:00 AM 12-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_cricket-old.jpg" group-title="✨Upcoming Events✨", TBC vs TBC (Gelephu Men's T20I Series 2026) | 01:00:00 PM 12-12-
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251317_53177_BHU_NEP-A_fc-web.jpg" group-title="✨Upcoming Events✨", Bhutan vs Nepal A (Gelephu Men's T20I Series 2026) | 01:00:00 PM 12-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/FIH_PRO_league_Men_2026_FC-WEB.jpg" group-title="✨Upcoming Events✨", Great Britain vs France (FIH Pro League Men's Season 8 2026) | 03:30:00 AM 12-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
@@ -1013,11 +1003,11 @@ https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_6
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251098_53163_IAI_YSG_fc-web.jpg" group-title="✨Upcoming Events✨", IAS Invincibles vs Yalla Shabab Giants (Oman D20 2026) | 04:00:00 PM 12-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png" group-title="✨Upcoming Events✨", Mumbai Xtreme vs Delhi Legends (Super T10 League 2026) | 05:00:00 PM 12-12-
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250776_53038_EVE-W_ARS-W_fc-web.jpg" group-title="✨Upcoming Events✨", Everton Women vs Arsenal Women (Barclays Women's Super League 2026-27) | 12:30:00 AM 12-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250777_53038_TOT-W_CHL-W_fc-web.jpg" group-title="✨Upcoming Events✨", Tottenham Hotspur Women vs Charlton Athletic F.C Women (Barclays Women's Super League 2026-27) | 12:30:00 AM 12-12-
-https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png" group-title="✨Upcoming Events✨", Mumbai Xtreme vs Delhi Legends (Super T10 League 2026) | 05:00:00 PM 12-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250027_52993_STK_WBA_fc-web.jpg" group-title="✨Upcoming Events✨", Stoke City F.C. vs West Bromwich Albion F.C. (EFL Championship 2026-27) | 06:00:00 PM 12-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
@@ -1033,9 +1023,9 @@ https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_6
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250778_53038_CHE-W_LCL_fc-web.jpg" group-title="✨Upcoming Events✨", Chelsea F.C. Women vs London City Lionesses (Barclays Women's Super League 2026-27) | 06:15:00 PM 12-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_Football-old-copy.jpg" group-title="✨Upcoming Events✨", Almería vs Albacete (LALIGA Hypermotion 2026-27) | 01:00:00 AM 12-12-
-https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_Kabaddi-old-copy.jpg" group-title="✨Upcoming Events✨", Amdavad Heritage Heroes vs Jamnagar Warriors (Gujarat Kabaddi League 2026) | 07:00:00 PM 12-12-
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_Football-old-copy.jpg" group-title="✨Upcoming Events✨", Almería vs Albacete (LALIGA Hypermotion 2026-27) | 01:00:00 AM 12-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4247727_53004_MAG_BAR_FC-Web.png" group-title="✨Upcoming Events✨", Malaga vs FC Barcelona (LALIGA 2026-27) | 11:00:00 PM 12-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
@@ -5951,30 +5941,6 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/DD_SATHEE_7_MOB/WDVLive/index.mpd
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.5 (Linux;Android 15) ExoPlayerLib/2.11.6
 #EXTHTTP:{"Cookie":"__hdnea__=st=1768956686~exp=1869043086~acl=/*~hmac="}
 https://jiotvmblive.cdn.jio.com/bpk-tv/DD_SATHEE_8_MOB/WDVLive/index.mpd
-#EXTINF:-1 tvg-logo="https://dazngroup.com/wp-content/uploads/2024/09/dazn.svg", DAZN  FAST
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=8bcec6b31cc9edcb6768ab26548e22c3:e3c5b07328894c33734a4de6ae55a87f
-https://ac-003.live.p7s1video.net/63f8995e/t_003/dazn-fast-hd/cenc-default.mpd
-#EXTINF:-1,DAZN 1
-#http://znty.dyndns.org:5010/hls/eleven1.m3u8
-#EXTINF:-1,DAZN 2
-#http://znty.dyndns.org:5010/hls/eleven2.m3u8
-#EXTINF:-1,DAZN 3
-#http://znty.dyndns.org:5010/hls/eleven3.m3u8
-#EXTINF:-1,DAZN 4
-#http://znty.dyndns.org:5010/hls/eleven4.m3u8
-#EXTINF:-1,DAZN 5
-#http://znty.dyndns.org:5010/hls/eleven5.m3u8
-#EXTINF:-1 tvg-id="ssc1" tvg-name="Ssc1" tvg-logo="https://play-lh.googleusercontent.com/XArH4ACYcOE1JYadHLRdHEERLBSh3ZQwZuf_NfWWeEilFDTqawTrN1ab25y7gPRMglVb5Ma8X1bH7OLppqebtQ=w480-h960-rw" group-title="Elahmad",MBC sports 1
-https://shahid-sports-1-enc.edgenextcdn.net/out/v1/0169cfa282614ebe97ef0201da87bb04/index.mpd?|drmScheme=clearkey&drmLicense=ab081a704aad41829b1123b09b6ecafd:dd51609092fff15e68b91debf5d591f9
-#EXTINF:-1 tvg-id="ssc2" tvg-name="Ssc2" tvg-logo="https://play-lh.googleusercontent.com/XArH4ACYcOE1JYadHLRdHEERLBSh3ZQwZuf_NfWWeEilFDTqawTrN1ab25y7gPRMglVb5Ma8X1bH7OLppqebtQ=w480-h960-rw" group-title="Elahmad",MBC sports 1
-https://shahid-sports-2-enc.edgenextcdn.net/out/v1/589aa6b16ce942388695b5b214f4ae93/index.mpd?|drmScheme=clearkey&drmLicense=50a7f3afc00a40b38face4db639d0e4c:ad7000691326064706281a700b7d6714
-#EXTINF:-1 tvg-id="ssc3" tvg-name="Ssc3" tvg-logo="https://play-lh.googleusercontent.com/XArH4ACYcOE1JYadHLRdHEERLBSh3ZQwZuf_NfWWeEilFDTqawTrN1ab25y7gPRMglVb5Ma8X1bH7OLppqebtQ=w480-h960-rw" group-title="Elahmad",MBC sports 1
-https://shahid-sports-3-enc.edgenextcdn.net/out/v1/2658c96bbfa54f339e357fe36361587e/index.mpd?|drmScheme=clearkey&drmLicense=2b6f6b340aa8467785e4e82f9320fb5a:8889701d704078c4d910ed1409413d9b
-#EXTINF:-1 tvg-id="ssc4" tvg-name="Ssc4" tvg-logo="https://play-lh.googleusercontent.com/XArH4ACYcOE1JYadHLRdHEERLBSh3ZQwZuf_NfWWeEilFDTqawTrN1ab25y7gPRMglVb5Ma8X1bH7OLppqebtQ=w480-h960-rw" group-title="Elahmad",MBC sports 1
-https://shahid-sports-4-enc.edgenextcdn.net/out/v1/f813ab47644d4c41a99285513f6c7409/index.mpd?|drmScheme=clearkey&drmLicense=6477160076644679af1028534f03f67e:1267f99705113a62c7782c4d5281a7eb
-#EXTINF:-1 tvg-id="ssc_5" tvg-name="Ssc 5" tvg-logo="https://play-lh.googleusercontent.com/XArH4ACYcOE1JYadHLRdHEERLBSh3ZQwZuf_NfWWeEilFDTqawTrN1ab25y7gPRMglVb5Ma8X1bH7OLppqebtQ=w480-h960-rw" group-title="Elahmad",MBC sports 1
-https://shahid-sports-5-enc.edgenextcdn.net/out/v1/ae00715d1c2c4432852b44a254c04a3d/index.mpd?|drmScheme=clearkey&drmLicense=e2df3c205b674360bc6f364ba1090e70:93da2c77bc812bc05a6e20ad8d35ea78
 #EXTINF:-1 tvg-logo="https://ingfree.website/ib/gIHD4Gc8f4.jpg" group-title="✨ Hot series ✨",Call Me (2026) Season 1 Episode 5 (9RedMovies Original)
 https://speedostream1.com/embed-vlq0w9kqfq8w.html
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BZjJmYThjMDAtNDIzMy00NjRjLTllMGMtZmFiN2E1ZWZmYjE3XkEyXkFqcGc@._V1_FMjpg_UY480_.jpg" group-title="✨ Hot series ✨",Berang (2026) Season 1 Episode 2 (VooVi Originals)
