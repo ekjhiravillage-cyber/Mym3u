@@ -55,14 +55,6 @@ https://2nd.sm-monirul.top/@sm_iptv_bd/exp.php?id=20676&sm=.m3u8
 https://2nd.sm-monirul.top/@sm_iptv_bd/exp.php?id=20661&sm=.m3u8
 #EXTINF:-1 tvg-id="20757" tvg-name="Elche vs Sevilla" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796982252540x302.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Elche vs Sevilla
 https://2nd.sm-monirul.top/@sm_iptv_bd/exp.php?id=20757&sm=.m3u8
-#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/2523/1783001062523-h",Newcastle United v Liverpool-Premier League: Match Highlights
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=f718ac1c70414b7ead6ebffa05fa0000:7b3a3cb3eda946de88aa44bbaaa179bb
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest.type=mpd
-#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)
-#EXTHTTP:{"Cookie":"hdntl=exp=1797076859~acl=%2f*~id=8a1aad05e83337c5a82515e57b88f599~data=hdntl~hmac=929adda8700bf7896554dd8bd3782a1cc6ba20fa6d483c80cd56938a10b9265d","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
-https://livetv.hotstar.com/mp1/gec-india-1540068301/c776132a964441e1b929b2c0451222af/index.mpd
 #EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://assets.dishhomego.com.np/f_webp,q_85,w_250/dhome/posters/44c5d57c-c3bd-4ea6-a367-52c4388e5287.jpg",Live-FC Bayern Mnchen vs. 1. FC Nrnberg-Women&#039;s Bundesliga Soccer
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://raw.githubusercontent.com/Prtstream820894/Prt-live/refs/heads/main/key.json
