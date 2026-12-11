@@ -11,6 +11,8 @@ https://in-mc-vod.fancode.com/mumbai/4250989_english_hls_d44da7051e15287_1ta-di_
 #EXTVLCOPT:http-referrer=https://fancode.com/
 #EXTHTTP:{"user-agent":"ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1","referer":"https://fancode.com/"}
 https://in-mc-flive.fancode.com/mumbai/4247723_english_dash_33374_1drmta-di_h264/index.mpd
+#EXTINF:-1 tvg-id="4250026" tvg-name="Bolton Wanderers Vs Wrexham A.f.c." tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250026_52993_BOL_WRX_fc-web.jpg" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Bolton Wanderers Vs Wrexham A.f.c.
+https://in-mc-vod.fancode.com/mumbai/4250026_english_hls_8351ea40f729936_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 tvg-id="4250776" tvg-name="Everton Women Vs Arsenal Women" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250776_53038_EVE-W_ARS-W_fc-app.jpg" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Everton Women Vs Arsenal Women
 https://in-mc-vod.fancode.com/mumbai/4250776_english_hls_68eac4991115835_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 tvg-id="4250777" tvg-name="Tottenham Hotspur Women Vs Charlton Athletic F.c Women" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250777_53038_TOT-W_CHL-W_fc-app.jpg" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Tottenham Hotspur Women Vs Charlton Athletic F.c Women
@@ -6114,12 +6116,10 @@ https://prod-linear-media.toffeelive.com/cdn/live/movie_bangla/playlist.m3u8?edg
 https://prod-linear-media.toffeelive.com/cdn/live/euro_sports_hd/playlist.m3u8?edge-cache-token=Expires=1797021025~Starts=1797017425~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMWY1YzdmNDItZWJkMi00ZmUwLWJlYWItNWM5ZTIzMDc3ZmI1In0~Signature=_t2YHTdVLd6nefm8zbUD-m3d0MwV9HnuOt80XLVtYxUs_-DHLNPYtamIHVQB9WTMpr_f94gCd9CjUYeD5TAiBA
 #EXTINF:-1 tvg-id="-Xz3PJwBcqxnFHJBDAlE" tvg-name="Mohona TV" tvg-logo="https://assets-prod.services.toffeelive.com/-Xz3PJwBcqxnFHJBDAlE/posters/fecea361-8b60-4aeb-a530-6e27eee8178a.png" group-title="🇧🇩BD User",Mohona TV
 https://prod-linear-media.toffeelive.com/cdn/live/mohona_tv/playlist.m3u8?edge-cache-token=Expires=1797021025~Starts=1797017425~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMWY1YzdmNDItZWJkMi00ZmUwLWJlYWItNWM5ZTIzMDc3ZmI1In0~Signature=_t2YHTdVLd6nefm8zbUD-m3d0MwV9HnuOt80XLVtYxUs_-DHLNPYtamIHVQB9WTMpr_f94gCd9CjUYeD5TAiBA
-#EXTINF:-1 tvg-id="tapmad-20676" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796978791540x302.jpg" group-title="🇧🇩BD User",Al-Ittihad vs Al-Ahli - MATCHDAY 15 - Saudi Pro League 2026/27
-https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
 #EXTINF:-1 tvg-id="tapmad-20661" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796809240540x302.jpg" group-title="🇧🇩BD User",Auxerre vs Toulouse - MATCHDAY 14 - French Ligue 1 2026/27
 https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
 #EXTINF:-1 tvg-id="tapmad-20757" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796982252540x302.jpg" group-title="🇧🇩BD User",Elche vs Sevilla - MATCHDAY 16 - LaLiga 2026/27
-https://vodintlv2.in-maa-1.linodeobjects.com/LALIGA2026/LaligaPromo/master.m3u8
+https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8
 #EXTINF:-1 tvg-id="019de785-3984-7c6c-b734-30d6bb22b3b8" tvg-name="Ananda TV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_fb867854a7203c153946b83ab4e972e6_playmist_ananda_tv_400x400.jpg" group-title="🇧🇩BD User",Ananda TV
 https://tvsen6.aynaott.com/LeUAsthsyhhsrerytik/index.m3u8
 #EXTINF:-1 tvg-id="019de785-396e-7c75-b530-cb197f010279" tvg-name="Asian TV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_a5ac9561e182c07073e46bc30b3c8cab_playmist_asian_tv.png" group-title="🇧🇩BD User",Asian TV
