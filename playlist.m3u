@@ -6,6 +6,8 @@ https://sonyeventsglobal.akamaized.net/hls/live/2018457/Criclive1112/ENG/std_lrh
 https://in-mc-vod.fancode.com/mumbai/4250959_english_hls_beed0e211610989_2ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 tvg-id="4251327" tvg-name="Maldives Vs Nepal A" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251326_53177_MDV_NEP-A_fc-web.jpg" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Maldives Vs Nepal A
 https://in-mc-vod.fancode.com/mumbai/4251327_english_hls_d8184f4ff573669_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#EXTINF:-1 tvg-id="4251563" tvg-name="Mumbai Xtreme Vs Chennai Kings" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Mumbai Xtreme Vs Chennai Kings
+https://in-mc-vod.fancode.com/mumbai/4251563_english_hls_ac4917406819146_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 tvg-id="4251341" tvg-name="Court 1" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/HSBC-BWF-Web.png" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Court 1
 https://in-mc-vod.fancode.com/mumbai/4251341_english_hls_4fd7dee48637484_2ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 tvg-id="4251342" tvg-name="Court 2" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/HSBC-BWF-Web.png" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Court 2
@@ -943,8 +945,6 @@ https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_6
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030573/1796309256084722_womens_u19_Asia_cup_landscape_thumbnail.jpg" group-title="✨Upcoming Events✨", Upcoming DP World Women's U Cup 2026 | 19 Asia
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030577/1796315713018837_AsiaCup27_promo_landscape_thumb.jpg" group-title="✨Upcoming Events✨", Upcoming - DP World Asia Cup 2027 | 11 Dec Upcoming
-https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png" group-title="✨Upcoming Events✨", Mumbai Xtreme vs Chennai Kings (Super T10 League 2026) | 11:00:00 AM 11-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251322_53177_BHU_THA_fc-web.jpg" group-title="✨Upcoming Events✨", Bhutan vs Thailand (Gelephu Men's T20I Series 2026) | 01:00:00 PM 11-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
