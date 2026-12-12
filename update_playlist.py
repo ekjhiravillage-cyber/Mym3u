@@ -7,6 +7,7 @@ SOURCE_URL = "https://prtstream.vercel.app/api/prt"
 OUTPUT_FILE = Path("playlist.m3u")
 MAX_RETRIES = 3
 RETRY_DELAY_SECONDS = 5
+REQUEST_TIMEOUT_SECONDS = 90
 
 
 def fetch_playlist(url: str) -> str:
@@ -15,13 +16,14 @@ def fetch_playlist(url: str) -> str:
         headers={
             "User-Agent": "Mozilla/5.0 (PRTStream-M3U-Updater)",
             "Accept": "*/*",
+            "Connection": "close",
         },
     )
 
     last_error = None
     for attempt in range(1, MAX_RETRIES + 1):
         try:
-            with urllib.request.urlopen(req, timeout=30) as response:
+            with urllib.request.urlopen(req, timeout=REQUEST_TIMEOUT_SECONDS) as response:
                 raw_bytes = response.read()
             return raw_bytes.decode("utf-8", errors="replace")
         except urllib.error.HTTPError as err:
@@ -32,9 +34,9 @@ def fetch_playlist(url: str) -> str:
                     time.sleep(RETRY_DELAY_SECONDS * attempt)
                 continue
             raise
-        except urllib.error.URLError as err:
+        except (urllib.error.URLError, TimeoutError) as err:
             last_error = err
-            print(f"Attempt {attempt}/{MAX_RETRIES}: Network error - {err.reason}")
+            print(f"Attempt {attempt}/{MAX_RETRIES}: Timeout/Network error - {err}")
             if attempt < MAX_RETRIES:
                 time.sleep(RETRY_DELAY_SECONDS * attempt)
             continue
@@ -57,7 +59,6 @@ def main() -> None:
     try:
         source_text = fetch_playlist(SOURCE_URL)
     except RuntimeError as err:
-        # Agar source API 500 error de rahi hai to purani playlist bachayein aur job ko cleanly skip karein
         print(f"Warning: {err}. Purani playlist barkarar rakhi gayi.")
         return
 
