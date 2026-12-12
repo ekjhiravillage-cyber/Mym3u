@@ -9,9 +9,11 @@
 #EXTHTTP:{"Cookie":"hdntl=exp=1797120068~acl=%2f*~id=a39d449d4c7d8f91e269581ba67d296f~data=hdntl~hmac=14246840b97216b14aed64e46625ca1e428aa74c790270b2cb80692e29c48f8a","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
 https://livetv.hotstar.com/mp1/gec-india-1540068295/5a4eb3ac6e424eef8a30962d2232f80f/index.mpd
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030972/1796984968433919_AWCU19_12Dec_Bangladesh_vs_Sri_Lanka_live_landscape_thumb.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", Bangladesh vs Sri Lanka - 12 Dec 2026 [ENG] - DP World Women's U19 Asia Cup 2026
-https://sonyeventsglobal.akamaized.net/hls/live/2120306/criclive1212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797110009~acl=/*~id=19355361879546056382520127988964~hmac=160cf1091aeefd589dd84a0792aecbc8af1ade586a8df0956c5ec962b517d24e
+https://sonyeventsglobal.akamaized.net/hls/live/2120306/criclive1212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797110616~acl=/*~id=55287640035489121259890533417965~hmac=3715d8fb802566fb729127a10d79fddd9f0a053c8082255e4d52fef76bcb143b
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030438/1796117684421905_DP-World_27_AfrAsia-Bank-Mauritius-Open_Day3_landscape_thumb.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", AfrAsia Bank Mauritius Open - Day 3 - 12 Dec 2026 [ENG] - DP World Tour
-https://sonyeventsglobal.akamaized.net/hls/live/2120304/Golf_Afr1212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797110009~acl=/*~id=19355361879546056382520127988964~hmac=160cf1091aeefd589dd84a0792aecbc8af1ade586a8df0956c5ec962b517d24e
+https://sonyeventsglobal.akamaized.net/hls/live/2120304/Golf_Afr1212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797110616~acl=/*~id=55287640035489121259890533417965~hmac=3715d8fb802566fb729127a10d79fddd9f0a053c8082255e4d52fef76bcb143b
+#EXTINF:-1 tvg-id="4251267" tvg-name="Melbourne Renegades Vs Perth Scorchers" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251267_53175_REN_SCO_fc-app.jpg" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Melbourne Renegades Vs Perth Scorchers
+https://in-mc-vod.fancode.com/mumbai/4251267_english_hls_9113376dfa57121_7ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 tvg-id="4251097" tvg-name="Muscat Thunderers Vs Majees Titans" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251097_53163_MUT_MAT_fc-App.jpg" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Muscat Thunderers Vs Majees Titans
 https://in-mc-vod.fancode.com/mumbai/4251097_english_hls_8fa820b77185874_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 tvg-id="4251329" tvg-name="Bhutan Vs Nepal A" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251317_53177_BHU_NEP-A_fc-web.jpg" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Bhutan Vs Nepal A
@@ -395,7 +397,7 @@ https://pixeldrain.dev/api/file/hgs79WNX?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6096.png"  group-title="🎬 new 4k",O.M - Operation Mole (2026) South Hindi Dubbed Movie HQCam [720p]
 https://pixeldrain.dev/api/file/pVySHsxF?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6093.png"  group-title="🎬 new 4k",Son Of (2026) (Hindi + Telugu) Dual Audio UnCut South Movie HD ESub [720p]
-https://pub-35244532857443728bcd0ba8811fde5e.r2.dev/n182rk/%28FilmyFly.CA%29%20Son%20Of%20%282026%29%20%28Hindi%20%2B%20Telugu%29%20Dual%20Audio%20UnCut%20South%20Movie%20HD%20720p%20ESub.mkv?expired=H6b1cd6de5eeb59.9924957081daa5490decfe95&userid=4385270297267&vaid=6b1cd6de5eecf9.44305868
+https://pub-35244532857443728bcd0ba8811fde5e.r2.dev/n182rk/%28FilmyFly.CA%29%20Son%20Of%20%282026%29%20%28Hindi%20%2B%20Telugu%29%20Dual%20Audio%20UnCut%20South%20Movie%20HD%20720p%20ESub.mkv?expired=H6b1d0fa604ae92.94207484c728618703d1a15e&userid=3852312855685&vaid=6b1d0fa604b3a6.28681186
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6081.png"  group-title="🎬 new 4k",Anbil Avan (2026) (Hindi + Tamil) Dual Audio UnCut South Movie HD ESub [720p]
 https://pixeldrain.dev/api/file/rBFfd8Em?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6086.png"  group-title="🎬 new 4k",Teen Tigada S01 (2026) Hindi Completed Web Series HEVC ESub
@@ -6812,6 +6814,8 @@ https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc0642156
 https://tencent-cdn.tapmad.com/v1/01a145b15ce115fc600b1e3e9683db/01a145b24db11ea557841e1612cf4c/main.m3u8
 #EXTINF:-1 tvg-id="tapmad-20388" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17969791421020x576.jpg" group-title="🇧🇩BD User", Fakirerpool Young Mens Club vs Abahani Ltd. Dhaka - Round 8 - Bangladesh Football League 2026/27
 https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8
+#EXTINF:-1 tvg-id="tapmad-20815" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17962182901020x576.jpg" group-title="🇧🇩BD User", Melbourne Renegades vs Perth Scorchers - Group Stage - Big Bash League 2026/27
+https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
 #EXTINF:-1 tvg-id="B0HLPZMRSV" tvg-name="New Zealand tour of Australia 2026-27 - 1st Test - Australia vs New Zealand" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.3b137f3f-e396-47d0-80e9-de6d99869333/8/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="🇧🇩BD User",New Zealand tour of Australia 2026-27 - 1st Test - Australia vs New Zealand
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
