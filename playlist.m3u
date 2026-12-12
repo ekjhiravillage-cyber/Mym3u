@@ -9,22 +9,13 @@
 #EXTHTTP:{"Cookie":"hdntl=exp=1797120068~acl=%2f*~id=a39d449d4c7d8f91e269581ba67d296f~data=hdntl~hmac=14246840b97216b14aed64e46625ca1e428aa74c790270b2cb80692e29c48f8a","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
 https://livetv.hotstar.com/mp1/gec-india-1540068295/5a4eb3ac6e424eef8a30962d2232f80f/index.mpd
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030481/1796190064854468_ISL_Inter_Kashi_vs_NorthEast_United_live_landscape_thumb.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", Inter Kashi vs NorthEast United FC - 12 Dec 2026 [ENG] - MG Indian Super League 2026-27
-https://sonyeventsglobal.akamaized.net/hls/live/2120300/Footlive1212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797130609~acl=/*~id=72070562487629139780255496692247~hmac=db1c2c745fdfb1d1cdb32906649ac0c24db55c42fe2d1c25e623ee73de0b2760
+https://sonyeventsglobal.akamaized.net/hls/live/2120300/Footlive1212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797131215~acl=/*~id=73839726994059455242665808944294~hmac=152d25ccd9a19ae9198a52c2c307a0c931a86d3e876945ba5fe8aa0529a4c6c3
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030481/1796190064854468_ISL_Inter_Kashi_vs_NorthEast_United_live_landscape_thumb.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", Inter Kashi vs NorthEast United FC - 12 Dec 2026 [HIN] - MG Indian Super League 2026-27
-https://sonyeventsglobal.akamaized.net/hls/live/2120307/Footlive1212/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797130609~acl=/*~id=72070562487629139780255496692247~hmac=db1c2c745fdfb1d1cdb32906649ac0c24db55c42fe2d1c25e623ee73de0b2760
+https://sonyeventsglobal.akamaized.net/hls/live/2120307/Footlive1212/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797131215~acl=/*~id=73839726994059455242665808944294~hmac=152d25ccd9a19ae9198a52c2c307a0c931a86d3e876945ba5fe8aa0529a4c6c3
 #EXTINF:-1 tvg-id="4251075" tvg-name="Desert Vipers Vs Abu Dhabi Knight Riders" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251075_53162_DV_ADKR_FC-APP.jpg" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Desert Vipers Vs Abu Dhabi Knight Riders
 https://in-mc-vod.fancode.com/mumbai/4251075_english_hls_caea77925577668_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 tvg-id="4251099" tvg-name="Mustafa Fragrance House Strikers Vs Royal Oman Stallions" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251099_53163_MFR_ROS_fc-App.jpg" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Mustafa Fragrance House Strikers Vs Royal Oman Stallions
 https://in-mc-vod.fancode.com/mumbai/4251099_english_hls_b53bbfc3a767216_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-#EXTINF:-1 tvg-id="4247726" tvg-name="Levante Vs Deportivo Alaves" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4247726_53004_LET_ALA_FC-App.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",[DRM] Levante Vs Deportivo Alaves
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"k":"aUrAt-rfChFBsSjc22Q6Bg","kid":"TwS6pcgpTcOqmDhnm7QyOg","kty":"oct"}],"type":"temporary"}
-#EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
-#EXTVLCOPT:http-referrer=https://fancode.com/
-#EXTHTTP:{"user-agent":"ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1","referer":"https://fancode.com/"}
-https://in-mc-flive.fancode.com/mumbai/4247726_english_dash_48120_1drmta-di_h264/index.mpd
 #EXTINF:-1 tvg-id="4247721" tvg-name="Villarreal Cf Vs Rayo Vallecano" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4247721_53004_VIL_RVL_FC-App.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",[DRM] Villarreal Cf Vs Rayo Vallecano
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -34,10 +25,17 @@ https://in-mc-flive.fancode.com/mumbai/4247726_english_dash_48120_1drmta-di_h264
 #EXTVLCOPT:http-referrer=https://fancode.com/
 #EXTHTTP:{"user-agent":"ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1","referer":"https://fancode.com/"}
 https://in-mc-flive.fancode.com/mumbai/4247721_english_dash_39229_1drmta-di_h264/index.mpd
-#EXTINF:-1 tvg-id="4250778" tvg-name="Chelsea F.c. Women Vs London City Lionesses" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250778_53038_CHE-W_LCL_fc-app.jpg" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Chelsea F.c. Women Vs London City Lionesses
-https://in-mc-vod.fancode.com/mumbai/4250778_english_hls_6c1c1779ad85157_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 tvg-id="4251204" tvg-name="Charlton Athletic F.c Vs Swansea City A.f.c." tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_Football-old-copy.jpg" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Charlton Athletic F.c Vs Swansea City A.f.c.
 https://in-mc-vod.fancode.com/mumbai/4251204_english_hls_90475d846c97820_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#EXTINF:-1 tvg-id="4247726" tvg-name="Levante Vs Deportivo Alaves" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4247726_53004_LET_ALA_FC-App.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",[DRM] Levante Vs Deportivo Alaves
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"k":"aUrAt-rfChFBsSjc22Q6Bg","kid":"TwS6pcgpTcOqmDhnm7QyOg","kty":"oct"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
+#EXTVLCOPT:http-referrer=https://fancode.com/
+#EXTHTTP:{"user-agent":"ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1","referer":"https://fancode.com/"}
+https://in-mc-flive.fancode.com/mumbai/4247726_english_dash_48120_1drmta-di_h264/index.mpd
 #EXTINF:-1 tvg-id="B0HN2TPV9V" tvg-name="India Women tour of South Africa 2026 - One-off Test - South Africa Women vs India Women" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.74a03738-0997-4434-9a04-be71f497f16c/10/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", India Women tour of South Africa 2026 - One-off Test - South Africa Women vs India Women [cricbuz]
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -76,6 +74,8 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ednjgeihx4/out/v1
 https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/tbubu2dfuy/out/v1/3115d2605f274450b57829b180049de3/cenc.mpd
 #EXTINF:-1 tvg-id="20758" tvg-name="Levante vs Alaves" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/17969823311020x576.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Levante vs Alaves
 https://2nd.sm-monirul.top/@sm_iptv_bd/exp.php?id=20758&sm=.m3u8
+#EXTINF:-1 tvg-id="20756" tvg-name="Villarreal vs Rayo Vallecano" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796984951540x302.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Villarreal vs Rayo Vallecano
+https://2nd.sm-monirul.top/@sm_iptv_bd/exp.php?id=20756&sm=.m3u8
 #EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/2523/1783001062523-h",Live-Liverpool vs. Leeds United-Premier League Soccer
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=f718ac1c70414b7ead6ebffa05fa0000:7b3a3cb3eda946de88aa44bbaaa179bb
@@ -116,16 +116,8 @@ https://dishmt.slivcdn.com/hls/live/2011739/TEN1SD/master.m3u8?hdnea=exp=1797121
 https://dishmt.slivcdn.com/hls/live/2020590/TEN2SD/master.m3u8?hdnea=exp=1797121769~acl=/*~id=38239471055554112822179833779584~hmac=de3648944634826c397fb5a27c6b9a526d63dfbb69fceca85b657aa335177344
 #EXTINF:-1 tvg-name="Sony Sports 4 Tamil" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/38_275.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Live-Prime Volleyball League-Prime Volleyball League
 https://dishmt.slivcdn.com/hls/live/2020437/ten4sd/master.m3u8?hdnea=exp=1797121769~acl=/*~id=38239471055554112822179833779584~hmac=de3648944634826c397fb5a27c6b9a526d63dfbb69fceca85b657aa335177344
-#EXTINF:-1 tvg-id="wrestling-1" tvg-logo="https://watchwrestling.re/wp-content/uploads/2026/12/UFC-335-Oliveira-vs-Lopes-PPV-121226-–-12th-December-2026.webp" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",UFC 335 Oliveira vs Lopes PPV 12/12/26 – 12th December 2026 [Stream 1 LQ]
-https://point.fromthyheart.site/dailymotion/live/playlist/21.m3u8
-#EXTINF:-1 tvg-id="wrestling-2" tvg-logo="https://watchwrestling.re/wp-content/uploads/2026/12/UFC-335-Oliveira-vs-Lopes-PPV-121226-–-12th-December-2026.webp" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",UFC 335 Oliveira vs Lopes PPV 12/12/26 – 12th December 2026 [Stream 2 SD]
-https://point.fromthyheart.site/dailymotion/live/playlist/22.m3u8
-#EXTINF:-1 tvg-id="wrestling-3" tvg-logo="https://watchwrestling.re/wp-content/uploads/2026/12/UFC-335-Oliveira-vs-Lopes-PPV-121226-–-12th-December-2026.webp" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",UFC 335 Oliveira vs Lopes PPV 12/12/26 – 12th December 2026 [Stream 3 HD]
-https://point.fromthyheart.site/dailymotion/live/playlist/23.m3u8
-#EXTINF:-1 tvg-id="wrestling-4" tvg-logo="https://watchwrestling.re/wp-content/uploads/2026/12/UFC-335-Oliveira-vs-Lopes-PPV-121226-–-12th-December-2026.webp" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",UFC 335 Oliveira vs Lopes PPV 12/12/26 – 12th December 2026 [Stream 4 SD]
-https://point.fromthyheart.site/dailymotion/live/playlist/24.m3u8
-#EXTINF:-1 tvg-id="wrestling-5" tvg-logo="https://watchwrestling.re/wp-content/uploads/2026/12/UFC-335-Oliveira-vs-Lopes-PPV-121226-–-12th-December-2026.webp" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",UFC 335 Oliveira vs Lopes PPV 12/12/26 – 12th December 2026 [Stream 5 HD]
-https://point.fromthyheart.site/dailymotion/live/playlist/25.m3u8
+#EXTINF:-1 tvg-id="wrestling-1" tvg-logo="https://watchwrestling.re/wp-content/uploads/2023/06/Watch-AEW-Collision-Live-7123-E2-80-93-1-July-2023.webp" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",AEW Collision 12/12/26 – 12th December 2026 [Stream 1 HD]
+https://point.fromthyheart.site/dailymotion/live/playlist/11.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/cricket.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",South Africa (W) – India (W)
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?azpjer93x9y2481v2785/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/cricket.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Melbourne Renegades – Perth Scorchers
@@ -141,7 +133,7 @@ https://prtstream-sports-channel.poonamchouhan076.workers.dev/?yr168x1669ki24l83
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/de.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Paderborn – Elversberg
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?lgcy0318dhs939fw299g/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/de.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Cologne – RB Leipzig
-https://prtstream-sports-channel.poonamchouhan076.workers.dev/?x4202694424l25aothj8/index.m3u8
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?8gognl54zbx108k2058p/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/de.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Dortmund – Augsburg
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?4wyx05aubc604rkz6ecv/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/de.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Simulcast
@@ -2476,7 +2468,7 @@ https://d1iwj24qiokrul.cloudfront.net/live/media/ZEE_PUNJAB_HARYANA_HIMACHAL/das
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=da68d8d632c142b0910b295f4f0c756b:25240523bd4d182e55042a9cd799e2c3
 https://d1iwj24qiokrul.cloudfront.net/live/media/ZEE_PUNJABI/dash/ZEE_PUNJABI.mpd
-#EXTINF:-1 tvg-id="9487093" tvg-name="Zee Sarthak" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/c86007cd6db744eeb8b6f8431e4f363a/version/0" group-title="Entertainment",Zee Sarthak
+#EXTINF:-1 tvg-id="9487093" tvg-name="Zee Sarthak" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/9e787a13afa1447abde693bf57f7f9db/version/0" group-title="Entertainment",Zee Sarthak
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=3b6f6b865f804be18c526b26fd3ef45b:373cad2f40887b6dc326a20543d3ce90
 https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Sarthak/dash/Zee_Sarthak.mpd
@@ -3808,7 +3800,7 @@ https://jcevents.hotstar.com/bpk-tv/JS_News18UPUttarakhand/JioHotstar/JS_News18U
 https://jcevents.hotstar.com/bpk-tv/JS_News18Urdu/JioHotstar/JS_News18Urdu.m3u8
 #EXTINF:-1 tvg-id="9487062" tvg-name="News Nation" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/9c50bb3d0a9341a1a631f1423591afef/version/0" group-title="News",News Nation
 https://d1iwj24qiokrul.cloudfront.net/live/media/News_Nation/hls_fta/News_Nation.m3u8
-#EXTINF:-1 tvg-id="9487082" tvg-name="Wion" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/938610751fea47dbbaa97beae47fdc12/version/0" group-title="News",Wion
+#EXTINF:-1 tvg-id="9487082" tvg-name="Wion" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/11d3678b209d426688a88adc01830f1d/version/0" group-title="News",Wion
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=57819b1497b74df38be677e0a3c2a8eb:f28b083321ce3f278937959922cebe44
 https://d1iwj24qiokrul.cloudfront.net/live/media/Wion/dash/Wion.mpd
