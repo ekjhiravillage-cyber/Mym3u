@@ -1,8 +1,12 @@
+import time
+import urllib.error
 import urllib.request
 from pathlib import Path
 
 SOURCE_URL = "https://prtstream.vercel.app/api/prt"
 OUTPUT_FILE = Path("playlist.m3u")
+MAX_RETRIES = 3
+RETRY_DELAY_SECONDS = 5
 
 
 def fetch_playlist(url: str) -> str:
@@ -13,9 +17,29 @@ def fetch_playlist(url: str) -> str:
             "Accept": "*/*",
         },
     )
-    with urllib.request.urlopen(req, timeout=30) as response:
-        raw_bytes = response.read()
-    return raw_bytes.decode("utf-8", errors="replace")
+
+    last_error = None
+    for attempt in range(1, MAX_RETRIES + 1):
+        try:
+            with urllib.request.urlopen(req, timeout=30) as response:
+                raw_bytes = response.read()
+            return raw_bytes.decode("utf-8", errors="replace")
+        except urllib.error.HTTPError as err:
+            last_error = err
+            print(f"Attempt {attempt}/{MAX_RETRIES}: HTTP {err.code} ({err.reason})")
+            if err.code >= 500 or err.code == 429:
+                if attempt < MAX_RETRIES:
+                    time.sleep(RETRY_DELAY_SECONDS * attempt)
+                continue
+            raise
+        except urllib.error.URLError as err:
+            last_error = err
+            print(f"Attempt {attempt}/{MAX_RETRIES}: Network error - {err.reason}")
+            if attempt < MAX_RETRIES:
+                time.sleep(RETRY_DELAY_SECONDS * attempt)
+            continue
+
+    raise RuntimeError(f"Source fetch fail hua {MAX_RETRIES} attempts ke baad: {last_error}")
 
 
 def build_new_playlist(source_text: str) -> str:
@@ -30,7 +54,13 @@ def build_new_playlist(source_text: str) -> str:
 
 
 def main() -> None:
-    source_text = fetch_playlist(SOURCE_URL)
+    try:
+        source_text = fetch_playlist(SOURCE_URL)
+    except RuntimeError as err:
+        # Agar source API 500 error de rahi hai to purani playlist bachayein aur job ko cleanly skip karein
+        print(f"Warning: {err}. Purani playlist barkarar rakhi gayi.")
+        return
+
     new_content = build_new_playlist(source_text)
 
     old_content = OUTPUT_FILE.read_text(encoding="utf-8") if OUTPUT_FILE.exists() else ""
