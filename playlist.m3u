@@ -9,9 +9,9 @@
 #EXTHTTP:{"Cookie":"hdntl=exp=1797120068~acl=%2f*~id=a39d449d4c7d8f91e269581ba67d296f~data=hdntl~hmac=14246840b97216b14aed64e46625ca1e428aa74c790270b2cb80692e29c48f8a","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
 https://livetv.hotstar.com/mp1/gec-india-1540068295/5a4eb3ac6e424eef8a30962d2232f80f/index.mpd
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030972/1796984968433919_AWCU19_12Dec_Bangladesh_vs_Sri_Lanka_live_landscape_thumb.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", Bangladesh vs Sri Lanka - 12 Dec 2026 [ENG] - DP World Women's U19 Asia Cup 2026
-https://sonyeventsglobal.akamaized.net/hls/live/2120306/criclive1212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797117280~acl=/*~id=50301087939102163605922239565513~hmac=e247621f84876807a5717b37316480ab163cfc67a1ddf2de79c1b12f3eb4a5ea
+https://sonyeventsglobal.akamaized.net/hls/live/2120306/criclive1212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797118491~acl=/*~id=45285656789103324359247978169087~hmac=b4728f95a71840e793950708074c3606dec7191bbc0a6d4eefc6c911f67383da
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030438/1796117684421905_DP-World_27_AfrAsia-Bank-Mauritius-Open_Day3_landscape_thumb.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", AfrAsia Bank Mauritius Open - Day 3 - 12 Dec 2026 [ENG] - DP World Tour
-https://sonyeventsglobal.akamaized.net/hls/live/2120304/Golf_Afr1212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797117280~acl=/*~id=50301087939102163605922239565513~hmac=e247621f84876807a5717b37316480ab163cfc67a1ddf2de79c1b12f3eb4a5ea
+https://sonyeventsglobal.akamaized.net/hls/live/2120304/Golf_Afr1212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797118491~acl=/*~id=45285656789103324359247978169087~hmac=b4728f95a71840e793950708074c3606dec7191bbc0a6d4eefc6c911f67383da
 #EXTINF:-1 tvg-id="4251267" tvg-name="Melbourne Renegades Vs Perth Scorchers" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251267_53175_REN_SCO_fc-app.jpg" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Melbourne Renegades Vs Perth Scorchers
 https://in-mc-vod.fancode.com/mumbai/4251267_english_hls_9113376dfa57121_7ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 tvg-id="4251098" tvg-name="Ias Invincibles Vs Yalla Shabab Giants" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251098_53163_IAI_YSG_fc-App.jpg" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Ias Invincibles Vs Yalla Shabab Giants
@@ -145,7 +145,7 @@ https://prtstream-sports-channel.poonamchouhan076.workers.dev/?9h1m120tkak9lxvri
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",World Cup, Innsbruck
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?5cbb9okssrhmg8q9o4u5/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/tr.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",BB Erzurumspor – Kasimpasa
-https://prtstream-sports-channel.poonamchouhan076.workers.dev/?yeqk62kn7d164mkux2jo/index.m3u8
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?q81mn3dw94fpm3my7ms2/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/tr.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Sivasspor – Fatih Karagumruk
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?u659bb1ltmukt2m1mcn5/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/tr.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Keciorengucu – Mardin 1969
@@ -6139,7 +6139,7 @@ https://prod-linear-media.toffeelive.com/cdn/live/mohona_tv/playlist.m3u8?edge-c
 #EXTINF:-1 tvg-id="tapmad-20815" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796218290540x302.jpg" group-title="🇧🇩BD User",Melbourne Renegades vs Perth Scorchers - Group Stage - Big Bash League 2026/27
 https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
 #EXTINF:-1 tvg-id="tapmad-20390" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796979263540x302.jpg" group-title="🇧🇩BD User",Bashundhara Kings vs Rahamatgonj MFS - Round 8 - Bangladesh Football League 2026/27
-https://vodnewv2.in-maa-1.linodeobjects.com/promos/Tapmadpromo/master.m3u8
+https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8
 #EXTINF:-1 tvg-id="1090559052_ENG" tvg-name="Bangladesh vs Sri Lanka - 12 Dec 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030972/1796984968433919_AWCU19_12Dec_Bangladesh_vs_Sri_Lanka_live_landscape_thumb.jpg" group-title="🇧🇩BD User",Bangladesh vs Sri Lanka - 12 Dec 2026 [ENG]
 https://sonyeventsglobal.akamaized.net/hls/live/2120306/criclive1212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797116070~acl=/*~id=80779225920410431387855716477225~hmac=4e8d8958bc1b9d602c8416957efb2726bec04a9893d278cdcad7fb343b6d5647
 #EXTINF:-1 tvg-id="1090559051_ENG" tvg-name="AfrAsia Bank Mauritius Open - Day 3 - 12 Dec 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030438/1796117684421905_DP-World_27_AfrAsia-Bank-Mauritius-Open_Day3_landscape_thumb.jpg" group-title="🇧🇩BD User",AfrAsia Bank Mauritius Open - Day 3 - 12 Dec 2026 [ENG]
