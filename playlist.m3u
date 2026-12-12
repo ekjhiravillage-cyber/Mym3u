@@ -25,6 +25,15 @@ https://in-mc-vod.fancode.com/mumbai/4251099_english_hls_b53bbfc3a767216_1ta-di_
 https://in-mc-flive.fancode.com/mumbai/4247721_english_dash_39229_1drmta-di_h264/index.mpd
 #EXTINF:-1 tvg-id="4250992" tvg-name="Al Nassr Fc Vs Al Shabab Fc" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250992_53025_ANF_ASF_FC-App_1795077051491.png" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Al Nassr Fc Vs Al Shabab Fc
 https://in-mc-vod.fancode.com/mumbai/4250992_english_hls_fd6bd8aac836713_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#EXTINF:-1 tvg-id="4247727" tvg-name="Malaga Vs Fc Barcelona" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4247727_53004_MAG_BAR_FC-App.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",[DRM] Malaga Vs Fc Barcelona
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"k":"1ZoAaFxZR9kUW4o6HTmAyg","kid":"3skUhjHwQ7KczP_0VtdE4Q","kty":"oct"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
+#EXTVLCOPT:http-referrer=https://fancode.com/
+#EXTHTTP:{"user-agent":"ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1","referer":"https://fancode.com/"}
+https://in-mc-flive.fancode.com/mumbai/4247727_english_dash_77584_1drmta-di_h264/index.mpd
 #EXTINF:-1 tvg-id="4251204" tvg-name="Charlton Athletic F.c Vs Swansea City A.f.c." tvg-logo="https://images.fancode.com/aig/match/v1797091096300/4251204_CASACARDS_SPORTY_APP.png" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Charlton Athletic F.c Vs Swansea City A.f.c.
 https://in-mc-vod.fancode.com/mumbai/4251204_english_hls_90475d846c97820_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 tvg-id="4250893" tvg-name="Day 2   Featured Groups" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Grant-Thornton-Invitational_2026_1080_x_810.jpg" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Day 2   Featured Groups
@@ -34,13 +43,13 @@ https://in-mc-vod.fancode.com/mumbai/4250893_english_hls_bb2580e56116078_2ta-di_
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=7532266ba8b41836e09f8d40ac434d55:5c265424ef45b9270736d6002574071d
-https://a96aivottlinear-a.akamaihd.net/OTTB/pdx-nitro/live/clients/dash/enc/pvstcta2yq/out/v1/748a869c9c8b43ae8130059077fd3eae/cenc.mpd
+https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/pvstcta2yq/out/v1/748a869c9c8b43ae8130059077fd3eae/cenc.mpd
 #EXTINF:-1 tvg-id="B0HQV2TGPS" tvg-name="International League T20 2026 - 27th Match - Abu Dhabi Knight Riders vs Desert Vipers" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.55c54b93-a714-4ccc-866a-3f0bf1382c05/2/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", International League T20 2026 - 27th Match - Abu Dhabi Knight Riders vs Desert Vipers [cricbuz]
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=02d20c0add3f8dc8abdd08377a79396b:e363556baa45d1c898613bf498cee805
-https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/ednjgeihx4/out/v1/0d8b57fc7359403694bb1c2d547c8e33/cenc.mpd
+https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ednjgeihx4/out/v1/0d8b57fc7359403694bb1c2d547c8e33/cenc.mpd
 #EXTINF:-1 tvg-id="B0HRL1YW4J" tvg-name="Bangladesh tour of South Africa 2026 - 2nd T20I - South Africa vs Bangladesh" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.f85f338d-ba00-4772-aadb-69ac6ed4fcbd/4/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", Bangladesh tour of South Africa 2026 - 2nd T20I - South Africa vs Bangladesh [cricbuz]
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -6879,6 +6888,8 @@ https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154
 https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8
 #EXTINF:-1 tvg-id="tapmad-20662" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17968093801020x576.jpg" group-title="🇧🇩BD User", PSG vs Paris FC - MATCHDAY 14 - French Ligue 1 2026/27
 https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8
+#EXTINF:-1 tvg-id="tapmad-20754" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17969854801020x576.jpg" group-title="🇧🇩BD User", Malaga vs Barcelona - MATCHDAY 16 - LaLiga 2026/27
+https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
 #EXTINF:-1 tvg-id="B0HRL1YW4J" tvg-name="Bangladesh tour of South Africa 2026 - 2nd T20I - South Africa vs Bangladesh" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.f85f338d-ba00-4772-aadb-69ac6ed4fcbd/4/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="🇧🇩BD User",Bangladesh tour of South Africa 2026 - 2nd T20I - South Africa vs Bangladesh
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
