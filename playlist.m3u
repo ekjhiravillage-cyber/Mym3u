@@ -9,9 +9,9 @@
 #EXTHTTP:{"Cookie":"hdntl=exp=1797120068~acl=%2f*~id=a39d449d4c7d8f91e269581ba67d296f~data=hdntl~hmac=14246840b97216b14aed64e46625ca1e428aa74c790270b2cb80692e29c48f8a","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
 https://livetv.hotstar.com/mp1/gec-india-1540068295/5a4eb3ac6e424eef8a30962d2232f80f/index.mpd
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030481/1796190064854468_ISL_Inter_Kashi_vs_NorthEast_United_live_landscape_thumb.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", Inter Kashi vs NorthEast United FC - 12 Dec 2026 [ENG] - MG Indian Super League 2026-27
-https://sonyeventsglobal.akamaized.net/hls/live/2120300/Footlive1212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797132429~acl=/*~id=88320696218724983091358925706261~hmac=abfd294d587224f07acc3cbbf07b6796df92892d49b3a533f77bee1a2932f795
+https://sonyeventsglobal.akamaized.net/hls/live/2120300/Footlive1212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797133037~acl=/*~id=24240186441108670451667969980672~hmac=278f92d0ac8241f95ba9b42837b83434b2cf9604166fb69c953c58e5c366c7fd
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030481/1796190064854468_ISL_Inter_Kashi_vs_NorthEast_United_live_landscape_thumb.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", Inter Kashi vs NorthEast United FC - 12 Dec 2026 [HIN] - MG Indian Super League 2026-27
-https://sonyeventsglobal.akamaized.net/hls/live/2120307/Footlive1212/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797132429~acl=/*~id=88320696218724983091358925706261~hmac=abfd294d587224f07acc3cbbf07b6796df92892d49b3a533f77bee1a2932f795
+https://sonyeventsglobal.akamaized.net/hls/live/2120307/Footlive1212/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797133037~acl=/*~id=24240186441108670451667969980672~hmac=278f92d0ac8241f95ba9b42837b83434b2cf9604166fb69c953c58e5c366c7fd
 #EXTINF:-1 tvg-id="4250656" tvg-name="South Africa Vs Bangladesh" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Cricket_FC-Web123.png" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",South Africa Vs Bangladesh
 https://in-mc-vod.fancode.com/mumbai/4250656_english_hls_728aca479034161_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 tvg-id="4251075" tvg-name="Desert Vipers Vs Abu Dhabi Knight Riders" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251075_53162_DV_ADKR_FC-APP.jpg" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Desert Vipers Vs Abu Dhabi Knight Riders
@@ -82,8 +82,6 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ednjgeihx4/out/v1
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=7532266ba8b41836e09f8d40ac434d55:5c265424ef45b9270736d6002574071d
 https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/tbubu2dfuy/out/v1/3115d2605f274450b57829b180049de3/cenc.mpd
-#EXTINF:-1 tvg-id="20758" tvg-name="Levante vs Alaves" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/17969823311020x576.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Levante vs Alaves
-https://2nd.sm-monirul.top/@sm_iptv_bd/exp.php?id=20758&sm=.m3u8
 #EXTINF:-1 tvg-id="20756" tvg-name="Villarreal vs Rayo Vallecano" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796984951540x302.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Villarreal vs Rayo Vallecano
 https://2nd.sm-monirul.top/@sm_iptv_bd/exp.php?id=20756&sm=.m3u8
 #EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/2523/1783001062523-h",Live-Liverpool vs. Leeds United-Premier League Soccer
@@ -6086,8 +6084,6 @@ https://prod-linear-media.toffeelive.com/cdn/live/movie_bangla/playlist.m3u8?edg
 https://prod-linear-media.toffeelive.com/cdn/live/euro_sports_hd/playlist.m3u8?edge-cache-token=Expires=1797093026~Starts=1797089426~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMWY1YzdmNDItZWJkMi00ZmUwLWJlYWItNWM5ZTIzMDc3ZmI1In0~Signature=Su8FdJsIyGhJrvaAC3zcQfMKhNigilgkiOGjCFPzZRMa1ObIzUU3DHxpAYZKntXq77_3KPS9QDh5grZJ3t9rDw
 #EXTINF:-1 tvg-id="-Xz3PJwBcqxnFHJBDAlE" tvg-name="Mohona TV" tvg-logo="https://assets-prod.services.toffeelive.com/-Xz3PJwBcqxnFHJBDAlE/posters/fecea361-8b60-4aeb-a530-6e27eee8178a.png" group-title="🇧🇩BD User",Mohona TV
 https://prod-linear-media.toffeelive.com/cdn/live/mohona_tv/playlist.m3u8?edge-cache-token=Expires=1797093026~Starts=1797089426~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMWY1YzdmNDItZWJkMi00ZmUwLWJlYWItNWM5ZTIzMDc3ZmI1In0~Signature=Su8FdJsIyGhJrvaAC3zcQfMKhNigilgkiOGjCFPzZRMa1ObIzUU3DHxpAYZKntXq77_3KPS9QDh5grZJ3t9rDw
-#EXTINF:-1 tvg-id="tapmad-20758" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/17969823311020x576.jpg" group-title="🇧🇩BD User",Levante vs Alaves - MATCHDAY 16 - LaLiga 2026/27
-https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
 #EXTINF:-1 tvg-id="tapmad-20756" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796984951540x302.jpg" group-title="🇧🇩BD User",Villarreal vs Rayo Vallecano - MATCHDAY 16 - LaLiga 2026/27
 https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8
 #EXTINF:-1 tvg-id="1090559055_ENG" tvg-name="Inter Kashi vs NorthEast United FC - 12 Dec 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030481/1796190064854468_ISL_Inter_Kashi_vs_NorthEast_United_live_landscape_thumb.jpg" group-title="🇧🇩BD User",Inter Kashi vs NorthEast United FC - 12 Dec 2026 [ENG]
