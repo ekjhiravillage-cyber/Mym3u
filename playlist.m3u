@@ -9,13 +9,11 @@
 #EXTHTTP:{"Cookie":"hdntl=exp=1797120068~acl=%2f*~id=a39d449d4c7d8f91e269581ba67d296f~data=hdntl~hmac=14246840b97216b14aed64e46625ca1e428aa74c790270b2cb80692e29c48f8a","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
 https://livetv.hotstar.com/mp1/gec-india-1540068295/5a4eb3ac6e424eef8a30962d2232f80f/index.mpd
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030972/1796984968433919_AWCU19_12Dec_Bangladesh_vs_Sri_Lanka_live_landscape_thumb.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", Bangladesh vs Sri Lanka - 12 Dec 2026 [ENG] - DP World Women's U19 Asia Cup 2026
-https://sonyeventsglobal.akamaized.net/hls/live/2120306/criclive1212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797116070~acl=/*~id=80779225920410431387855716477225~hmac=4e8d8958bc1b9d602c8416957efb2726bec04a9893d278cdcad7fb343b6d5647
+https://sonyeventsglobal.akamaized.net/hls/live/2120306/criclive1212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797116675~acl=/*~id=35301802546310883543172831294812~hmac=55d94a846850cdb081628a855a3a48193e53f1b874df9593dfaaa94ee7df03a1
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030438/1796117684421905_DP-World_27_AfrAsia-Bank-Mauritius-Open_Day3_landscape_thumb.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", AfrAsia Bank Mauritius Open - Day 3 - 12 Dec 2026 [ENG] - DP World Tour
-https://sonyeventsglobal.akamaized.net/hls/live/2120304/Golf_Afr1212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797116070~acl=/*~id=80779225920410431387855716477225~hmac=4e8d8958bc1b9d602c8416957efb2726bec04a9893d278cdcad7fb343b6d5647
+https://sonyeventsglobal.akamaized.net/hls/live/2120304/Golf_Afr1212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797116675~acl=/*~id=35301802546310883543172831294812~hmac=55d94a846850cdb081628a855a3a48193e53f1b874df9593dfaaa94ee7df03a1
 #EXTINF:-1 tvg-id="4251267" tvg-name="Melbourne Renegades Vs Perth Scorchers" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251267_53175_REN_SCO_fc-app.jpg" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Melbourne Renegades Vs Perth Scorchers
 https://in-mc-vod.fancode.com/mumbai/4251267_english_hls_9113376dfa57121_7ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-#EXTINF:-1 tvg-id="4251329" tvg-name="Bhutan Vs Nepal A" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251317_53177_BHU_NEP-A_fc-web.jpg" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Bhutan Vs Nepal A
-https://in-mc-vod.fancode.com/mumbai/4251329_english_hls_91bc58c88314168_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 tvg-id="4251568" tvg-name="Bengaluru Thunders Vs Up Challengers" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Bengaluru Thunders Vs Up Challengers
 https://in-mc-vod.fancode.com/mumbai/4251568_english_hls_db009152b654463_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 tvg-id="4251098" tvg-name="Ias Invincibles Vs Yalla Shabab Giants" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251098_53163_IAI_YSG_fc-App.jpg" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Ias Invincibles Vs Yalla Shabab Giants
@@ -29,7 +27,7 @@ https://in-mc-vod.fancode.com/mumbai/4251346_english_hls_299828e0d07657_2ta-di_h
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=99feff61749af782f0a2e7a046520f16:672fe035fb77c964a088c33ca0cc9171
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/8gfas3te2c/out/v1/fc1de361aa494438ba0c7c2e7ac5940c/cenc.mpd
+https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/8gfas3te2c/out/v1/fc1de361aa494438ba0c7c2e7ac5940c/cenc.mpd
 #EXTINF:-1 tvg-id="B0HN2TPV9V" tvg-name="India Women tour of South Africa 2026 - One-off Test - South Africa Women vs India Women" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.74a03738-0997-4434-9a04-be71f497f16c/10/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", India Women tour of South Africa 2026 - One-off Test - South Africa Women vs India Women [cricbuz]
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -41,43 +39,43 @@ https://ss-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/pvstcta2yq
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=caac544e858d2997b432c5e1d7c05bf6:d1b486cad7e1c6297d92efc26fd3be64
-https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/9epv04igpq/out/v1/e1e1db689e4945d78117bc6d963e99ed/cenc.mpd
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/9epv04igpq/out/v1/e1e1db689e4945d78117bc6d963e99ed/cenc.mpd
 #EXTINF:-1 tvg-id="B0HRY82NS2" tvg-name="Big Bash League 2026-27 - 1st Match - Melbourne Renegades vs Perth Scorchers" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.8b8b324e-fb15-4866-8af8-f9cd1a081102/3/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", Big Bash League 2026-27 - 1st Match - Melbourne Renegades vs Perth Scorchers [cricbuz]
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=34b7d7df9c966f3ee07a4775aad1e982:81bcfeb4e47b6b00d1c5b4be761435b3
-https://ss-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/joyslwi0a5/out/v1/f7961190292b4e128cff10aa95bc21e5/cenc.mpd
+https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/joyslwi0a5/out/v1/f7961190292b4e128cff10aa95bc21e5/cenc.mpd
 #EXTINF:-1 tvg-id="B0HQD26RL8" tvg-name="South Africa vs. India" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.e471a5de-5264-4420-a131-93dd87ff11e1/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", South Africa vs. India [prime]
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
-https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd
 #EXTINF:-1 tvg-id="B0HRY82NS2" tvg-name="Big Bash League 2026-27 - 1st Match - Melbourne Renegades vs Perth Scorchers" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.8b8b324e-fb15-4866-8af8-f9cd1a081102/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", Big Bash League 2026-27 - 1st Match - Melbourne Renegades vs Perth Scorchers [prime]
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=34b7d7df9c966f3ee07a4775aad1e982:81bcfeb4e47b6b00d1c5b4be761435b3
-https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/joyslwi0a5/out/v1/f7961190292b4e128cff10aa95bc21e5/cenc.mpd
-#EXTINF:-1 tvg-id="B0HTGMH24X" tvg-name="ACC Women's U19 Asia Cup 2026 - 4th Match - Bangladesh Women U19 vs Sri Lanka Women U19" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.f3c7fda6-ca0c-481c-a646-8f2a220c85dc/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", ACC Women's U19 Asia Cup 2026 - 4th Match - Bangladesh Women U19 vs Sri Lanka Women U19 [prime]
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=caac544e858d2997b432c5e1d7c05bf6:d1b486cad7e1c6297d92efc26fd3be64
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/9epv04igpq/out/v1/e1e1db689e4945d78117bc6d963e99ed/cenc.mpd
+https://hls-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/joyslwi0a5/out/v1/f7961190292b4e128cff10aa95bc21e5/cenc.mpd
 #EXTINF:-1 tvg-id="B0HN2TPV9V" tvg-name="India Women tour of South Africa 2026 - One-off Test - South Africa Women vs India Women" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.74a03738-0997-4434-9a04-be71f497f16c/10/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", India Women tour of South Africa 2026 - One-off Test - South Africa Women vs India Women [prime]
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=7532266ba8b41836e09f8d40ac434d55:5c265424ef45b9270736d6002574071d
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tbubu2dfuy/out/v1/3115d2605f274450b57829b180049de3/cenc.mpd
+https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/tbubu2dfuy/out/v1/3115d2605f274450b57829b180049de3/cenc.mpd
+#EXTINF:-1 tvg-id="B0HTGMH24X" tvg-name="ACC Women's U19 Asia Cup 2026 - 4th Match - Bangladesh Women U19 vs Sri Lanka Women U19" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.f3c7fda6-ca0c-481c-a646-8f2a220c85dc/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", ACC Women's U19 Asia Cup 2026 - 4th Match - Bangladesh Women U19 vs Sri Lanka Women U19 [prime]
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=caac544e858d2997b432c5e1d7c05bf6:d1b486cad7e1c6297d92efc26fd3be64
+https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/9epv04igpq/out/v1/e1e1db689e4945d78117bc6d963e99ed/cenc.mpd
 #EXTINF:-1 tvg-id="B0HLPZMRSV" tvg-name="New Zealand tour of Australia 2026-27 - 1st Test - Australia vs New Zealand" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.3b137f3f-e396-47d0-80e9-de6d99869333/8/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", New Zealand tour of Australia 2026-27 - 1st Test - Australia vs New Zealand [prime]
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=99feff61749af782f0a2e7a046520f16:672fe035fb77c964a088c33ca0cc9171
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/8gfas3te2c/out/v1/fc1de361aa494438ba0c7c2e7ac5940c/cenc.mpd
+https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/8gfas3te2c/out/v1/fc1de361aa494438ba0c7c2e7ac5940c/cenc.mpd
 #EXTINF:-1 tvg-id="20815" tvg-name="Melbourne Renegades vs Perth Scorchers" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796218290540x302.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Melbourne Renegades vs Perth Scorchers
 https://2nd.sm-monirul.top/@sm_iptv_bd/exp.php?id=20815&sm=.m3u8
 #EXTINF:-1 tvg-id="20390" tvg-name="Bashundhara Kings vs Rahamatgonj MFS" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796979263540x302.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Bashundhara Kings vs Rahamatgonj MFS
@@ -128,8 +126,6 @@ https://prtstream-sports-channel.poonamchouhan076.workers.dev/?z7w0l60by5j8w9kn2
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?x94d6ouvc98s0fsjaf8z/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Grand Prix, Chongqing
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?7hsvbc94t9uh2wm1ok9n/index.m3u8
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",World Cup, Cervinia
-https://prtstream-sports-channel.poonamchouhan076.workers.dev/?gixwpjxjj3148dmwjw7s/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Metalul Buzau – Resita
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?9h1m120tkak9lxvri8z8/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",World Cup, Innsbruck
@@ -142,6 +138,16 @@ https://prtstream-sports-channel.poonamchouhan076.workers.dev/?u659bb1ltmukt2m1m
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?a2zj9mgfr008n3k4ovxr/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/mhl.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Krylia Sovetov – Sakhalinskie Akuly
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?7c4em45zutg2bq9lnyyd/index.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",LNZ Cherkasy – Bukovyna
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?vr62fk69u6klbh238gew/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/pt.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Feirense – UD Leiria
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?etqwz2s0jj4jf3bmfuew/index.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",World Cup, Le Grand Bornand
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?6ufbz0jr3s314352t847/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/plusliga.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Rzeszow (W) – Budowlani Lodz (W)
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?xbfp5cbkefh70caxxnf7/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/de.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Werder Bremen (W) – Eintracht (W)
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?guuhmt3ow1p87b2m40cn/index.m3u8
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BYjU3OWNhNGQtNTZiYy00Zjk4LWJjZjQtZjYzYzhmZDhjMWU1XkEyXkFqcGc@._V1_FMjpg_UY711_.jpg" group-title="✨New Movies",Prahaar: The Untold Story of Ujjwal Nikam (2026)
 https://speedostream1.com/embed-9x2rq4eytjjs.html
 #EXTINF:-1 tvg-logo="https://i.ibb.co/276ZVLJQ/6555265252.jpg" group-title="✨New Movies",Cocktail (2026) Season 1 Part 1 (Ullu Originals)
@@ -6825,31 +6831,31 @@ https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
-https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd
 #EXTINF:-1 tvg-id="B0HRY82NS2" tvg-name="Big Bash League 2026-27 - 1st Match - Melbourne Renegades vs Perth Scorchers" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.8b8b324e-fb15-4866-8af8-f9cd1a081102/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="🇧🇩BD User",Big Bash League 2026-27 - 1st Match - Melbourne Renegades vs Perth Scorchers
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=34b7d7df9c966f3ee07a4775aad1e982:81bcfeb4e47b6b00d1c5b4be761435b3
-https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/joyslwi0a5/out/v1/f7961190292b4e128cff10aa95bc21e5/cenc.mpd
-#EXTINF:-1 tvg-id="B0HTGMH24X" tvg-name="ACC Women's U19 Asia Cup 2026 - 4th Match - Bangladesh Women U19 vs Sri Lanka Women U19" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.f3c7fda6-ca0c-481c-a646-8f2a220c85dc/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="🇧🇩BD User",ACC Women's U19 Asia Cup 2026 - 4th Match - Bangladesh Women U19 vs Sri Lanka Women U19
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=caac544e858d2997b432c5e1d7c05bf6:d1b486cad7e1c6297d92efc26fd3be64
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/9epv04igpq/out/v1/e1e1db689e4945d78117bc6d963e99ed/cenc.mpd
+https://hls-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/joyslwi0a5/out/v1/f7961190292b4e128cff10aa95bc21e5/cenc.mpd
 #EXTINF:-1 tvg-id="B0HN2TPV9V" tvg-name="India Women tour of South Africa 2026 - One-off Test - South Africa Women vs India Women" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.74a03738-0997-4434-9a04-be71f497f16c/10/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="🇧🇩BD User",India Women tour of South Africa 2026 - One-off Test - South Africa Women vs India Women
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=7532266ba8b41836e09f8d40ac434d55:5c265424ef45b9270736d6002574071d
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tbubu2dfuy/out/v1/3115d2605f274450b57829b180049de3/cenc.mpd
+https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/tbubu2dfuy/out/v1/3115d2605f274450b57829b180049de3/cenc.mpd
+#EXTINF:-1 tvg-id="B0HTGMH24X" tvg-name="ACC Women's U19 Asia Cup 2026 - 4th Match - Bangladesh Women U19 vs Sri Lanka Women U19" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.f3c7fda6-ca0c-481c-a646-8f2a220c85dc/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="🇧🇩BD User",ACC Women's U19 Asia Cup 2026 - 4th Match - Bangladesh Women U19 vs Sri Lanka Women U19
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=caac544e858d2997b432c5e1d7c05bf6:d1b486cad7e1c6297d92efc26fd3be64
+https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/9epv04igpq/out/v1/e1e1db689e4945d78117bc6d963e99ed/cenc.mpd
 #EXTINF:-1 tvg-id="B0HLPZMRSV" tvg-name="New Zealand tour of Australia 2026-27 - 1st Test - Australia vs New Zealand" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.3b137f3f-e396-47d0-80e9-de6d99869333/8/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="🇧🇩BD User",New Zealand tour of Australia 2026-27 - 1st Test - Australia vs New Zealand
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=99feff61749af782f0a2e7a046520f16:672fe035fb77c964a088c33ca0cc9171
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/8gfas3te2c/out/v1/fc1de361aa494438ba0c7c2e7ac5940c/cenc.mpd
+https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/8gfas3te2c/out/v1/fc1de361aa494438ba0c7c2e7ac5940c/cenc.mpd
 #EXTINF:-1 tvg-id="ten_cricket_hd" tvg-name="Ten Cricket HD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_02acdeae59c623909174fee5049a47ae_goplay_ten_ckt_logo.png",Ten Cricket HD
 https://drk6xq0vhn.gpcdn.net/hls/ten_cricket_hd.m3u8
 #EXTINF:-1 tvg-id="sony_sports_ten_5_hd" tvg-name="Sony Sports Ten 5 HD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2025/11/09/images_35c210582ce0f2725636ea0b92623692_goplay_thumbnail_0008_sony_sports_ten_5_hd.jpg",Sony Sports Ten 5 HD
