@@ -9,7 +9,7 @@
 #EXTHTTP:{"Cookie":"hdntl=exp=1797120068~acl=%2f*~id=a39d449d4c7d8f91e269581ba67d296f~data=hdntl~hmac=14246840b97216b14aed64e46625ca1e428aa74c790270b2cb80692e29c48f8a","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
 https://livetv.hotstar.com/mp1/gec-india-1540068295/5a4eb3ac6e424eef8a30962d2232f80f/index.mpd
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030965/1796980847093863_AWCU19_12Dec_UAE_vs_Nepal_live_landscape_thumb.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", UAE vs Nepal - 12 Dec 2026 [ENG] - DP World Women's U19 Asia Cup 2026
-https://sonyeventsglobal.akamaized.net/hls/live/2120303/criclive1212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797100906~acl=/*~id=37903668525327767009910614348419~hmac=e9853f5c935836a3054b241df997cb301a629372df8d411ce2862b172535e7fe
+https://sonyeventsglobal.akamaized.net/hls/live/2120303/criclive1212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797101512~acl=/*~id=46284686592128068305832489488350~hmac=d5bfef0a9aecf4d8a109f84f234a7abfa86355d97d2864a34ca6b642de8d0b34
 #EXTINF:-1 tvg-id="4250959" tvg-name="Australia Vs New Zealand" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Australia-vs-New-Zealand-Test-Series-Web-psd.png" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Australia Vs New Zealand
 https://in-mc-vod.fancode.com/mumbai/4250959_english_hls_beed0e211658441_2ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 tvg-id="4251186" tvg-name="Jersey Vs Nepal" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251186_53172_NEP_JSY_FC-App.png" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Jersey Vs Nepal
@@ -978,9 +978,9 @@ https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_6
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4247721_53004_VIL_RVL_FC-Web.png" group-title="✨Upcoming Events✨", Villarreal CF vs Rayo Vallecano (LALIGA 2026-27) | 08:45:00 PM 12-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4247727_53004_MAG_BAR_FC-Web.png" group-title="✨Upcoming Events✨", Malaga vs FC Barcelona (LALIGA 2026-27) | 11:00:00 PM 12-12-
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250992_53025_ANF_ASF_FC-Web_1795077036370.png" group-title="✨Upcoming Events✨", Al-Nassr FC vs Al-Shabab FC (Roshn Saudi League 2026-2027) | 09:30:00 PM 12-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250992_53025_ANF_ASF_FC-Web_1795077036370.png" group-title="✨Upcoming Events✨", Al-Nassr FC vs Al-Shabab FC (Roshn Saudi League 2026-2027) | 11:00:00 PM 12-12-
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4247727_53004_MAG_BAR_FC-Web.png" group-title="✨Upcoming Events✨", Malaga vs FC Barcelona (LALIGA 2026-27) | 11:00:00 PM 12-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4247718_53004_RB_RAC_FC-Web.png" group-title="✨Upcoming Events✨", Real Betis vs Racing Club de Santander (LALIGA 2026-27) | 01:30:00 AM 13-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
@@ -992,17 +992,19 @@ https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_6
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_Football-old-copy.jpg" group-title="✨Upcoming Events✨", Charlton Athletic F.C vs Swansea City A.F.C. (EFL Championship 2026-27) | 08:30:00 PM 12-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_Football-old-copy.jpg" group-title="✨Upcoming Events✨", Las Palmas vs RC Celta Fortuna (LALIGA Hypermotion 2026-27) | 01:30:00 AM 13-12-
-https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251188_53172_UGA_KUW_FC-Web.png" group-title="✨Upcoming Events✨", Uganda vs Kuwait (ICC Cricket World Cup Qualifiers Playoff, 2026) | 08:45:00 AM 13-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251189_53172_UAE_ITA_FC-Web.png" group-title="✨Upcoming Events✨", United Arab Emirates vs Italy (ICC Cricket World Cup Qualifiers Playoff, 2026) | 08:45:00 AM 13-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_cricket-old.jpg" group-title="✨Upcoming Events✨", TBC vs TBC (Gelephu Men's T20I Series 2026) | 09:00:00 AM 13-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_Football-old-copy.jpg" group-title="✨Upcoming Events✨", Las Palmas vs RC Celta Fortuna (LALIGA Hypermotion 2026-27) | 01:30:00 AM 13-12-
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png" group-title="✨Upcoming Events✨", Chennai Kings vs Bengaluru Thunders (Super T10 League 2026) | 11:00:00 AM 13-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251100_53163_MAT_YSG_fc-web.jpg" group-title="✨Upcoming Events✨", Majees Titans vs Yalla Shabab Giants (Oman D20 2026) | 11:30:00 AM 13-12-
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_cricket-old.jpg" group-title="✨Upcoming Events✨", TBC vs TBC (Gelephu Men's T20I Series 2026) | 01:00:00 PM 13-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_Kabaddi-old-copy.jpg" group-title="✨Upcoming Events✨", Bharuch Lions vs Baroda Super Raiders (Gujarat Kabaddi League 2026) | 08:00:00 PM 12-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
@@ -1010,7 +1012,9 @@ https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_6
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_Kabaddi-old-copy.jpg" group-title="✨Upcoming Events✨", Bhavnagar Bulls vs Gandhinagar Garudas (Gujarat Kabaddi League 2026) | 10:00:00 PM 12-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_cricket-old.jpg" group-title="✨Upcoming Events✨", TBC vs TBC (Gelephu Men's T20I Series 2026) | 01:00:00 PM 13-12-
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png" group-title="✨Upcoming Events✨", UP Challengers vs Mumbai Xtreme (Super T10 League 2026) | 02:00:00 PM 13-12-
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249872_53101_MLV_NJ_fc-Web_1792223292531.jpg" group-title="✨Upcoming Events✨", Melbourne Victory vs Newcastle Jets (A-League 2026-27) | 02:15:00 PM 12-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 group-title="Sports" tvg-logo="https://i.imgur.com/ZhkZzLf.png",A spor
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8
@@ -6531,7 +6535,7 @@ https://prod-linear-media.toffeelive.com/cdn/live/mohona_tv/playlist.m3u8?edge-c
 #EXTINF:-1 tvg-id="tapmad-20711" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796028645540x302.jpg" group-title="🇧🇩BD User",Australia vs New Zealand - 1st Test - New Zealand Tour of Australia 2026/27
 https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
 #EXTINF:-1 tvg-id="1090559048_ENG" tvg-name="UAE vs Nepal - 12 Dec 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030965/1796980847093863_AWCU19_12Dec_UAE_vs_Nepal_live_landscape_thumb.jpg" group-title="🇧🇩BD User",UAE vs Nepal - 12 Dec 2026 [ENG]
-https://sonyeventsglobal.akamaized.net/hls/live/2120303/criclive1212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797097878~acl=/*~id=07785983345183601197198705652129~hmac=1cffe9cd00b56386e8a83427e9fcbf2e1802645328d68200321efac81fb072ba
+https://sonyeventsglobal.akamaized.net/hls/live/2120303/criclive1212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797101512~acl=/*~id=46284686592128068305832489488350~hmac=d5bfef0a9aecf4d8a109f84f234a7abfa86355d97d2864a34ca6b642de8d0b34
 #EXTINF:-1 tvg-id="019de785-3984-7c6c-b734-30d6bb22b3b8" tvg-name="Ananda TV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_fb867854a7203c153946b83ab4e972e6_playmist_ananda_tv_400x400.jpg" group-title="🇧🇩BD User",Ananda TV
 https://tvsen6.aynaott.com/LeUAsthsyhhsrerytik/index.m3u8
 #EXTINF:-1 tvg-id="019de785-396e-7c75-b530-cb197f010279" tvg-name="Asian TV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_a5ac9561e182c07073e46bc30b3c8cab_playmist_asian_tv.png" group-title="🇧🇩BD User",Asian TV
