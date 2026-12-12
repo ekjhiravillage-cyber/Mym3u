@@ -1,7 +1,7 @@
 #EXTM3U
 #EXTM3U
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030965/1796980847093863_AWCU19_12Dec_UAE_vs_Nepal_live_landscape_thumb.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", UAE vs Nepal - 12 Dec 2026 [ENG] - DP World Women's U19 Asia Cup 2026
-https://sonyeventsglobal.akamaized.net/hls/live/2120303/criclive1212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797099696~acl=/*~id=08470271717093697264058586963475~hmac=8a9365738703915f8dff33904d3128d51a25fdff16d5ba3d84584d779bde5ee2
+https://sonyeventsglobal.akamaized.net/hls/live/2120303/criclive1212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797100301~acl=/*~id=74978218983681251735574177504288~hmac=cfe8fb630e18f413c6a47aa645d87e0a88c7966b9ac0940748fae5c93a226085
 #EXTINF:-1 tvg-id="4250959" tvg-name="Australia Vs New Zealand" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Australia-vs-New-Zealand-Test-Series-Web-psd.png" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Australia Vs New Zealand
 https://in-mc-vod.fancode.com/mumbai/4250959_english_hls_beed0e211658441_2ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 tvg-id="4251186" tvg-name="Jersey Vs Nepal" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251186_53172_NEP_JSY_FC-App.png" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Jersey Vs Nepal
@@ -12,8 +12,6 @@ https://in-mc-vod.fancode.com/mumbai/4251187_english_hls_b03082f10252354_1ta-di_
 https://in-mc-vod.fancode.com/mumbai/4251567_english_hls_49dd3fc74218993_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 tvg-id="4251097" tvg-name="Muscat Thunderers Vs Majees Titans" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251097_53163_MUT_MAT_fc-App.jpg" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Muscat Thunderers Vs Majees Titans
 https://in-mc-vod.fancode.com/mumbai/4251097_english_hls_8fa820b77185874_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-#EXTINF:-1 tvg-id="4251345" tvg-name="Semi Final 1: Court 1" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/HSBC-BWF-Web.png" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Semi Final 1: Court 1
-https://in-mc-vod.fancode.com/mumbai/4251345_english_hls_9fce60110d49728_2ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 tvg-id="4249871" tvg-name="Central Coast Mariners Vs Brisbane Roar" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249871_53101_CCM_BRB_fc-Web_1792223292497.jpg" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Central Coast Mariners Vs Brisbane Roar
 https://in-mc-vod.fancode.com/mumbai/4249871_english_hls_30e0a18bcc6021_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 tvg-id="B0HLPZMRSV" tvg-name="New Zealand tour of Australia 2026-27 - 1st Test - Australia vs New Zealand" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.3b137f3f-e396-47d0-80e9-de6d99869333/8/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", New Zealand tour of Australia 2026-27 - 1st Test - Australia vs New Zealand [cricbuz]
@@ -33,19 +31,19 @@ https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/gv1yad9pfz/
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=99feff61749af782f0a2e7a046520f16:672fe035fb77c964a088c33ca0cc9171
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/8gfas3te2c/out/v1/fc1de361aa494438ba0c7c2e7ac5940c/cenc.mpd
+https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/8gfas3te2c/out/v1/fc1de361aa494438ba0c7c2e7ac5940c/cenc.mpd
 #EXTINF:-1 tvg-id="B0HSMN5GVN" tvg-name="ACC Women's U19 Asia Cup 2026 - 3rd Match - United Arab Emirates Women U19 vs Nepal Women U19" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.e832bd6b-f077-4532-974e-9eb25ead3568/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", ACC Women's U19 Asia Cup 2026 - 3rd Match - United Arab Emirates Women U19 vs Nepal Women U19 [prime]
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=d558fc98e5c9a9af977c8e2548aeebd9:38965d0cf54bef90049023ed6806f9d9
-https://hls-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/gv1yad9pfz/out/v1/f258ae02039b44df9f8b1cd4e3078ebf/cenc.mpd
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/gv1yad9pfz/out/v1/f258ae02039b44df9f8b1cd4e3078ebf/cenc.mpd
 #EXTINF:-1 tvg-id="B0HVQNCCM4" tvg-name="United Arab Emirates U19 vs. Nepal U19" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.b1cb116e-7b3d-418e-ae2a-11e02a283dd7/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", United Arab Emirates U19 vs. Nepal U19 [prime]
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
-https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/tll6uwepxa/out/v1/a7f67cbb33df46539312956427343886/cenc.mpd
+https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/tll6uwepxa/out/v1/a7f67cbb33df46539312956427343886/cenc.mpd
 #EXTINF:-1 tvg-id="20711" tvg-name="Australia vs New Zealand" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796028645540x302.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Australia vs New Zealand
 https://2nd.sm-monirul.top/@sm_iptv_bd/exp.php?id=20711&sm=.m3u8
 #EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPmrDTFULS06Piyyf6jVUULReD8DPSFDL52Spf3yNH6RBmW__2rRv1lB0y&s=10",Live-1st Test, Day 4: Australia vs. New Zealand-Test Cricket
@@ -7229,19 +7227,19 @@ https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc0642156
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=99feff61749af782f0a2e7a046520f16:672fe035fb77c964a088c33ca0cc9171
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/8gfas3te2c/out/v1/fc1de361aa494438ba0c7c2e7ac5940c/cenc.mpd
+https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/8gfas3te2c/out/v1/fc1de361aa494438ba0c7c2e7ac5940c/cenc.mpd
 #EXTINF:-1 tvg-id="B0HSMN5GVN" tvg-name="ACC Women's U19 Asia Cup 2026 - 3rd Match - United Arab Emirates Women U19 vs Nepal Women U19" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.e832bd6b-f077-4532-974e-9eb25ead3568/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="🇧🇩BD User",ACC Women's U19 Asia Cup 2026 - 3rd Match - United Arab Emirates Women U19 vs Nepal Women U19
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=d558fc98e5c9a9af977c8e2548aeebd9:38965d0cf54bef90049023ed6806f9d9
-https://hls-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/gv1yad9pfz/out/v1/f258ae02039b44df9f8b1cd4e3078ebf/cenc.mpd
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/gv1yad9pfz/out/v1/f258ae02039b44df9f8b1cd4e3078ebf/cenc.mpd
 #EXTINF:-1 tvg-id="B0HVQNCCM4" tvg-name="United Arab Emirates U19 vs. Nepal U19" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.b1cb116e-7b3d-418e-ae2a-11e02a283dd7/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="🇧🇩BD User",United Arab Emirates U19 vs. Nepal U19
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
-https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/tll6uwepxa/out/v1/a7f67cbb33df46539312956427343886/cenc.mpd
+https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/tll6uwepxa/out/v1/a7f67cbb33df46539312956427343886/cenc.mpd
 #EXTINF:-1 tvg-id="ten_cricket_hd" tvg-name="Ten Cricket HD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_02acdeae59c623909174fee5049a47ae_goplay_ten_ckt_logo.png",Ten Cricket HD
 https://drk6xq0vhn.gpcdn.net/hls/ten_cricket_hd.m3u8
 #EXTINF:-1 tvg-id="sony_sports_ten_5_hd" tvg-name="Sony Sports Ten 5 HD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2025/11/09/images_35c210582ce0f2725636ea0b92623692_goplay_thumbnail_0008_sony_sports_ten_5_hd.jpg",Sony Sports Ten 5 HD
