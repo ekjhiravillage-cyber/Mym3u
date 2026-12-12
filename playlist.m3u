@@ -29,8 +29,10 @@ https://in-mc-vod.fancode.com/mumbai/4251099_english_hls_b53bbfc3a767216_1ta-di_
 https://in-mc-flive.fancode.com/mumbai/4247721_english_dash_39229_1drmta-di_h264/index.mpd
 #EXTINF:-1 tvg-id="4250992" tvg-name="Al Nassr Fc Vs Al Shabab Fc" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250992_53025_ANF_ASF_FC-App_1795077051491.png" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Al Nassr Fc Vs Al Shabab Fc
 https://in-mc-vod.fancode.com/mumbai/4250992_english_hls_fd6bd8aac836713_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-#EXTINF:-1 tvg-id="4251204" tvg-name="Charlton Athletic F.c Vs Swansea City A.f.c." tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_Football-old-copy.jpg" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Charlton Athletic F.c Vs Swansea City A.f.c.
+#EXTINF:-1 tvg-id="4251204" tvg-name="Charlton Athletic F.c Vs Swansea City A.f.c." tvg-logo="https://images.fancode.com/aig/match/v1797091096300/4251204_CASACARDS_SPORTY_APP.png" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Charlton Athletic F.c Vs Swansea City A.f.c.
 https://in-mc-vod.fancode.com/mumbai/4251204_english_hls_90475d846c97820_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#EXTINF:-1 tvg-id="4250893" tvg-name="Day 2   Featured Groups" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Grant-Thornton-Invitational_2026_1080_x_810.jpg" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Day 2   Featured Groups
+https://in-mc-vod.fancode.com/mumbai/4250893_english_hls_bb2580e56116078_2ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 tvg-id="B0HN2TPV9V" tvg-name="India Women tour of South Africa 2026 - One-off Test - South Africa Women vs India Women" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.74a03738-0997-4434-9a04-be71f497f16c/10/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", India Women tour of South Africa 2026 - One-off Test - South Africa Women vs India Women [cricbuz]
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -975,11 +977,9 @@ https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_6
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251101_53163_IAI_ROS_fc-web.jpg" group-title="✨Upcoming Events✨", IAS Invincibles vs Royal Oman Stallions (Oman D20 2026) | 04:00:00 PM 13-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_Football-old-copy.jpg" group-title="✨Upcoming Events✨", Las Palmas vs RC Celta Fortuna (LALIGA Hypermotion 2026-27) | 01:30:00 AM 13-12-
-https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png" group-title="✨Upcoming Events✨", Bengaluru Thunders vs Delhi Legends (Super T10 League 2026) | 05:00:00 PM 13-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Grant-Thornton-Invitational_2026_1080_x_810.jpg" group-title="✨Upcoming Events✨", Day 2 - Featured Groups vs Naples, Florida (Grant Thornton Invitational 2026) | 09:45:00 PM 12-12-
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_Football-old-copy.jpg" group-title="✨Upcoming Events✨", Las Palmas vs RC Celta Fortuna (LALIGA Hypermotion 2026-27) | 01:30:00 AM 13-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4247719_53004_ATM_VAL_FC-Web.png" group-title="✨Upcoming Events✨", Atletico de Madrid vs Valencia CF (LALIGA 2026-27) | 06:30:00 PM 13-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
