@@ -9,7 +9,7 @@
 #EXTHTTP:{"Cookie":"hdntl=exp=1797120068~acl=%2f*~id=a39d449d4c7d8f91e269581ba67d296f~data=hdntl~hmac=14246840b97216b14aed64e46625ca1e428aa74c790270b2cb80692e29c48f8a","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
 https://livetv.hotstar.com/mp1/gec-india-1540068295/5a4eb3ac6e424eef8a30962d2232f80f/index.mpd
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030965/1796980847093863_AWCU19_12Dec_UAE_vs_Nepal_live_landscape_thumb.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", UAE vs Nepal - 12 Dec 2026 [ENG] - DP World Women's U19 Asia Cup 2026
-https://sonyeventsglobal.akamaized.net/hls/live/2120303/criclive1212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797103939~acl=/*~id=28808965548396175615037044543561~hmac=388a0dff635cf8c7031a052bb59ebdaa237301e75399f3b27b361088cf3d75fa
+https://sonyeventsglobal.akamaized.net/hls/live/2120303/criclive1212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797104546~acl=/*~id=45841447665081711834796402161335~hmac=89e9e4a1e6520733a461815cf37f5514c866a403b0f491eaab3c3c6ba05b7fee
 #EXTINF:-1 tvg-id="4251186" tvg-name="Jersey Vs Nepal" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251186_53172_NEP_JSY_FC-App.png" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Jersey Vs Nepal
 https://in-mc-vod.fancode.com/mumbai/4251186_english_hls_1e95e4da4261860_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 tvg-id="4251187" tvg-name="Namibia Vs Canada" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251187_53172_NAM_CAN_FC-App.png" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Namibia Vs Canada
@@ -82,6 +82,8 @@ https://prtstream-sports-channel.poonamchouhan076.workers.dev/?1a13bmwm4u7mfnjuc
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?gh7jb27f0b624wx9gz70/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",World Cup, Pyeongchang
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?0whcothqpy39bn45exth/index.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",World Cup, Fiemme Valley
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?xj9lcfgwcvleg448doii/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Australia%20Vs%20New%20Zealand.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", Australia Vs New Zealand - WILLOW AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=99feff61749af782f0a2e7a046520f16:672fe035fb77c964a088c33ca0cc9171
