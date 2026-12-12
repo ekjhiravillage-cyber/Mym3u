@@ -16,8 +16,6 @@ https://sonyeventsglobal.akamaized.net/hls/live/2120304/Golf_Afr1212/ENG/std_lrh
 https://in-mc-vod.fancode.com/mumbai/4251186_english_hls_1e95e4da4261860_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 tvg-id="4251187" tvg-name="Namibia Vs Canada" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251187_53172_NAM_CAN_FC-App.png" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Namibia Vs Canada
 https://in-mc-vod.fancode.com/mumbai/4251187_english_hls_b03082f10252354_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-#EXTINF:-1 tvg-id="4251567" tvg-name="Chennai Kings Vs Delhi Legends" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Chennai Kings Vs Delhi Legends
-https://in-mc-vod.fancode.com/mumbai/4251567_english_hls_49dd3fc74218993_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 tvg-id="4251097" tvg-name="Muscat Thunderers Vs Majees Titans" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251097_53163_MUT_MAT_fc-App.jpg" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Muscat Thunderers Vs Majees Titans
 https://in-mc-vod.fancode.com/mumbai/4251097_english_hls_8fa820b77185874_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 tvg-id="4251329" tvg-name="Bhutan Vs Nepal A" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251317_53177_BHU_NEP-A_fc-web.jpg" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Bhutan Vs Nepal A
@@ -96,10 +94,12 @@ https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd
 https://dishmt.slivcdn.com/hls/live/2011739/TEN1SD/master.m3u8?hdnea=exp=1797085587~acl=/*~id=86340084787031666119407643198859~hmac=0b8f2cf5a1d729b0a5024349e6955eb3842b7a59ad1113c77186e14c04ae81d2
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/cricket.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Australia – New Zealand
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?d8a38298674a349f2dcc/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/au.webp" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Central Coast Mariners – Brisbane Roar
-https://prtstream-sports-channel.poonamchouhan076.workers.dev/?gh7jb27f0b624wx9gz70/index.m3u8
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",World Cup, Fiemme Valley
-https://prtstream-sports-channel.poonamchouhan076.workers.dev/?xj9lcfgwcvleg448doii/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/cricket.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",South Africa (W) – India (W)
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?azpjer93x9y2481v2785/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/mhl.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Stalnye Lisy – Dinamo Szynnik
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?7c4em45zutg2bq9lnyyd/index.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Grand Prix, Chongqing
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?h4d8a6rxm1r7z71seps0/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Australia%20Vs%20New%20Zealand.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", Australia Vs New Zealand - WILLOW AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=99feff61749af782f0a2e7a046520f16:672fe035fb77c964a088c33ca0cc9171
