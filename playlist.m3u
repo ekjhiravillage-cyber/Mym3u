@@ -1,7 +1,7 @@
 #EXTM3U
 #EXTM3U
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030824/1796797074812479_NZ-W_vs_BAN-W_2nd-T20I_live_landscape_thumb.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", 2nd T20I - 12 Dec 2026 [ENG] - Bangladesh Women's Tour of New Zealand 2026
-https://sonyeventsglobal.akamaized.net/hls/live/2120301/criclive1112/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797089393~acl=/*~id=31555724273339320065297044782477~hmac=9922fa62fe20dd072de6c0b00673772bc9c2e3d046505602018865214442fa22
+https://sonyeventsglobal.akamaized.net/hls/live/2120301/criclive1112/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797089998~acl=/*~id=20854683199924559335724047695672~hmac=d4935e735f30f22f30bd0eda4f88859d793a59db550c354197ee1cd58950e704
 #EXTINF:-1 tvg-id="4250959" tvg-name="Australia Vs New Zealand" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Australia-vs-New-Zealand-Test-Series-Web-psd.png" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Australia Vs New Zealand
 https://in-mc-vod.fancode.com/mumbai/4250959_english_hls_beed0e211658441_2ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 tvg-id="4251186" tvg-name="Jersey Vs Nepal" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251186_53172_NEP_JSY_FC-App.png" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Jersey Vs Nepal
@@ -15,19 +15,13 @@ https://in-mc-vod.fancode.com/mumbai/4251345_english_hls_9fce60110d49728_2ta-di_
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=99feff61749af782f0a2e7a046520f16:672fe035fb77c964a088c33ca0cc9171
-https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/8gfas3te2c/out/v1/fc1de361aa494438ba0c7c2e7ac5940c/cenc.mpd
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/8gfas3te2c/out/v1/fc1de361aa494438ba0c7c2e7ac5940c/cenc.mpd
 #EXTINF:-1 tvg-id="B0HLPZMRSV" tvg-name="New Zealand tour of Australia 2026-27 - 1st Test - Australia vs New Zealand" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.3b137f3f-e396-47d0-80e9-de6d99869333/8/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", New Zealand tour of Australia 2026-27 - 1st Test - Australia vs New Zealand [prime]
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=99feff61749af782f0a2e7a046520f16:672fe035fb77c964a088c33ca0cc9171
-https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/8gfas3te2c/out/v1/fc1de361aa494438ba0c7c2e7ac5940c/cenc.mpd
-#EXTINF:-1 tvg-id="B0HT2678J6" tvg-name="Match 2: Atlanta - The Greatest Show" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.f3be084f-231c-4b6c-9d5f-7fdea4a56c07/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", Match 2: Atlanta - The Greatest Show [prime]
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=ad6e7091d1d36a16d5475bdb2d900888:8c67e6b1e4bcf1ee1f12167526ef2503
-https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/qy6usrjqzw/out/v1/48d0ffdc0c354fc8bf9b565c245d0f07/cenc.mpd
+https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/8gfas3te2c/out/v1/fc1de361aa494438ba0c7c2e7ac5940c/cenc.mpd
 #EXTINF:-1 tvg-id="B0HS8HMDZ1" tvg-name="Bowling" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.dda7cd4d-f36f-4443-ba4f-f823098e03c5/8/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", Bowling [prime]
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -56,8 +50,6 @@ https://prtstream-sports-channel.poonamchouhan076.workers.dev/?e7ju4jee2r3z1iz8s
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?d8a38298674a349f2dcc/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/nhl.jpeg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",San Jose – Los Angeles
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?dxndda6o14w675yv28we/index.m3u8
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Tyson Fury – Anthony Joshua
-https://prtstream-sports-channel.poonamchouhan076.workers.dev/?2l8qad7c300acxux7m4k/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/nba.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Boston – San Antonio
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?1831x8qgz241c2ljgpp7/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/badmin.jpeg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",World Tour Finals
@@ -983,9 +975,9 @@ https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_6
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_Football-old-copy.jpg" group-title="✨Upcoming Events✨", Charlton Athletic F.C vs Swansea City A.F.C. (EFL Championship 2026-27) | 08:30:00 PM 12-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249870_53101_AFC_SYD_fc-Web_1792223292653.jpg" group-title="✨Upcoming Events✨", Auckland vs Sydney FC (A-League 2026-27) | 09:30:00 AM 12-12-
-https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/FIH_PRO_league_Men_2026_FC-WEB.jpg" group-title="✨Upcoming Events✨", Argentina vs France (FIH Pro League Men's Season 8 2026) | 03:30:00 AM 13-12-
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249870_53101_AFC_SYD_fc-Web_1792223292653.jpg" group-title="✨Upcoming Events✨", Auckland vs Sydney FC (A-League 2026-27) | 09:30:00 AM 12-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_Football-old-copy.jpg" group-title="✨Upcoming Events✨", Las Palmas vs RC Celta Fortuna (LALIGA Hypermotion 2026-27) | 01:30:00 AM 13-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
@@ -7230,13 +7222,7 @@ https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc0642156
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=99feff61749af782f0a2e7a046520f16:672fe035fb77c964a088c33ca0cc9171
-https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/8gfas3te2c/out/v1/fc1de361aa494438ba0c7c2e7ac5940c/cenc.mpd
-#EXTINF:-1 tvg-id="B0HT2678J6" tvg-name="Match 2: Atlanta - The Greatest Show" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.f3be084f-231c-4b6c-9d5f-7fdea4a56c07/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="🇧🇩BD User",Match 2: Atlanta - The Greatest Show
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=ad6e7091d1d36a16d5475bdb2d900888:8c67e6b1e4bcf1ee1f12167526ef2503
-https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/qy6usrjqzw/out/v1/48d0ffdc0c354fc8bf9b565c245d0f07/cenc.mpd
+https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/8gfas3te2c/out/v1/fc1de361aa494438ba0c7c2e7ac5940c/cenc.mpd
 #EXTINF:-1 tvg-id="B0HS8HMDZ1" tvg-name="Bowling" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.dda7cd4d-f36f-4443-ba4f-f823098e03c5/8/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="🇧🇩BD User",Bowling
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -7387,36 +7373,6 @@ https://drk6xq0vhn.gpcdn.net/hls/animal_plnet_sd.m3u8
 https://drk6xq0vhn.gpcdn.net/hls/arirang_world.m3u8
 #EXTINF:-1 tvg-id="tlc_sd" tvg-name="TLC SD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_97162cde99ec339f576e6b50bcb179c6_goplay_tlc_sd.png",TLC SD
 https://drk6xq0vhn.gpcdn.net/hls/tlc_sd.m3u8
-#EXTINF:-1 tvg-logo="https://media-public-ht.project1content.com/m=eaSaaTbWx/ddf/bb3/f8b/17a/4c0/a9d/8c6/5de/090/934/41/poster/poster_01.jpg" group-title="🫦Adult",[BrazzersExxtra] Beautiful Booties! The Best Of Ass Worship
-https://streamoupload.xyz/embed-zfvfznn7xow3.html
-#EXTINF:-1 tvg-logo="https://zzxxtra.com/wp-content/uploads/2025/08/boxed-and-bound_480p.jpg" group-title="🫦Adult",[BrazzersExxtra] Tifa Quinn (Boxed And Bound)
-https://streamoupload.xyz/embed-pnhatitoymxi.html
-#EXTINF:-1 tvg-logo="https://zzxxtra.com/wp-content/uploads/2025/08/open-wide-for-angela-and-gal_480p.jpg" group-title="🫦Adult",[BrazzersExxtra] Angela White, Gal Ritchie (Open Wide For Angela And Gal)
-https://streamoupload.xyz/embed-4oa0ykffzji7.html
-#EXTINF:-1 tvg-logo="https://media-public-ht.project1content.com/m=eaSaaTbWx/ca2/c8c/a6e/a28/420/aac/430/609/885/328/31/poster/poster_01.jpg" group-title="🫦Adult",[BrazzersExxtra] Kesha Ortega, Coco Rains (Dishing Out The Dick)
-https://streamoupload.xyz/embed-r0aw05q2wi2l.html
-#EXTINF:-1 tvg-logo="https://content.newbrazz.com/11474863-The_Bukkake_Incident/Alexis-Fawx-Brazzers-The-Bukkake-Incident-2026-04-03-360_1500.webp" group-title="🫦Adult",[BrazzersVIP] Alexis Fawx (The Bukkake Incident)
-https://streamoupload.xyz/embed-hirn7rrxhgtj.html
-#EXTINF:-1 tvg-logo="https://media-public-ht.project1content.com/m=eaSaaTbWx/b6d/4b9/a55/1ec/4ba/1a0/38b/a3a/f05/2e2/72/poster/poster_01.jpg" group-title="🫦Adult",[BrazzersExxtra] Charli Rose (EMT Jumps His Jizzy D)
-https://streamoupload.xyz/embed-1tqauf56bgip.html
-#EXTINF:-1 tvg-logo="https://severeporn.com/contents/videos_screenshots/320000/320822/preview.jpg" group-title="🫦Adult",[BrazzersVIP] Abigaiil Morris (She&#8217;s A LARPer Babe)
-https://streamoupload.xyz/embed-w9t8ick1uf8v.html
-#EXTINF:-1 tvg-logo="https://media-public-ht.project1content.com/m=eaSaaTbWx/f71/5ab/370/0c4/4d8/d82/b26/235/751/020/6b/poster/poster_01.jpg" group-title="🫦Adult",[BrazzersExxtra] Danielle Renae (Cougar At Her Old Hunting Ground)
-https://streamoupload.xyz/embed-f00qttpgr65s.html
-#EXTINF:-1 tvg-logo="https://media-public-ht.project1content.com/m=eaSaaTbWx/1f6/6df/415/3a8/4c0/9af/736/b7d/594/45d/65/poster/poster_01.jpg" group-title="🫦Adult",[BrazzersExxtra] Elly Clutch (Elly Flies To Pound Town)
-https://streamoupload.xyz/embed-eohr8m0awkf6.html
-#EXTINF:-1 tvg-logo="https://zzxxtra.com/wp-content/uploads/2025/07/make-her-wet_480p.jpg" group-title="🫦Adult",[BrazzersExxtra] Vanna Bardot (Make Her Wet)
-https://streamoupload.xyz/embed-1h0zrfpxin5w.html
-#EXTINF:-1 tvg-logo="https://media-public-ht.project1content.com/m=eaSaaTbWx/5f9/fd4/8d3/ba4/49d/ca0/c7b/e78/5d3/bc0/0d/poster/poster_01.jpg" group-title="🫦Adult",[BrazzersExxtra] Little Dragon (Slaying Little Dragon’s Ass)
-https://streamoupload.xyz/embed-t5twikizq1v5.html
-#EXTINF:-1 tvg-logo="https://media-public-ht.project1content.com/m=eaSaaTbWx/d84/9cd/d23/78b/400/da7/96f/e33/e14/5ee/7d/poster/poster_01.jpg" group-title="🫦Adult",[BrazzersExxtra] Blake Blossom, Kathryn Mae (Classy GF Meets Slutty Ex)
-https://streamoupload.xyz/embed-jgb80eia30f7.html
-#EXTINF:-1 tvg-logo="https://media-public-ht.project1content.com/m=eaSaaTbWx/2ab/187/86a/a04/438/2a5/41e/8ed/ad0/401/e0/poster/poster_01.jpg" group-title="🫦Adult",[BrazzersExxtra] Luna Star, Abigaiil Morris (Abigaiil By Luna And Damion)
-https://streamoupload.xyz/embed-giqmeyl9s1mk.html
-#EXTINF:-1 tvg-logo="https://media-public-ht.project1content.com/m=eaSaaTbWx/85e/62a/06a/165/491/4a7/1f3/298/c9d/f21/32/poster/poster_01.jpg" group-title="🫦Adult",[BrazzersExxtra] Lola Bonita (Lick Me Or Lose Me)
-https://streamoupload.xyz/embed-38veb3reap1b.html
-#EXTINF:-1 tvg-logo="https://media-public-ht.project1content.com/m=eaSaaTbWx/8c3/cac/18b/9a4/489/9a5/d34/aea/3fe/701/aa/poster/poster_01.jpg" group-title="🫦Adult",[BrazzersExxtra] Chloe Amour (Delivering Good Dick)
-https://streamoupload.xyz/embed-7myvtdm3mpg4.html
 #EXTINF:-1 group-title="🔞18+" tvg-logo="https://thumb-cdn77.xnxx-cdn.com/35bd3eb7-64a1-4cdb-ae78-ed0a12f7abe4/0/xn_11_t.jpg", Horny stepsister giving blowjob and fucked by the horny stepbro
 https://xnxx.health/search-video/eAFFkU1vE0EMhv_LnIfW42_vtSdEVVVQDoiiVbbZJltQtk1CSIX473h7gMPOejzvaz_j-V2-lK5clVo-5P-8O58zfF86ZNMAkVquS_f1385NNTDTro5mjaqoU7C36tgEGKkqiFueVjcMWcRC5h5ulQQcmlC1lmLHyCBrI0vlJhypSjs4o0k1Ng5AqcrI6JFiVZfFRUwsItmUWCO0VQtxDY0qhpL6JARhTcZqxuSNsynpwpiaaOEt4S0agIqly8QDFjCF1EdWBiLLjGexFpS3cIjGnsFiB83rKCBE8gQqMTRYAtBEq9ISGRMsGjYijW-1fM4J31-epvU4vxtfTudh9Xh_uZ33u9f-cByfD1Ou-34znabdph9-zL-e5qFf7db948-H7-O6H17743bs_zuG_ZyvdVs6qOXmbb3LFofjfjVttsfl6ONb9qp0FrXcfSpdsxxSDhw4nzmdBZEukPJreCFW_vwFVFp-Ug==/13de1848020da9c1ab023a5a0934f2c5
 #EXTINF:-1 group-title="🔞18+" tvg-logo="https://thumb-cdn77.xnxx-cdn.com/66672a38-6c30-4fcf-9101-bbba36c19158/0/xn_26_t.jpg", Step Mom Lets Step Son Free Use His Step Sis Amber Moore All Around The House - FreeUse Fantasy
