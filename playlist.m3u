@@ -10,8 +10,6 @@
 https://livetv.hotstar.com/mp1/gec-india-1540068295/5a4eb3ac6e424eef8a30962d2232f80f/index.mpd
 #EXTINF:-1 tvg-id="4250656" tvg-name="South Africa Vs Bangladesh" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Cricket_FC-Web123.png" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",South Africa Vs Bangladesh
 https://in-mc-vod.fancode.com/mumbai/4250656_english_hls_728aca479034161_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-#EXTINF:-1 tvg-id="4251075" tvg-name="Desert Vipers Vs Abu Dhabi Knight Riders" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251075_53162_DV_ADKR_FC-APP.jpg" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Desert Vipers Vs Abu Dhabi Knight Riders
-https://in-mc-vod.fancode.com/mumbai/4251075_english_hls_caea77925577668_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 tvg-id="4251099" tvg-name="Mustafa Fragrance House Strikers Vs Royal Oman Stallions" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251099_53163_MFR_ROS_fc-App.jpg" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Mustafa Fragrance House Strikers Vs Royal Oman Stallions
 https://in-mc-vod.fancode.com/mumbai/4251099_english_hls_b53bbfc3a767216_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 tvg-id="4247727" tvg-name="Malaga Vs Fc Barcelona" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4247727_53004_MAG_BAR_FC-App.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",[DRM] Malaga Vs Fc Barcelona
@@ -6159,6 +6157,14 @@ https://prod-linear-media.toffeelive.com/cdn/live/mohona_tv/playlist.m3u8?edge-c
 https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8
 #EXTINF:-1 tvg-id="tapmad-20754" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796985480540x302.jpg" group-title="🇧🇩BD User",Malaga vs Barcelona - MATCHDAY 16 - LaLiga 2026/27
 https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
+#EXTINF:-1 tvg-id="tapmad-20666" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796818654540x302.jpg" group-title="🇧🇩BD User",Angers vs Strasbourg - MATCHDAY 14 - French Ligue 1 2026/27
+https://vodintlv2.in-maa-1.linodeobjects.com/promos/Ligue1/ImLovinIt/master.m3u8
+#EXTINF:-1 tvg-id="tapmad-20665" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796809755540x302.jpg" group-title="🇧🇩BD User",Nice vs Lens - MATCHDAY 14 - French Ligue 1 2026/27
+https://vodintlv2.in-maa-1.linodeobjects.com/promos/Ligue1/ImLovinIt/master.m3u8
+#EXTINF:-1 tvg-id="tapmad-20664" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796809636540x302.jpg" group-title="🇧🇩BD User",Brest vs Troyes - MATCHDAY 14 - French Ligue 1 2026/27
+https://vodintlv2.in-maa-1.linodeobjects.com/promos/Ligue1/ImLovinIt/master.m3u8
+#EXTINF:-1 tvg-id="tapmad-20663" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796809505540x302.jpg" group-title="🇧🇩BD User",Le Havre vs Le Mans - MATCHDAY 14 - French Ligue 1 2026/27
+https://vodintlv2.in-maa-1.linodeobjects.com/promos/Ligue1/ImLovinIt/master.m3u8
 #EXTINF:-1 tvg-id="019de785-3984-7c6c-b734-30d6bb22b3b8" tvg-name="Ananda TV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_fb867854a7203c153946b83ab4e972e6_playmist_ananda_tv_400x400.jpg" group-title="🇧🇩BD User",Ananda TV
 https://tvsen6.aynaott.com/LeUAsthsyhhsrerytik/index.m3u8
 #EXTINF:-1 tvg-id="019de785-396e-7c75-b530-cb197f010279" tvg-name="Asian TV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_a5ac9561e182c07073e46bc30b3c8cab_playmist_asian_tv.png" group-title="🇧🇩BD User",Asian TV
