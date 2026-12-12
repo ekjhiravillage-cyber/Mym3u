@@ -2,6 +2,8 @@
 #EXTM3U
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030824/1796797074812479_NZ-W_vs_BAN-W_2nd-T20I_live_landscape_thumb.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", 2nd T20I - 12 Dec 2026 [ENG] - Bangladesh Women's Tour of New Zealand 2026
 https://sonyeventsglobal.akamaized.net/hls/live/2120301/criclive1112/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797084548~acl=/*~id=76296790051517026134039410584894~hmac=4ce8a7af60d4b39f09d1fb5760483df2534ad12eff650cd3fff8316ab1755094
+#EXTINF:-1 tvg-id="4250959" tvg-name="Australia Vs New Zealand" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Australia-vs-New-Zealand-Test-Series-Web-psd.png" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Australia Vs New Zealand
+https://in-mc-vod.fancode.com/mumbai/4250959_english_hls_beed0e211658441_2ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 tvg-id="4251423" tvg-name="Great Britain Women Vs China Women" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251423_53183_GBR-W_CHN-W_FC-App.jpg" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Great Britain Women Vs China Women
 https://in-mc-vod.fancode.com/mumbai/4251423_english_hls_9f5d8614a735956_2ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 tvg-id="4251345" tvg-name="Semi Final 1: Court 1" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/HSBC-BWF-Web.png" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Semi Final 1: Court 1
@@ -44,14 +46,6 @@ https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/5sxp9uvye
 https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd
 #EXTINF:-1 tvg-id="20711" tvg-name="Australia vs New Zealand" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796028645540x302.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Australia vs New Zealand
 https://2nd.sm-monirul.top/@sm_iptv_bd/exp.php?id=20711&sm=.m3u8
-#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/1176/1783001141176-h",Liverpool v Brighton &amp; Hove Albion-Premier League: Match Highlights
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=ae3b1efc6eee47fa90e0360b16ad0000:3c8be3ec7a4e4ab6994725420d95f971
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest.type=mpd
-#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)
-#EXTHTTP:{"Cookie":"hdntl=exp=1797076859~acl=%2f*~id=8a1aad05e83337c5a82515e57b88f599~data=hdntl~hmac=929adda8700bf7896554dd8bd3782a1cc6ba20fa6d483c80cd56938a10b9265d","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
-https://livetv.hotstar.com/mp1/gec-india-1540068723/bf078703201f419b89e87fedda08b8f1/index.mpd
 #EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPmrDTFULS06Piyyf6jVUULReD8DPSFDL52Spf3yNH6RBmW__2rRv1lB0y&s=10",Live-1st Test, Day 4: Australia vs. New Zealand-Test Cricket
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814
@@ -63,13 +57,11 @@ https://dishmt.slivcdn.com/hls/live/2020594/SONYSIXSD/master.m3u8?hdnea=exp=1797
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/cricket.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",New Zealand (W) – Bangladesh (W)
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?e7ju4jee2r3z1iz8s89x/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/nhl.jpeg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Carolina – NY Islanders
-https://prtstream-sports-channel.poonamchouhan076.workers.dev/?03vq6p6tbmkg6abtl26c/index.m3u8
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?z750n3p8l1rs2l7bn2l6/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/nhl.jpeg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Philadelphia – Calgary
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?bcs45n5264dxt8hahwi1/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/nhl.jpeg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Detroit – Rangers
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?otrh4j62e18pufguie20/index.m3u8
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",WWE Friday Night Smackdown
-https://prtstream-sports-channel.poonamchouhan076.workers.dev/?j0o097m2d5vnk7f7lflf/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Tyson Fury – Anthony Joshua
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?2l8qad7c300acxux7m4k/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/nba.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Boston – San Antonio
@@ -402,7 +394,7 @@ https://pixeldrain.dev/api/file/pRsgT2H5?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6085.png"  group-title="🎬 new 4k",Haiku (2026) (Hindi + Tamil) Dual Audio UnCut South Movie HD ESub [720p]
 https://pixeldrain.dev/api/file/xaSHjtFW?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6083.png"  group-title="🎬 new 4k",Drones (2026) (Hindi + Tamil) Dual Audio UnCut South Movie HD ESub [720p]
-https://pub-35244532857443728bcd0ba8811fde5e.r2.dev/0zb3zy/%28FilmyFly.CA%29%20Drones%20%282026%29%20%28Hindi%20%2B%20Tamil%29%20Dual%20Audio%20UnCut%20South%20Movie%20HD%20720p%20ESub.mkv?expired=H6b1c72d25ab305.044497362dfb17b8e2becf65&userid=7588457228869&vaid=6b1c72d25ab481.08076477
+https://pub-35244532857443728bcd0ba8811fde5e.r2.dev/0zb3zy/%28FilmyFly.CA%29%20Drones%20%282026%29%20%28Hindi%20%2B%20Tamil%29%20Dual%20Audio%20UnCut%20South%20Movie%20HD%20720p%20ESub.mkv?expired=H6b1cac05105d84.65407868ed73ea2e9e8a398c&userid=6928894536200&vaid=6b1cac05105f49.71184829
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6089.png"  group-title="🎬 new 4k",Perfect Liars (Perfectos Mentirosos) (2026) (Hindi + English) Dual Audio Hollywood Movie HD ESub [720p]
 https://pixeldrain.dev/api/file/4H2uSoNy?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6084.png"  group-title="🎬 new 4k",418 (2026) (Hindi + Telugu) Dual Audio UnCut South Movie HD ESub [720p]
@@ -424,7 +416,7 @@ https://pixeldrain.dev/api/file/z2UyUuFd?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6078.png"  group-title="🎬 new 4k",Kiku Chiranjeevi (2026) (Hindi + Telugu) Dual Audio UnCut South Movie HD ESub
 https://pixeldrain.dev/api/file/kFcw1iUx?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6077.png?dl1"  group-title="🎬 new 4k",Premada Oorali (2026) (Hindi + Kannada) Dual Audio UnCut South Movie HD ESub [720p]
-https://pub-35244532857443728bcd0ba8811fde5e.r2.dev/xd2a3f/%28FilmyFly.CA%29%20Premada%20Oorali%20%282026%29%20%28Hindi%20%2B%20Kannada%29%20Dual%20Audio%20UnCut%20South%20Movie%20HD%20720p%20ESub.mkv?expired=H6b1c71f324d3f4.870641026849624926272fa8&userid=7293159982332&vaid=6b1c71f324d551.43502828
+https://pub-35244532857443728bcd0ba8811fde5e.r2.dev/xd2a3f/%28FilmyFly.CA%29%20Premada%20Oorali%20%282026%29%20%28Hindi%20%2B%20Kannada%29%20Dual%20Audio%20UnCut%20South%20Movie%20HD%20720p%20ESub.mkv?expired=H6b1caa9a4a5505.44816759184b78802e396ce2&userid=5105936694742&vaid=6b1caa9a4a57d7.61237769
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6088.png"  group-title="🎬 new 4k",Marrow (2026) (Hindi + English) Dual Audio Hollywood Movie HD ESub
 https://pixeldrain.dev/api/file/rJCVbe3g?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5750.png"  group-title="🎬 new 4k",Raakaasa (2026) (Hindi + Telugu) Dual Audio UnCut South Movie HD ESub [720p]
@@ -637,6 +629,8 @@ https://pixeldrain.dev/api/file/ff1PVRnA?download
 https://pixeldrain.dev/api/file/AE1UQtXG?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5962.png"  group-title="🎬 new 4k",Clap (2022) (Hindi + Tamil) Dual Audio UnCut South Movie HD ESub [720p]
 https://pixeldrain.dev/api/file/dMAtk1hM?download
+#EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5960.png"  group-title="🎬 new 4k",Nayyi Navelli (2026) Bollywood Hindi Movie HQCam [720p]
+https://pixeldrain.dev/api/file/WThgERxT?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5959.png"  group-title="🎬 new 4k",Prahaar (2026) Bollywood Hindi Movie HQCam
 https://pixeldrain.dev/api/file/9Ejyn4ff?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5958.png"  group-title="🎬 new 4k",Masterplan (2026) (Hindi + English) Dual Audio Hollywood Movie HD ESub [720p]
@@ -953,8 +947,6 @@ https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_6
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030577/1796315713018837_AsiaCup27_promo_landscape_thumb.jpg" group-title="✨Upcoming Events✨", Upcoming - DP World Asia Cup 2027 | 12 Dec Upcoming
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Australia-vs-New-Zealand-Test-Series-Web-psd.png" group-title="✨Upcoming Events✨", Australia vs New Zealand (New Zealand tour of Australia, 2026-27) | 07:50:00 AM 09-12-
-https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251267_53175_REN_SCO_fc-web_1796900346476.jpg" group-title="✨Upcoming Events✨", Melbourne Renegades vs Perth Scorchers (Big Bash League, 2026/27) | 03:20:00 PM 12-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Cricket_FC-Web123.png" group-title="✨Upcoming Events✨", South Africa vs Bangladesh (Bangladesh tour of South Africa, 2026) | 09:30:00 PM 12-12-
@@ -1013,9 +1005,9 @@ https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_6
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_Kabaddi-old-copy.jpg" group-title="✨Upcoming Events✨", Rajkot Rangers vs Surat Stallions (Gujarat Kabaddi League 2026) | 09:00:00 PM 12-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_Kabaddi-old-copy.jpg" group-title="✨Upcoming Events✨", Bhavnagar Bulls vs Gandhinagar Garudas (Gujarat Kabaddi League 2026) | 10:00:00 PM 12-12-
-https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_cricket-old.jpg" group-title="✨Upcoming Events✨", TBC vs TBC (Gelephu Men's T20I Series 2026) | 09:00:00 AM 13-12-
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_Kabaddi-old-copy.jpg" group-title="✨Upcoming Events✨", Bhavnagar Bulls vs Gandhinagar Garudas (Gujarat Kabaddi League 2026) | 10:00:00 PM 12-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249870_53101_AFC_SYD_fc-Web_1792223292653.jpg" group-title="✨Upcoming Events✨", Auckland vs Sydney FC (A-League 2026-27) | 09:30:00 AM 12-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
