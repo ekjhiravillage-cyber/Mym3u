@@ -9,9 +9,9 @@
 #EXTHTTP:{"Cookie":"hdntl=exp=1797120068~acl=%2f*~id=a39d449d4c7d8f91e269581ba67d296f~data=hdntl~hmac=14246840b97216b14aed64e46625ca1e428aa74c790270b2cb80692e29c48f8a","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
 https://livetv.hotstar.com/mp1/gec-india-1540068295/5a4eb3ac6e424eef8a30962d2232f80f/index.mpd
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030972/1796984968433919_AWCU19_12Dec_Bangladesh_vs_Sri_Lanka_live_landscape_thumb.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", Bangladesh vs Sri Lanka - 12 Dec 2026 [ENG] - DP World Women's U19 Asia Cup 2026
-https://sonyeventsglobal.akamaized.net/hls/live/2120306/criclive1212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797120307~acl=/*~id=66724073347432195879376428335204~hmac=88e1842859bbe52175d35274d68b385b090a447fc8af47ef12ae3ab9ce3d138c
+https://sonyeventsglobal.akamaized.net/hls/live/2120306/criclive1212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797120915~acl=/*~id=85537068880150989396700161639914~hmac=14b0de193537e56c57f17ccf72f956264e5a1ff750bf36f6733f9ae4170d0b76
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030438/1796117684421905_DP-World_27_AfrAsia-Bank-Mauritius-Open_Day3_landscape_thumb.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", AfrAsia Bank Mauritius Open - Day 3 - 12 Dec 2026 [ENG] - DP World Tour
-https://sonyeventsglobal.akamaized.net/hls/live/2120304/Golf_Afr1212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797120307~acl=/*~id=66724073347432195879376428335204~hmac=88e1842859bbe52175d35274d68b385b090a447fc8af47ef12ae3ab9ce3d138c
+https://sonyeventsglobal.akamaized.net/hls/live/2120304/Golf_Afr1212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797120915~acl=/*~id=85537068880150989396700161639914~hmac=14b0de193537e56c57f17ccf72f956264e5a1ff750bf36f6733f9ae4170d0b76
 #EXTINF:-1 tvg-id="4251267" tvg-name="Melbourne Renegades Vs Perth Scorchers" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251267_53175_REN_SCO_fc-app.jpg" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Melbourne Renegades Vs Perth Scorchers
 https://in-mc-vod.fancode.com/mumbai/4251267_english_hls_9113376dfa57121_7ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 tvg-id="4251098" tvg-name="Ias Invincibles Vs Yalla Shabab Giants" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251098_53163_IAI_YSG_fc-App.jpg" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Ias Invincibles Vs Yalla Shabab Giants
@@ -121,7 +121,7 @@ https://prtstream-sports-channel.poonamchouhan076.workers.dev/?x94d6ouvc98s0fsja
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",World Cup, Innsbruck
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?5cbb9okssrhmg8q9o4u5/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/tr.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",BB Erzurumspor – Kasimpasa
-https://prtstream-sports-channel.poonamchouhan076.workers.dev/?q81mn3dw94fpm3my7ms2/index.m3u8
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?yeqk62kn7d164mkux2jo/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/tr.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Sivasspor – Fatih Karagumruk
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?u659bb1ltmukt2m1mcn5/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/tr.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Keciorengucu – Mardin 1969
@@ -144,6 +144,8 @@ https://prtstream-sports-channel.poonamchouhan076.workers.dev/?7hsvbc94t9uh2wm1o
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?jsz0y56c2eznfdvut369/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Dunav – Lokomotiv Sofia
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?feja38jmkgi221lwo7yg/index.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Gornik Walbrzych – Slask Wroclaw
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?n045s6n3x6oo4o915oph/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/it.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Milan (W) – Fiorentina (W)
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?14gxn5yf2jf1po8t3jih/index.m3u8
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BYjU3OWNhNGQtNTZiYy00Zjk4LWJjZjQtZjYzYzhmZDhjMWU1XkEyXkFqcGc@._V1_FMjpg_UY711_.jpg" group-title="✨New Movies",Prahaar: The Untold Story of Ujjwal Nikam (2026)
