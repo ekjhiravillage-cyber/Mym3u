@@ -27,12 +27,6 @@ https://in-mc-vod.fancode.com/mumbai/4250893_english_hls_bb2580e56116078_2ta-di_
 https://in-mc-vod.fancode.com/mumbai/4251159_english_hls_132fcf6e9683437_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 tvg-id="4250892" tvg-name="Day 2   World Feed" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Grant-Thornton-Invitational_2026_1080_x_810.jpg" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Day 2   World Feed
 https://in-mc-vod.fancode.com/mumbai/4250892_english_hls_59a2adc64181715_2ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-#EXTINF:-1 tvg-id="B0HQV2TGPS" tvg-name="International League T20 2026 - 27th Match - Abu Dhabi Knight Riders vs Desert Vipers" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.55c54b93-a714-4ccc-866a-3f0bf1382c05/2/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", International League T20 2026 - 27th Match - Abu Dhabi Knight Riders vs Desert Vipers [cricbuz]
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=02d20c0add3f8dc8abdd08377a79396b:e363556baa45d1c898613bf498cee805
-https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ednjgeihx4/out/v1/0d8b57fc7359403694bb1c2d547c8e33/cenc.mpd
 #EXTINF:-1 tvg-id="B0HRL1YW4J" tvg-name="Bangladesh tour of South Africa 2026 - 2nd T20I - South Africa vs Bangladesh" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.f85f338d-ba00-4772-aadb-69ac6ed4fcbd/4/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", Bangladesh tour of South Africa 2026 - 2nd T20I - South Africa vs Bangladesh [cricbuz]
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
