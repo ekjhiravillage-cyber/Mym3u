@@ -9,9 +9,9 @@
 #EXTHTTP:{"Cookie":"hdntl=exp=1797163263~acl=%2f*~id=bd0feb598959480bfe7717c40e9ff648~data=hdntl~hmac=964ff8127f72bc0c84861f44390c615ce1212b44278f77c872a5d1e809c30d89","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
 https://livetv.hotstar.com/mp2/gec-india-1540068298/9f99e1af0bdc465b8a3015e3a1a689d8/index.mpd
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030978/1796975026372392_AWCU19_13Dec_India_vs_Pakistan_live_landscape_thumb.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", India vs Pakistan - 13 Dec 2026 [ENG] - DP World Women's U19 Asia Cup 2026
-https://sonyeventsglobal.akamaized.net/hls/live/2005444/criclive1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797199705~acl=/*~id=13873156367189721245552901134809~hmac=47148b9f21529c2ccc2c7c42f21ff18acfe8958a56d5abf076bdb3f55bcd47a1
+https://sonyeventsglobal.akamaized.net/hls/live/2005444/criclive1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797200310~acl=/*~id=21239044037827449096102745056522~hmac=4389cf080f074744a5b8ebbcfcda110a3d02dd54d014ea29a2ba8656823a48bf
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030438/1796117693695905_DP-World_27_AfrAsia-Bank-Mauritius-Open_Day4_landscape_thumb.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", AfrAsia Bank Mauritius Open - Day 4 - 13 Dec 2026 [ENG] - DP World Tour
-https://sonyeventsglobal.akamaized.net/hls/live/2120301/Golf_Afr1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797199705~acl=/*~id=13873156367189721245552901134809~hmac=47148b9f21529c2ccc2c7c42f21ff18acfe8958a56d5abf076bdb3f55bcd47a1
+https://sonyeventsglobal.akamaized.net/hls/live/2120301/Golf_Afr1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797200310~acl=/*~id=21239044037827449096102745056522~hmac=4389cf080f074744a5b8ebbcfcda110a3d02dd54d014ea29a2ba8656823a48bf
 #EXTINF:-1 tvg-id="4251331" tvg-name="Bahrain Vs Nepal A" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251323_53177_BRN_NEP-A_fc-web.jpg" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Bahrain Vs Nepal A
 https://in-mc-vod.fancode.com/mumbai/4251331_english_hls_c169d4677f32219_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 tvg-id="4251572" tvg-name="Up Challengers Vs Mumbai Xtreme" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Up Challengers Vs Mumbai Xtreme
@@ -472,8 +472,6 @@ https://pixeldrain.dev/api/file/GDB9uB7c?download
 https://pixeldrain.dev/api/file/sc9RnwZo?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6049.png"  group-title="🎬 new 4k",Mahendragiri Vaaraahi (2026) (Hindi + Telugu) Dual Audio UnCut South Movie HD ESub [720p]
 https://pixeldrain.dev/api/file/XsBGe43a?download
-#EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6037.png?dl2"  group-title="🎬 new 4k",Ramayana - Rise of a Legend V2 (2026) Bollywood Hindi Movie HQCam [720p]
-https://pixeldrain.dev/api/file/7NbD9n5L?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6048.png?dl1"  group-title="🎬 new 4k",Madraskaaran (2025) (Hindi + Tamil) Dual Audio UnCut South Movie HD ESub [720p]
 https://pixeldrain.dev/api/file/jpKmsg4m?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6151.png"  group-title="🎬 new 4k",Ozark S03 (2020) (Hindi + English) Dual Audio Completed Web Series HEVC ESub
@@ -580,8 +578,6 @@ https://pixeldrain.dev/api/file/1Je5swg4?download
 https://pixeldrain.dev/api/file/sqnWxPZh?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5994.png"  group-title="🎬 new 4k",Ohm Shanthi Oshaana (2014) (Hindi + Malayalam) Dual Audio UnCut South Movie HD ESub [720p]
 https://pixeldrain.dev/api/file/Y57qZfhu?download
-#EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5993.png"  group-title="🎬 new 4k",Pehla Pyaar Doosri Baar (2026) Bollywood Hindi Movie HQCam
-https://pixeldrain.dev/api/file/DBUpPU3o?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5996.png"  group-title="🎬 new 4k",Babbar (2022) (Hindi + Punjabi) Dual Audio UnCut Movie HD ESub [720p]
 https://pixeldrain.dev/api/file/HFoHdxaX?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5989.png"  group-title="🎬 new 4k",Matargashti S01 (2026) Hindi Completed Web Series HEVC ESub
@@ -936,6 +932,8 @@ https://pixeldrain.dev/api/file/GTdgpPKy?download
 https://pixeldrain.dev/api/file/Ej8wAW1Q?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5582.png"  group-title="🎬 new 4k",Bride Hard (2025) (Hindi + English) Dual Audio Hollywood Movie BluRay HD ESub [720p]
 https://pixeldrain.dev/api/file/QXuBQ33v?download
+#EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5993.png"  group-title="🎬 new 4k",Pehla Pyaar Doosri Baar (2026) Bollywood Hindi Movie HQCam
+https://pixeldrain.dev/api/file/DBUpPU3o?download
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030863/1796819257560767_ISL_26_Mumbai-City-FC-vs-East-Bengal-FC_promo_Tonight_landscape_thumb.jpg" group-title="✨Upcoming Events✨", Upcoming - MG Indian Super League 2026-27 | 13 Dec Upcoming
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030776/1796717852920635_asia_cup_champions_india_oct_2025_landscape_thumbnail.jpg" group-title="✨Upcoming Events✨", Upcoming - Asia Cup 2027 | 13 Dec Upcoming
@@ -6240,8 +6238,6 @@ https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF9
 https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/voa.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="tapmad-20715" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17968851281020x576.jpg" group-title="🇧🇩BD User", India vs Sri Lanka - 1st ODI - Sri Lanka Tour of India 2026
 https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
-#EXTINF:-1 tvg-id="tapmad-20862" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17967132361020x576.jpg" group-title="🇧🇩BD User", Westside Falcons vs Victorian Royals - Group Stage - Melbourne Super League Premiers 2026
-https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8
 #EXTINF:-1 tvg-id="B0HT6R1VXJ" tvg-name="India vs. Sri Lanka" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.acb6b06f-bd51-4b7c-80d3-7dae3321e562/5/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="🇧🇩BD User",India vs. Sri Lanka
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
