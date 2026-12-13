@@ -8,10 +8,6 @@
 #EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15
 #EXTHTTP:{"Cookie":"hdntl=exp=1797202144~acl=%2f*~id=f3522ed834bc33c1f092e2eebe0d04a7~data=hdntl~hmac=1d2961c9aea912c8855e9aaf17e11d1892a04eb275848f8263c0300a70f55af5","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
 https://livetv.hotstar.com/mp2/gec-india-1540068298/9f99e1af0bdc465b8a3015e3a1a689d8/index.mpd
-#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030524/1796237449296912_ISL26_Churchill_BrothersFC_vs_FCGoa_landscape_thumb.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", Churchill Brothers FC vs FC Goa - 13 Dec 2026 [ENG] - MG Indian Super League 2026-27
-https://sonyeventsglobal.akamaized.net/hls/live/2120303/footlive1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797222758~acl=/*~id=92095153845933082499087440524539~hmac=32f8ab70d9d3ceaa06ac8e8dcacd2debbce75bfe500f212e68ee5abafa74c77a
-#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030524/1796237449296912_ISL26_Churchill_BrothersFC_vs_FCGoa_landscape_thumb.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", Churchill Brothers FC vs FC Goa - 13 Dec 2026 [HIN] - MG Indian Super League 2026-27
-https://sonyeventsglobal.akamaized.net/hls/live/2022316/footlive1312/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797222758~acl=/*~id=92095153845933082499087440524539~hmac=32f8ab70d9d3ceaa06ac8e8dcacd2debbce75bfe500f212e68ee5abafa74c77a
 #EXTINF:-1 tvg-id="4250657" tvg-name="Bangladesh Vs South Africa" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Cricket_FC-Web123.png" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Bangladesh Vs South Africa
 https://in-mc-vod.fancode.com/mumbai/4250657_english_hls_d1a5bacb8162085_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 tvg-id="4251077" tvg-name="Desert Vipers Vs Gulf Giants" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251077_53162_GG_DV_FC-APP.jpg" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Desert Vipers Vs Gulf Giants
