@@ -8,10 +8,12 @@
 #EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15
 #EXTHTTP:{"Cookie":"hdntl=exp=1797163263~acl=%2f*~id=bd0feb598959480bfe7717c40e9ff648~data=hdntl~hmac=964ff8127f72bc0c84861f44390c615ce1212b44278f77c872a5d1e809c30d89","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
 https://livetv.hotstar.com/mp2/gec-india-1540068298/9f99e1af0bdc465b8a3015e3a1a689d8/index.mpd
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030978/1796975026372392_AWCU19_13Dec_India_vs_Pakistan_live_landscape_thumb.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", India vs Pakistan - 13 Dec 2026 [ENG] - DP World Women's U19 Asia Cup 2026
+https://sonyeventsglobal.akamaized.net/hls/live/2005444/criclive1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797193617~acl=/*~id=97629229172593732273909191453842~hmac=63214a882a6642f4d470e0fcc0162610bda8e2e01015fdf98abafa0cb9d88148
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030976/1796986346126592_AWCU19_13Dec_Indonesia_vs_Thailand_live_landscape_thumb.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", Indonesia vs Thailand - 13 Dec 2026 [ENG] - DP World Women's U19 Asia Cup 2026
-https://sonyeventsglobal.akamaized.net/hls/live/2094589/criclive1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797193041~acl=/*~id=92717804329854637874525590683469~hmac=2f68742fbdcc2340861b652b298484cf350543b6735be5ff5e6a375e6f16fdf6
+https://sonyeventsglobal.akamaized.net/hls/live/2094589/criclive1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797193617~acl=/*~id=97629229172593732273909191453842~hmac=63214a882a6642f4d470e0fcc0162610bda8e2e01015fdf98abafa0cb9d88148
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030438/1796117693695905_DP-World_27_AfrAsia-Bank-Mauritius-Open_Day4_landscape_thumb.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", AfrAsia Bank Mauritius Open - Day 4 - 13 Dec 2026 [ENG] - DP World Tour
-https://sonyeventsglobal.akamaized.net/hls/live/2120301/Golf_Afr1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797193041~acl=/*~id=92717804329854637874525590683469~hmac=2f68742fbdcc2340861b652b298484cf350543b6735be5ff5e6a375e6f16fdf6
+https://sonyeventsglobal.akamaized.net/hls/live/2120301/Golf_Afr1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797193617~acl=/*~id=97629229172593732273909191453842~hmac=63214a882a6642f4d470e0fcc0162610bda8e2e01015fdf98abafa0cb9d88148
 #EXTINF:-1 tvg-id="4251100" tvg-name="Majees Titans Vs Yalla Shabab Giants" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251100_53163_MAT_YSG_fc-App.jpg" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Majees Titans Vs Yalla Shabab Giants
 https://in-mc-vod.fancode.com/mumbai/4251100_english_hls_ca0babcf4120379_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 tvg-id="4251331" tvg-name="Bahrain Vs Nepal A" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251323_53177_BRN_NEP-A_fc-web.jpg" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Bahrain Vs Nepal A
@@ -80,6 +82,14 @@ https://livetv.hotstar.com/mp2/gec-india-1540065785/a00717b1324f45eb814eec9e48a1
 #EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)
 #EXTHTTP:{"Cookie":"hdntl=exp=1797163263~acl=%2f*~id=bd0feb598959480bfe7717c40e9ff648~data=hdntl~hmac=964ff8127f72bc0c84861f44390c615ce1212b44278f77c872a5d1e809c30d89","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
 https://jcevents.hotstar.com/bpk-tv/082c75fa2fec61647e9192140d488d30/JioHotstar/082c75fa2fec61647e9192140d488d30.m3u8
+#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/2523/1783001062523-h",Crystal Palace v Liverpool-Premier League Soccer
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=f718ac1c70414b7ead6ebffa05fa0000:7b3a3cb3eda946de88aa44bbaaa179bb
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest.type=mpd
+#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)
+#EXTHTTP:{"Cookie":"hdntl=exp=1797163263~acl=%2f*~id=bd0feb598959480bfe7717c40e9ff648~data=hdntl~hmac=964ff8127f72bc0c84861f44390c615ce1212b44278f77c872a5d1e809c30d89","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
+https://livetv.hotstar.com/mp1/gec-india-1540068301/c776132a964441e1b929b2c0451222af/index.mpd
 #EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://assets.dishhomego.com.np/f_webp,q_85,w_250/dhome/posters/44c5d57c-c3bd-4ea6-a367-52c4388e5287.jpg",Live-Khelo India Youth Games
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://raw.githubusercontent.com/Prtstream820894/Prt-live/refs/heads/main/key.json
@@ -274,8 +284,8 @@ https://speedostream1.com/embed-oy2by7ti7l29.html
 https://pixeldrain.dev/api/file/Yz2oyVPy?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6111.png"  group-title="🎬 new 4k",Aadarsha Kutumbam House No 47 - AK47 (2026) (Hindi + Telugu) Dual Audio UnCut South Movie HD ESub [720p]
 https://pub-abec1b9cb50f4a8f863b0d35e1c3bd25.r2.dev/h57gsy/%28FilmyFly.CA%29%20Aadarsha%20Kutumbam%20House%20No%2047%20-%20AK47%20%282026%29%20%28Hindi%20%2B%20Telugu%29%20Dual%20Audio%20UnCut%20South%20Movie%20HD%20720p%20ESub.mkv?expired=H6b1e2bb04e14e3.59401739118faaaa90633cf8&userid=1172499978978&vaid=6b1e2bb04e1760.71197777
-#EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6127.png"  group-title="🎬 new 4k",Dark S01 (2017) (Hindi HQ + English) Dual Audio Completed Web Series HEVC ESub [🔥 Episode -08] [720p]
-https://pixeldrain.dev/api/file/jDJbWJVQ?download
+#EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6127.png"  group-title="🎬 new 4k",Dark S01 (2017) (Hindi HQ + English) Dual Audio Completed Web Series HEVC ESub [🔥 Episode -08]
+https://pixeldrain.dev/api/file/jt7wryrn?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6158.png"  group-title="🎬 new 4k",Sahan (2026) Bollywood Hindi Movie HD ESub
 https://pixeldrain.dev/api/file/gWuW2dgz?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6157.png"  group-title="🎬 new 4k",In a Holidaze (2026) (Hindi + English) Dual Audio Hollywood Movie HD ESub
@@ -598,8 +608,8 @@ https://pixeldrain.dev/api/file/ff1PVRnA?download
 https://pixeldrain.dev/api/file/AE1UQtXG?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5962.png"  group-title="🎬 new 4k",Clap (2022) (Hindi + Tamil) Dual Audio UnCut South Movie HD ESub [720p]
 https://pixeldrain.dev/api/file/dMAtk1hM?download
-#EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5960.png"  group-title="🎬 new 4k",Nayyi Navelli (2026) Bollywood Hindi Movie HQCam [720p]
-https://pixeldrain.dev/api/file/WThgERxT?download
+#EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5960.png"  group-title="🎬 new 4k",Nayyi Navelli (2026) Bollywood Hindi Movie HQCam
+https://pixeldrain.dev/api/file/oT3nNchP?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5959.png"  group-title="🎬 new 4k",Prahaar (2026) Bollywood Hindi Movie HQCam
 https://pixeldrain.dev/api/file/9Ejyn4ff?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5958.png"  group-title="🎬 new 4k",Masterplan (2026) (Hindi + English) Dual Audio Hollywood Movie HD ESub [720p]
@@ -912,8 +922,6 @@ https://pixeldrain.dev/api/file/2YzGAfPT?download
 https://pub-abec1b9cb50f4a8f863b0d35e1c3bd25.r2.dev/q8hukg/%28FilmyFly.CA%29%20Gunmaaster%20G9%20%282026%29%20Bollywood%20Hindi%20Movie%20PreDvD%201080p.mkv?expired=H6b1e23a106ba58.18473502c4074d7e5d48f436&userid=6332989426434&vaid=6b1e23a106bd51.45483231
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6096.png"  group-title="🎬 new 4k",O.M - Operation Mole (2026) South Hindi Dubbed Movie HQCam
 https://pixeldrain.dev/api/file/rL4T2VFk?download
-#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030957/179697250447316_AWCU19_India_vs_Pakistan_Promo_landscape_thumb_today.jpg" group-title="✨Upcoming Events✨", Upcoming India vs Pakistan DP World Women's U Cup 2026 | 19 Asia
-https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030863/1796819257560767_ISL_26_Mumbai-City-FC-vs-East-Bengal-FC_promo_Tonight_landscape_thumb.jpg" group-title="✨Upcoming Events✨", Upcoming - MG Indian Super League 2026-27 | 13 Dec Upcoming
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030776/1796717852920635_asia_cup_champions_india_oct_2025_landscape_thumbnail.jpg" group-title="✨Upcoming Events✨", Upcoming - Asia Cup 2027 | 13 Dec Upcoming
