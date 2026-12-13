@@ -9,11 +9,9 @@
 #EXTHTTP:{"Cookie":"hdntl=exp=1797163263~acl=%2f*~id=bd0feb598959480bfe7717c40e9ff648~data=hdntl~hmac=964ff8127f72bc0c84861f44390c615ce1212b44278f77c872a5d1e809c30d89","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
 https://livetv.hotstar.com/mp2/gec-india-1540068298/9f99e1af0bdc465b8a3015e3a1a689d8/index.mpd
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030978/1796975026372392_AWCU19_13Dec_India_vs_Pakistan_live_landscape_thumb.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", India vs Pakistan - 13 Dec 2026 [ENG] - DP World Women's U19 Asia Cup 2026
-https://sonyeventsglobal.akamaized.net/hls/live/2005444/criclive1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797194252~acl=/*~id=33841653213211122992916475509789~hmac=2273949bb54ac8d79476a37ecc1430a5a7aabae8ac512eeb0489e92d0792abe0
-#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030976/1796986346126592_AWCU19_13Dec_Indonesia_vs_Thailand_live_landscape_thumb.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", Indonesia vs Thailand - 13 Dec 2026 [ENG] - DP World Women's U19 Asia Cup 2026
-https://sonyeventsglobal.akamaized.net/hls/live/2094589/criclive1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797194252~acl=/*~id=33841653213211122992916475509789~hmac=2273949bb54ac8d79476a37ecc1430a5a7aabae8ac512eeb0489e92d0792abe0
+https://sonyeventsglobal.akamaized.net/hls/live/2005444/criclive1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797194857~acl=/*~id=53159670468875372175924118567703~hmac=d0b2c5fce6f476317988d04a024fefd27fcf7bcc39dde040f2840510a32d9d3f
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030438/1796117693695905_DP-World_27_AfrAsia-Bank-Mauritius-Open_Day4_landscape_thumb.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", AfrAsia Bank Mauritius Open - Day 4 - 13 Dec 2026 [ENG] - DP World Tour
-https://sonyeventsglobal.akamaized.net/hls/live/2120301/Golf_Afr1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797194252~acl=/*~id=33841653213211122992916475509789~hmac=2273949bb54ac8d79476a37ecc1430a5a7aabae8ac512eeb0489e92d0792abe0
+https://sonyeventsglobal.akamaized.net/hls/live/2120301/Golf_Afr1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797194857~acl=/*~id=53159670468875372175924118567703~hmac=d0b2c5fce6f476317988d04a024fefd27fcf7bcc39dde040f2840510a32d9d3f
 #EXTINF:-1 tvg-id="4251100" tvg-name="Majees Titans Vs Yalla Shabab Giants" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251100_53163_MAT_YSG_fc-App.jpg" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Majees Titans Vs Yalla Shabab Giants
 https://in-mc-vod.fancode.com/mumbai/4251100_english_hls_ca0babcf4120379_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 tvg-id="4251331" tvg-name="Bahrain Vs Nepal A" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251323_53177_BRN_NEP-A_fc-web.jpg" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Bahrain Vs Nepal A
@@ -104,6 +102,8 @@ https://ottlive.dishhome.com.np/protected/jATOzZkB0RDJ74Ryniuo/dash/manifest.mpd
 https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/cricket.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Australia – New Zealand
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?e7ju4jee2r3z1iz8s89x/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/cricket.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",India – Sri Lanka
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?m9symdzo9rjw6s53gzw6/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/badmin.jpeg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",World Tour Finals
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?fp7d9byxpd0ryhvkn2yb/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/golf.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Mauritius Open
