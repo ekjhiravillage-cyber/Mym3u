@@ -1,17 +1,7 @@
 #EXTM3U
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030841/1796801621392338_UFC335_live_landscape_thumb.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", UFC 335 - Oliveira vs Lopes - 13 Dec 2026 [ENG] - UFC 335 - Oliveira vs Lopes
-https://sonyeventsglobal.akamaized.net/hls/live/2120302/UFC_UFC31212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797181532~acl=/*~id=23748445279041799285471686401112~hmac=78b50b1d8095dc528c9b6e313c6c7d3291aeafb57fa734ec4980be82c7948db0
-#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030841/1796801621392338_UFC335_live_landscape_thumb.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", UFC 335 - Oliveira vs Lopes - 13 Dec 2026 [HIN] - UFC 335 - Oliveira vs Lopes
-https://sonyeventsglobal.akamaized.net/hls/live/2094588/UFC_UFC31212/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797181532~acl=/*~id=23748445279041799285471686401112~hmac=78b50b1d8095dc528c9b6e313c6c7d3291aeafb57fa734ec4980be82c7948db0
-#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030841/1796801621392338_UFC335_live_landscape_thumb.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", UFC 335 - Oliveira vs Lopes - 13 Dec 2026 [TAM] - UFC 335 - Oliveira vs Lopes
-https://sonyeventsglobal.akamaized.net/hls/live/2120299/UFC_UFC31212/TAM/std_lrh-800300010.m3u8?hdnea=exp=1797181532~acl=/*~id=23748445279041799285471686401112~hmac=78b50b1d8095dc528c9b6e313c6c7d3291aeafb57fa734ec4980be82c7948db0
-#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030841/1796801621392338_UFC335_live_landscape_thumb.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", UFC 335 - Oliveira vs Lopes - 13 Dec 2026 [TEL] - UFC 335 - Oliveira vs Lopes
-https://sonyeventsglobal.akamaized.net/hls/live/2120308/UFC_UFC31212/TEL/std_lrh-800300010.m3u8?hdnea=exp=1797181532~acl=/*~id=23748445279041799285471686401112~hmac=78b50b1d8095dc528c9b6e313c6c7d3291aeafb57fa734ec4980be82c7948db0
-#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030841/1796801621392338_UFC335_live_landscape_thumb.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", UFC 335 - Oliveira vs Lopes - 13 Dec 2026 [KAN] - UFC 335 - Oliveira vs Lopes
-https://sonyeventsglobal.akamaized.net/hls/live/2120305/UFC_UFC31212/KAN/std_lrh-800300010.m3u8?hdnea=exp=1797181532~acl=/*~id=23748445279041799285471686401112~hmac=78b50b1d8095dc528c9b6e313c6c7d3291aeafb57fa734ec4980be82c7948db0
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030976/1796986346126592_AWCU19_13Dec_Indonesia_vs_Thailand_live_landscape_thumb.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", Indonesia vs Thailand - 13 Dec 2026 [ENG] - DP World Women's U19 Asia Cup 2026
-https://sonyeventsglobal.akamaized.net/hls/live/2094589/criclive1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797181532~acl=/*~id=23748445279041799285471686401112~hmac=78b50b1d8095dc528c9b6e313c6c7d3291aeafb57fa734ec4980be82c7948db0
+https://sonyeventsglobal.akamaized.net/hls/live/2094589/criclive1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797182140~acl=/*~id=31293647711936148496303870877872~hmac=3d0f6c2de3428aaadd6fac607d6b445a8d9399236c14f6fe84c85c7fb05236fb
 #EXTINF:-1 tvg-id="4250959" tvg-name="Australia Vs New Zealand" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Australia-vs-New-Zealand-Test-Series-Web-psd.png" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Australia Vs New Zealand
 https://in-mc-vod.fancode.com/mumbai/4250959_english_hls_beed0e211696300_2ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 tvg-id="4251188" tvg-name="Uganda Vs Kuwait" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251188_53172_UGA_KUW_FC-App.png" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Uganda Vs Kuwait
@@ -62,6 +52,14 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1
 https://2nd.sm-monirul.top/@sm_iptv_bd/exp.php?id=20711&sm=.m3u8
 #EXTINF:-1 tvg-id="20688" tvg-name="Oliveira vs Lopes" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796297219540x302.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Oliveira vs Lopes
 https://2nd.sm-monirul.top/@sm_iptv_bd/exp.php?id=20688&sm=.m3u8
+#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/1176/1783001141176-h",Liverpool vs. Manchester City-Premier League Highlights
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=ae3b1efc6eee47fa90e0360b16ad0000:3c8be3ec7a4e4ab6994725420d95f971
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest.type=mpd
+#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)
+#EXTHTTP:{"Cookie":"hdntl=exp=1797163263~acl=%2f*~id=bd0feb598959480bfe7717c40e9ff648~data=hdntl~hmac=964ff8127f72bc0c84861f44390c615ce1212b44278f77c872a5d1e809c30d89","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
+https://livetv.hotstar.com/mp1/gec-india-1540068723/bf078703201f419b89e87fedda08b8f1/index.mpd
 #EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPmrDTFULS06Piyyf6jVUULReD8DPSFDL52Spf3yNH6RBmW__2rRv1lB0y&s=10",Live-1st Test, Day 5: Australia vs. New Zealand-Test Cricket
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814
@@ -82,18 +80,14 @@ https://dishmt.slivcdn.com/hls/live/2020437/ten4sd/master.m3u8?hdnea=exp=1797157
 https://dishmt.slivcdn.com/hls/live/2020589/ten4hd/master.m3u8?hdnea=exp=1797157925~acl=/*~id=01341653024048806175995648161453~hmac=cdd06e7e07f4dd395da1f96de589456311afd385da234c98f4cd595f2b8d6e43
 #EXTINF:-1 tvg-name="Sony Sports 4 Kannada" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/SONY-SPORTS-TEN-4-KANNADA.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Live-UFC 335: Oliveira vs. Lopes-UFC 335: Oliveira vs. Lopes
 https://dishmt.slivcdn.com/hls/live/2020589-b/ten4hd/master.m3u8?hdnea=exp=1797157925~acl=/*~id=01341653024048806175995648161453~hmac=cdd06e7e07f4dd395da1f96de589456311afd385da234c98f4cd595f2b8d6e43
-#EXTINF:-1 tvg-id="wrestling-1" tvg-logo="https://watchwrestling.re/wp-content/uploads/2026/12/UFC-335-Oliveira-vs-Lopes-PPV-121226-–-12th-December-2026.webp" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",UFC 335 Oliveira vs Lopes PPV 12/12/26 – 12th December 2026 [Stream 1 LQ]
-https://point.fromthyheart.site/dailymotion/live/playlist/21.m3u8
-#EXTINF:-1 tvg-id="wrestling-2" tvg-logo="https://watchwrestling.re/wp-content/uploads/2026/12/UFC-335-Oliveira-vs-Lopes-PPV-121226-–-12th-December-2026.webp" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",UFC 335 Oliveira vs Lopes PPV 12/12/26 – 12th December 2026 [Stream 2 SD]
+#EXTINF:-1 tvg-id="wrestling-1" tvg-logo="https://watchwrestling.re/wp-content/uploads/2026/12/UFC-335-Oliveira-vs-Lopes-PPV-121226-–-12th-December-2026.webp" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",UFC 335 Oliveira vs Lopes PPV 12/12/26 – 12th December 2026 [Stream 2 SD]
 https://point.fromthyheart.site/dailymotion/live/playlist/22.m3u8
-#EXTINF:-1 tvg-id="wrestling-3" tvg-logo="https://watchwrestling.re/wp-content/uploads/2026/12/UFC-335-Oliveira-vs-Lopes-PPV-121226-–-12th-December-2026.webp" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",UFC 335 Oliveira vs Lopes PPV 12/12/26 – 12th December 2026 [Stream 3 HD]
+#EXTINF:-1 tvg-id="wrestling-2" tvg-logo="https://watchwrestling.re/wp-content/uploads/2026/12/UFC-335-Oliveira-vs-Lopes-PPV-121226-–-12th-December-2026.webp" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",UFC 335 Oliveira vs Lopes PPV 12/12/26 – 12th December 2026 [Stream 3 HD]
 https://point.fromthyheart.site/dailymotion/live/playlist/23.m3u8
-#EXTINF:-1 tvg-id="wrestling-4" tvg-logo="https://watchwrestling.re/wp-content/uploads/2026/12/UFC-335-Oliveira-vs-Lopes-PPV-121226-–-12th-December-2026.webp" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",UFC 335 Oliveira vs Lopes PPV 12/12/26 – 12th December 2026 [Stream 4 SD]
+#EXTINF:-1 tvg-id="wrestling-3" tvg-logo="https://watchwrestling.re/wp-content/uploads/2026/12/UFC-335-Oliveira-vs-Lopes-PPV-121226-–-12th-December-2026.webp" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",UFC 335 Oliveira vs Lopes PPV 12/12/26 – 12th December 2026 [Stream 4 SD]
 https://point.fromthyheart.site/dailymotion/live/playlist/24.m3u8
-#EXTINF:-1 tvg-id="wrestling-5" tvg-logo="https://watchwrestling.re/wp-content/uploads/2026/12/UFC-335-Oliveira-vs-Lopes-PPV-121226-–-12th-December-2026.webp" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",UFC 335 Oliveira vs Lopes PPV 12/12/26 – 12th December 2026 [Stream 5 HD]
+#EXTINF:-1 tvg-id="wrestling-4" tvg-logo="https://watchwrestling.re/wp-content/uploads/2026/12/UFC-335-Oliveira-vs-Lopes-PPV-121226-–-12th-December-2026.webp" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",UFC 335 Oliveira vs Lopes PPV 12/12/26 – 12th December 2026 [Stream 5 HD]
 https://point.fromthyheart.site/dailymotion/live/playlist/25.m3u8
-#EXTINF:-1 tvg-id="wrestling-6" tvg-logo="https://watchwrestling.re/wp-content/uploads/2026/12/UFC-335-Oliveira-vs-Lopes-PPV-121226-–-12th-December-2026.webp" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",UFC 335 Oliveira vs Lopes PPV 12/12/26 – 12th December 2026 [Stream 3 HD]
-https://point.fromthyheart.site/dailymotion/live/playlist/26.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/cricket.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Australia – New Zealand
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?e7ju4jee2r3z1iz8s89x/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/nhl.jpeg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Los Angeles – Vancouver
