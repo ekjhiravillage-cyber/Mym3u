@@ -9,15 +9,15 @@
 #EXTHTTP:{"Cookie":"hdntl=exp=1797202144~acl=%2f*~id=f3522ed834bc33c1f092e2eebe0d04a7~data=hdntl~hmac=1d2961c9aea912c8855e9aaf17e11d1892a04eb275848f8263c0300a70f55af5","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
 https://livetv.hotstar.com/mp2/gec-india-1540068298/9f99e1af0bdc465b8a3015e3a1a689d8/index.mpd
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030524/1796237449296912_ISL26_Churchill_BrothersFC_vs_FCGoa_landscape_thumb.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", Churchill Brothers FC vs FC Goa - 13 Dec 2026 [ENG] - MG Indian Super League 2026-27
-https://sonyeventsglobal.akamaized.net/hls/live/2120303/footlive1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797214846~acl=/*~id=64572812906982731957256430067043~hmac=5272c6f11a3a20366e1ee8b59f7627b4f3772c00263e3f7e167e12b948d367bd
+https://sonyeventsglobal.akamaized.net/hls/live/2120303/footlive1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797215483~acl=/*~id=63878139749894173799000314554402~hmac=d32943e83e548a2cb0b5c9a154c9ec0a501260daf2613f44a987f127f0285c42
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030524/1796237449296912_ISL26_Churchill_BrothersFC_vs_FCGoa_landscape_thumb.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", Churchill Brothers FC vs FC Goa - 13 Dec 2026 [HIN] - MG Indian Super League 2026-27
-https://sonyeventsglobal.akamaized.net/hls/live/2022316/footlive1312/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797214846~acl=/*~id=64572812906982731957256430067043~hmac=5272c6f11a3a20366e1ee8b59f7627b4f3772c00263e3f7e167e12b948d367bd
-#EXTINF:-1 tvg-id="4251076" tvg-name="Mi Emirates Vs Dubai Capitals" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251076_53162_MIE_DC_FC-APP.jpg" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Mi Emirates Vs Dubai Capitals
-https://in-mc-vod.fancode.com/mumbai/4251076_english_hls_d72976d2df73464_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+https://sonyeventsglobal.akamaized.net/hls/live/2022316/footlive1312/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797215483~acl=/*~id=63878139749894173799000314554402~hmac=d32943e83e548a2cb0b5c9a154c9ec0a501260daf2613f44a987f127f0285c42
 #EXTINF:-1 tvg-id="4251101" tvg-name="Ias Invincibles Vs Royal Oman Stallions" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251101_53163_IAI_ROS_fc-App.jpg" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Ias Invincibles Vs Royal Oman Stallions
 https://in-mc-vod.fancode.com/mumbai/4251101_english_hls_3357fabd3358626_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-#EXTINF:-1 tvg-id="4251077" tvg-name="Gulf Giants Vs Desert Vipers" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251077_53162_GG_DV_FC-APP.jpg" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Gulf Giants Vs Desert Vipers
+#EXTINF:-1 tvg-id="4251077" tvg-name="Desert Vipers Vs Gulf Giants" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251077_53162_GG_DV_FC-APP.jpg" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Desert Vipers Vs Gulf Giants
 https://in-mc-vod.fancode.com/mumbai/4251077_english_hls_81bf4de81243290_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#EXTINF:-1 tvg-id="4251574" tvg-name="Chennai Kings Vs Bihar Yoddhas" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Chennai Kings Vs Bihar Yoddhas
+https://in-mc-vod.fancode.com/mumbai/4251574_english_hls_2d6307950b30862_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 tvg-id="4247719" tvg-name="Atletico De Madrid Vs Valencia Cf" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4247719_53004_ATM_VAL_FC-App.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",[DRM] Atletico De Madrid Vs Valencia Cf
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -44,13 +44,13 @@ https://in-mc-vod.fancode.com/mumbai/4250895_english_hls_c5c7f51e2925461_2ta-di_
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=4722382c52d4e27c56a0c59583d71573:90174c2428c052854108140800fb7db0
-https://a96aivottlinear-a.akamaihd.net/OTTB/pdx-nitro/live/clients/dash/enc/ossytny5ts/out/v1/d59b4d7fa39d4952b045486fdc1ead73/cenc.mpd
-#EXTINF:-1 tvg-id="B0HRX85VB1" tvg-name="International League T20 2026 - 28th Match - Dubai Capitals vs Mi Emirates" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.469d337b-fe5d-4a97-a5e4-4d6e883b386e/4/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", International League T20 2026 - 28th Match - Dubai Capitals vs Mi Emirates [cricbuz]
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ossytny5ts/out/v1/d59b4d7fa39d4952b045486fdc1ead73/cenc.mpd
+#EXTINF:-1 tvg-id="B0HS7XS3TM" tvg-name="International League T20 2026 - 29th Match - Desert Vipers vs Gulf Giants" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.0fe3e571-5419-4eae-9f13-72b513f75827/2/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", International League T20 2026 - 29th Match - Desert Vipers vs Gulf Giants [cricbuz]
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=60b45f97d097c4e57650b63dccaf67c1:5ec7f20ddaca538938bfd441ba4dfa3d
-https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/b59gky6acv/out/v1/3000d27128ca4596a2c51423416b217b/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=5168c9519a44428dbd51aca50428b313:909bdfb01cc8fcfb8074928d8698417a
+https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/olrjmwugkv/out/v1/01e090395ad6439883104fb6a20b7004/cenc.mpd
 #EXTINF:-1 tvg-id="B0HV4XRY3Q" tvg-name="Lazio vs. Roma" tvg-logo="https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.700bcbc5-0222-4572-ac5c-79d8a3ea1ca4/3/BOXART-16X9/en-US/1920x1080._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMpng_.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", Lazio vs. Roma [prime]
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -79,6 +79,8 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/b59gky6acv/out/v1
 https://2nd.sm-monirul.top/@sm_iptv_bd/exp.php?id=20715&sm=.m3u8
 #EXTINF:-1 tvg-id="20755" tvg-name="Atletico Madrid vs Valencia" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796985631540x302.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Atletico Madrid vs Valencia
 https://2nd.sm-monirul.top/@sm_iptv_bd/exp.php?id=20755&sm=.m3u8
+#EXTINF:-1 tvg-id="20667" tvg-name="Lorient vs LOSC" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796818365540x302.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Lorient vs LOSC
+https://2nd.sm-monirul.top/@sm_iptv_bd/exp.php?id=20667&sm=.m3u8
 #EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://img10.hotstar.com/image/upload/f_auto,q_90,w_1920/sources/r1/cms/prod/7432/567432-h",Live-1st ODI: India vs. Sri Lanka-One-Day International Cricket
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=9dacc80134404c34ba184022c28d0000:982183fb4d9449c995859b7cff512092
