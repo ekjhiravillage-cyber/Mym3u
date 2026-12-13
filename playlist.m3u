@@ -974,6 +974,14 @@ https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_6
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Grant-Thornton-Invitational_2026_1080_x_810.jpg" group-title="✨Upcoming Events✨", Day 3 - World Feed vs Naples, Florida (Grant Thornton Invitational 2026) | 11:30:00 PM 13-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 group-title="Sports" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIxenZwzzb33l6To1wjvwunec-YE-XVEi8WfD4K5ZwFWvN8d14T4_3Eho&s=10",Claro Sports
+https://jmp2.uk/plu-6320d2755e54db000783fd87.m3u8
+#EXTINF:-1 group-title="Sports" tvg-logo="https://i.ibb.co.com/qYSJtPwQ/tvxtra.png",TV Extra Sports
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=5bd42aa9742958ceba2b91fdc4f36245:c1a05ad47b31300d3176785ff0d5ff47,229a5ba55fbb58229b20abe2bba823a6:72ec455ee28fbbdded54d9a53d82b705
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest.type=mpd
+https://shortcut-edgeware.helio.lv/__cl/cg:EDW-Production_HTTP/__c/104_HTTP/__op/dash-widevine/__f/manifest.mpd
 #EXTINF:-1 group-title="Sports" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeXBKuLWGFrLekl7FsKxz3tEzBdXoSA5pI_GzbnecvaeTL3VOuso8DJVI&s=10",MGP
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=e03f302ec4dabcccca82cc9f76731ec9:53ea1027d2bf2893a552cf15bc0366de
