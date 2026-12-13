@@ -8,8 +8,6 @@ https://in-mc-vod.fancode.com/mumbai/4250959_english_hls_beed0e211696300_2ta-di_
 https://in-mc-vod.fancode.com/mumbai/4251188_english_hls_34b7b760813441_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 tvg-id="4251189" tvg-name="Italy Vs United Arab Emirates" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251189_53172_UAE_ITA_FC-App.png" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Italy Vs United Arab Emirates
 https://in-mc-vod.fancode.com/mumbai/4251189_english_hls_46393ef5dc78778_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-#EXTINF:-1 tvg-id="4251330" tvg-name="Maldives Vs Thailand" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251318_53177_MDV_THA_fc-web.jpg" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Maldives Vs Thailand
-https://in-mc-vod.fancode.com/mumbai/4251330_english_hls_23d5db61d878684_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 tvg-id="4251571" tvg-name="Chennai Kings Vs Bengaluru Thunders" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Chennai Kings Vs Bengaluru Thunders
 https://in-mc-vod.fancode.com/mumbai/4251571_english_hls_4b9e0ef7b954769_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 tvg-id="4251100" tvg-name="Majees Titans Vs Yalla Shabab Giants" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251100_53163_MAT_YSG_fc-App.jpg" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Majees Titans Vs Yalla Shabab Giants
@@ -50,14 +48,6 @@ https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/yksuulxy
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd
 #EXTINF:-1 tvg-id="20711" tvg-name="Australia vs New Zealand" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796028645540x302.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Australia vs New Zealand
 https://2nd.sm-monirul.top/@sm_iptv_bd/exp.php?id=20711&sm=.m3u8
-#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/7266/1783001217266-h",Liverpool v Leeds United-Premier League Soccer
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=9bced3f4d794419e99012ad6c1090000:c4c7f22fc71445c28ea15cb3fdb1b3be
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest.type=mpd
-#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)
-#EXTHTTP:{"Cookie":"hdntl=exp=1797163263~acl=%2f*~id=bd0feb598959480bfe7717c40e9ff648~data=hdntl~hmac=964ff8127f72bc0c84861f44390c615ce1212b44278f77c872a5d1e809c30d89","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
-https://livetv.hotstar.com/mp2/gec-india-1540068726/07582d46912e46cbb5f802923a0257d1/index.mpd
 #EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPmrDTFULS06Piyyf6jVUULReD8DPSFDL52Spf3yNH6RBmW__2rRv1lB0y&s=10",Live-1st Test, Day 5: Australia vs. New Zealand-Test Cricket
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814
