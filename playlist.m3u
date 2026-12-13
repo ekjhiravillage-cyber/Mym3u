@@ -88,6 +88,14 @@ https://livetv.hotstar.com/mp2/gec-india-1540065785/a00717b1324f45eb814eec9e48a1
 #EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)
 #EXTHTTP:{"Cookie":"hdntl=exp=1797206473~acl=%2f*~id=3d97b5a9be5a9e28de321d562dfbfc02~data=hdntl~hmac=cc8099e5ec2ffe97bcb1e5081dfb48d8327961e91c41077997c5f503ac373fff","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
 https://jcevents.hotstar.com/bpk-tv/082c75fa2fec61647e9192140d488d30/JioHotstar/082c75fa2fec61647e9192140d488d30.m3u8
+#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/2523/1783001062523-h",Crystal Palace v Liverpool-Premier League Soccer
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=f718ac1c70414b7ead6ebffa05fa0000:7b3a3cb3eda946de88aa44bbaaa179bb
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest.type=mpd
+#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)
+#EXTHTTP:{"Cookie":"hdntl=exp=1797206473~acl=%2f*~id=3d97b5a9be5a9e28de321d562dfbfc02~data=hdntl~hmac=cc8099e5ec2ffe97bcb1e5081dfb48d8327961e91c41077997c5f503ac373fff","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
+https://livetv.hotstar.com/mp1/gec-india-1540068301/c776132a964441e1b929b2c0451222af/index.mpd
 #EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/270/1782998020270-h",Live-Tiigers of Kolkata VS Srinagar Ke Veer-Indian Street Premier
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=c57bd6cb156c47c1bf86a6c4171d0000:e75d26242c9944aeb91e055d0f29ee4b
@@ -102,14 +110,6 @@ https://livetv.hotstar.com/mp2/gec-india-1540073624/4a56d383d1074f3d908a7f9b7a33
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest.type=mpd
 https://ottlive.dishhome.com.np/protected/jATOzZkB0RDJ74Ryniuo/dash/manifest.mpd
-#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/1176/1783001141176-h",Liverpool v Leeds United-Premier League Soccer
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=ae3b1efc6eee47fa90e0360b16ad0000:3c8be3ec7a4e4ab6994725420d95f971
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest.type=mpd
-#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)
-#EXTHTTP:{"Cookie":"hdntl=exp=1797206473~acl=%2f*~id=3d97b5a9be5a9e28de321d562dfbfc02~data=hdntl~hmac=cc8099e5ec2ffe97bcb1e5081dfb48d8327961e91c41077997c5f503ac373fff","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
-https://livetv.hotstar.com/mp1/gec-india-1540068723/bf078703201f419b89e87fedda08b8f1/index.mpd
 #EXTINF:-1 tvg-name="Sony Sports 3 Hindi" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/24_274.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Live-Indian Softball Cricket League-Indian Softball Cricket League
 https://dishmt.slivcdn.com/hls/live/2020592/TEN3SD/master.m3u8?hdnea=exp=1797194145~acl=/*~id=55388876959293101209233330674717~hmac=2b08a297835395ba30c3f83ef7237d72ddb7477b9cff9084c49332e33be8748b
 #EXTINF:-1 tvg-name="Sony Sports 1" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/20_262.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Live-India U19 vs. Pakistan U19-2026 ACC Women&#039;s U19 Asia Cup
@@ -127,7 +127,11 @@ https://prtstream-sports-channel.poonamchouhan076.workers.dev/?xbfp5cbkefh70caxx
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Bilbao – Zaragoza
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?feja38jmkgi221lwo7yg/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/nl.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",PSV – Telstar
-https://prtstream-sports-channel.poonamchouhan076.workers.dev/?wl05zt8n6o7a5y55olb7/index.m3u8
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?m865q43s9s9b9cm14s82/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/it.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Lazio – Roma
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?e7ju4jee2r3z1iz8s89x/index.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Leyma Coruna – Baskonia
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?95n81wysoh67xz62l08z/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/golf.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Mauritius Open
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?kd84hj7165bdgh43fmg3/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/golf.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Grant Thornton Invitational
@@ -166,6 +170,14 @@ https://prtstream-sports-channel.poonamchouhan076.workers.dev/?36w0cyvxh3cs56n6p
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?8ssu5d7u0amad4d7uy16/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Korona Kielce – Jagiellonia
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?3c1vbgdnbdvc8n5ctg00/index.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Zielona Gora – Arka Gdynia
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?ax33saj7fen4huxov06v/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/in.webp" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Mumbai City – East Bengal
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?dls039elnyfb8mr6i8hb/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/it.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Juventus NG U-23 – Folgore Caratese
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?6xj4wznh07215ecz5ifj/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/it.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Carpi – Trento
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?zgvb1sim8u5xy58ujw65/index.m3u8
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BYjU3OWNhNGQtNTZiYy00Zjk4LWJjZjQtZjYzYzhmZDhjMWU1XkEyXkFqcGc@._V1_FMjpg_UY711_.jpg" group-title="✨New Movies",Prahaar: The Untold Story of Ujjwal Nikam (2026)
 https://speedostream1.com/embed-9x2rq4eytjjs.html
 #EXTINF:-1 tvg-logo="https://i.ibb.co/276ZVLJQ/6555265252.jpg" group-title="✨New Movies",Cocktail (2026) Season 1 Part 1 (Ullu Originals)
