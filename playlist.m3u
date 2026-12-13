@@ -1,13 +1,5 @@
 #EXTM3U
 #EXTM3U
-#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://img10.hotstar.com/image/upload/sources/r1/cms/prod/7819/1797079587819-h",IND vs SL [Hindi]
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=effcadcbcc634296a6cf65e231f10000:569c794c69ea496e9ad1887f557ea4dc
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest.type=mpd
-#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15
-#EXTHTTP:{"Cookie":"hdntl=exp=1797202144~acl=%2f*~id=f3522ed834bc33c1f092e2eebe0d04a7~data=hdntl~hmac=1d2961c9aea912c8855e9aaf17e11d1892a04eb275848f8263c0300a70f55af5","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
-https://livetv.hotstar.com/mp2/gec-india-1540068298/9f99e1af0bdc465b8a3015e3a1a689d8/index.mpd
 #EXTINF:-1 tvg-id="4247724" tvg-name="Real Sociedad Vs Getafe Cf" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4247724_53004_RS_GEF_FC-App.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",[DRM] Real Sociedad Vs Getafe Cf
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -66,6 +58,14 @@ https://prtstream-sports-channel.poonamchouhan076.workers.dev/?03vq6p6tbmkg6abtl
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?uh4ezx8f627b02dh80d6/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Alianza Lima – Universitario
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?rbgd38aq5lfbe3t5ttue/index.m3u8
+#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://img10.hotstar.com/image/upload/sources/r1/cms/prod/7819/1797079587819-h",IND vs SL [Hindi]
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=effcadcbcc634296a6cf65e231f10000:569c794c69ea496e9ad1887f557ea4dc
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest.type=mpd
+#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15
+#EXTHTTP:{"Cookie":"hdntl=exp=1797202144~acl=%2f*~id=f3522ed834bc33c1f092e2eebe0d04a7~data=hdntl~hmac=1d2961c9aea912c8855e9aaf17e11d1892a04eb275848f8263c0300a70f55af5","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
+https://livetv.hotstar.com/mp2/gec-india-1540068298/9f99e1af0bdc465b8a3015e3a1a689d8/index.mpd
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BYjU3OWNhNGQtNTZiYy00Zjk4LWJjZjQtZjYzYzhmZDhjMWU1XkEyXkFqcGc@._V1_FMjpg_UY711_.jpg" group-title="✨New Movies",Prahaar: The Untold Story of Ujjwal Nikam (2026)
 https://speedostream1.com/embed-9x2rq4eytjjs.html
 #EXTINF:-1 tvg-logo="https://i.ibb.co/276ZVLJQ/6555265252.jpg" group-title="✨New Movies",Cocktail (2026) Season 1 Part 1 (Ullu Originals)
@@ -949,6 +949,8 @@ https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_6
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249536_53075_SAU-W_WA-W_fc-web.jpg" group-title="✨Upcoming Events✨", South Australian Scorpions vs Western Australia Women (Women's National Cricket League, 2026/27) | 05:30:00 AM 16-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/10_web.png" group-title="✨Upcoming Events✨", LA vs BOS vs Palm Beach Gardens, FL (WTGL 2026) | 06:30:00 AM 16-12-
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png" group-title="✨Upcoming Events✨", UP Challengers vs Bengaluru Thunders (Super T10 League 2026) | 11:00:00 AM 16-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 group-title="Sports" tvg-logo="https://play-lh.googleusercontent.com/er4ksK8s_fxjt_TM-mtCKsxi6PU7JZ7JA3jR5z0t0XvL2nBcI5aqQYkrjw8IAklO_Nip1CnXDd6gd92GeoJwdg",PGA Tour
 https://dbrb49pjoymg4.cloudfront.net/10001/99991281/hls/playlist.m3u8?ads.xumo_channelId=99991281
