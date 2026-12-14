@@ -1,17 +1,17 @@
 #EXTM3U
 #EXTM3U
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030524/1796238121975912_ISL26_KeralaBlastersFC_vs_PunjabFC_landscape_thumb.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", Kerala Blasters FC vs Punjab FC - 14 Dec 2026 [ENG] - MG Indian Super League 2026-27
+https://sonyeventsglobal.akamaized.net/hls/live/2120300/footlive1412/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797296587~acl=/*~id=78988711821895309116022654810906~hmac=a18a8c9a3c7291f48fea3588c3c7f74ba56ac014c91d42ab428ca21154b9035f
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030524/1796238121975912_ISL26_KeralaBlastersFC_vs_PunjabFC_landscape_thumb.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", Kerala Blasters FC vs Punjab FC - 14 Dec 2026 [HIN] - MG Indian Super League 2026-27
+https://sonyeventsglobal.akamaized.net/hls/live/2120299/footlive1412/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797296587~acl=/*~id=78988711821895309116022654810906~hmac=a18a8c9a3c7291f48fea3588c3c7f74ba56ac014c91d42ab428ca21154b9035f
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030524/1796238121975912_ISL26_KeralaBlastersFC_vs_PunjabFC_landscape_thumb.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", Kerala Blasters FC vs Punjab FC - 14 Dec 2026 [MAL] - MG Indian Super League 2026-27
+https://sonyeventsglobal.akamaized.net/hls/live/2120307/footlive1412/MAL/std_lrh-800300010.m3u8?hdnea=exp=1797296587~acl=/*~id=78988711821895309116022654810906~hmac=a18a8c9a3c7291f48fea3588c3c7f74ba56ac014c91d42ab428ca21154b9035f
 #EXTINF:-1 tvg-id="4251577" tvg-name="Bihar Yoddhas Vs Delhi Legends" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Bihar Yoddhas Vs Delhi Legends
 https://in-mc-vod.fancode.com/mumbai/4251577_english_hls_873fae8f3b30394_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 tvg-id="4251644" tvg-name="Jwala Kings Vs Vedanta Royal" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_cricket-old.jpg" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Jwala Kings Vs Vedanta Royal
 https://in-mc-vod.fancode.com/mumbai/4251644_english_hls_2b69f82e0071660_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 tvg-id="4251426" tvg-name="Netherlands Women Vs Belgium Women" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251426_53183_NED-W_BEL-W_FC-App.jpg" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Netherlands Women Vs Belgium Women
 https://in-mc-vod.fancode.com/mumbai/4251426_english_hls_aab7f1496958746_2ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-#EXTINF:-1 tvg-id="B0HVD5VH7Q" tvg-name="Bangladesh U19 vs. Nepal U19" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.2ad7aa27-09d5-45ba-ab90-9012cf41d380/4/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", Bangladesh U19 vs. Nepal U19 [prime]
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd
 #EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://assets.dishhomego.com.np/f_webp,q_85,w_250/dhome/posters/44c5d57c-c3bd-4ea6-a367-52c4388e5287.jpg",Live-Rajasthan United vs. Bengaluru United-I-League Soccer
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://raw.githubusercontent.com/Prtstream820894/Prt-live/refs/heads/main/key.json
@@ -26,12 +26,12 @@ https://ottlive.dishhome.com.np/protected/jATOzZkB0RDJ74Ryniuo/dash/manifest.mpd
 #EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)
 #EXTHTTP:{"Cookie":"hdntl=exp=1797292868~acl=%2f*~id=de5ab34717c74d69e83fce82b904d8f5~data=hdntl~hmac=a19cd4cbe6353b651e221391ca52758cec4bc6fd94133b54bd3d032a3a2518e8","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
 https://livetv.hotstar.com/mp2/gec-india-1540068726/07582d46912e46cbb5f802923a0257d1/index.mpd
-#EXTINF:-1 tvg-id="wrestling-1" tvg-logo="https://watchwrestling.re/wp-content/uploads/2025/01/Watch-WWE-Raw-11325-–-13-January-2025.webp" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",WWE Raw 12/14/26 – 14th December 2026 [Stream 1 HD]
-https://point.fromthyheart.site/dailymotion/live/playlist/4.m3u8
-#EXTINF:-1 tvg-id="wrestling-2" tvg-logo="https://watchwrestling.re/wp-content/uploads/2025/01/Watch-WWE-Raw-11325-–-13-January-2025.webp" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",WWE Raw 12/14/26 – 14th December 2026 [Stream 4 HD]
+#EXTINF:-1 tvg-id="wrestling-1" tvg-logo="https://watchwrestling.re/wp-content/uploads/2025/01/Watch-WWE-Raw-11325-–-13-January-2025.webp" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",WWE Raw 12/14/26 – 14th December 2026 [Stream 4 HD]
 https://point.fromthyheart.site/dailymotion/live/playlist/1.m3u8
-#EXTINF:-1 tvg-id="wrestling-3" tvg-logo="https://watchwrestling.re/wp-content/uploads/2025/01/Watch-WWE-Raw-11325-–-13-January-2025.webp" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",WWE Raw 12/14/26 – 14th December 2026 [Stream 3 HD]
+#EXTINF:-1 tvg-id="wrestling-2" tvg-logo="https://watchwrestling.re/wp-content/uploads/2025/01/Watch-WWE-Raw-11325-–-13-January-2025.webp" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",WWE Raw 12/14/26 – 14th December 2026 [Stream 3 HD]
 https://point.fromthyheart.site/dailymotion/live/playlist/5.m3u8
+#EXTINF:-1 tvg-id="wrestling-3" tvg-logo="https://watchwrestling.re/wp-content/uploads/2025/01/Watch-WWE-Raw-11325-–-13-January-2025.webp" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",WWE Raw 12/14/26 – 14th December 2026 [Stream 4 FHD]
+https://point.fromthyheart.site/dailymotion/live/playlist/4.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Obolon – Epitsentr
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?qa3l60aq9kivgb8yy3i6/index.m3u8
 #EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://img10.hotstar.com/image/upload/sources/r1/cms/prod/7819/1797079587819-h",IND vs SL [Hindi]
@@ -222,8 +222,6 @@ https://pixeldrain.dev/api/file/sL5N4fYG?download
 https://pixeldrain.dev/api/file/MU2FitMd?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6172.png"  group-title="🎬 new 4k",Bad Day (2026) (Hindi + English) Dual Audio Hollywood Movie HD ESub
 https://pixeldrain.dev/api/file/cUYXQdA3?download
-#EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6170.png"  group-title="🎬 new 4k",Secret of Kalinga (2026) (Hindi + Malayalam) Dual Audio UnCut South Movie HD ESub [720p]
-https://pixeldrain.dev/api/file/YrmXtdhb?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6171.png"  group-title="🎬 new 4k",Proxies (2026) (Hindi + English) Dual Audio Hollywood Movie HD ESub [720p]
 https://pixeldrain.dev/api/file/PX36iTgs?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6096.png"  group-title="🎬 new 4k",O.M - Operation Mole (2026) South (Clear) Dubbed Movie HDRip
@@ -274,8 +272,6 @@ https://pixeldrain.dev/api/file/2YzGAfPT?download
 https://pixeldrain.dev/api/file/aZQTxefV?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6140.png"  group-title="🎬 new 4k",Dalimb (2026) Bollywood Hindi Movie HD ESub
 https://pixeldrain.dev/api/file/DC1kJgXv?download
-#EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6141.png"  group-title="🎬 new 4k",Summer Holidays (2026) (Hindi + Telugu) Dual Audio UnCut South Movie HD ESub [720p]
-https://pixeldrain.dev/api/file/mJTBpEsa?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6138.png"  group-title="🎬 new 4k",My Crazy Feminist Girlfriend (2026) (Hindi + English) Dual Audio Hollywood Movie HD ESub
 https://pixeldrain.dev/api/file/j4JioRHP?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6136.png"  group-title="🎬 new 4k",1917 (2019) (Hindi HQ + English) Dual Audio Hollywood Movie BluRay HD ESub [720p]
@@ -290,14 +286,12 @@ https://pixeldrain.dev/api/file/WZV3wmCv?download
 https://pixeldrain.dev/api/file/u8wDDhZd?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6126.png"  group-title="🎬 new 4k",He Is Psychometric S01 (2019) (Hindi + Korean) Dual Audio Completed Web Series HEVC ESub
 https://pixeldrain.dev/api/file/nbcGxHXY?download
-#EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6113.png"  group-title="🎬 new 4k",Gunmaaster G9 (2026) Bollywood Hindi Movie PreDvD [720p]
-https://pixeldrain.dev/api/file/j5WWszTz?download
+#EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6113.png"  group-title="🎬 new 4k",Gunmaaster G9 (2026) Bollywood Hindi Movie PreDvD
+https://pub-abec1b9cb50f4a8f863b0d35e1c3bd25.r2.dev/q8hukg/%28FilmyFly.CA%29%20Gunmaaster%20G9%20%282026%29%20Bollywood%20Hindi%20Movie%20PreDvD%201080p.mkv?expired=H6b1fd9ad1ba674.6954219298c3e190f492736c&userid=3936922961369&vaid=6b1fd9ad1ba880.57361642
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6124.png"  group-title="🎬 new 4k",The Narmada Story (2026) Bollywood Hindi Movie HD ESub
 https://pixeldrain.dev/api/file/qTjiywFf?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6123.png"  group-title="🎬 new 4k",Ishaara - A Campus Beats Movie (2026) Bollywood Hindi Movie HD ESub [720p]
 https://pixeldrain.dev/api/file/eEprp3wV?download
-#EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6109.png"  group-title="🎬 new 4k",Drishyam 3 - The Conclusion (2026) Bollywood Hindi Movie HD ESub [720p]
-https://pixeldrain.dev/api/file/4ZWDXcDi?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6125.png"  group-title="🎬 new 4k",Ice Cream Man (2026) (Hindi + English) Dual Audio Hollywood Movie BluRay HD ESub
 https://pixeldrain.dev/api/file/DPQA7hEk?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6122.png"  group-title="🎬 new 4k",Sense and Sensibility (2026) (Hindi + English) Dual Audio Hollywood Movie HD ESub
@@ -332,8 +326,6 @@ https://pixeldrain.dev/api/file/fLG7ccE4?download
 https://pixeldrain.dev/api/file/q4F4LBQR?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6098.png"  group-title="🎬 new 4k",Clashing Through the Snow (2026) (Hindi + English) Dual Audio Hollywood Movie HD ESub [720p]
 https://pixeldrain.dev/api/file/HFjhSQDA?download
-#EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6099.png"  group-title="🎬 new 4k",The Social Reckoning (2026) (Hindi + English) Dual Audio Hollywood Movie HD ESub [720p]
-https://pixeldrain.dev/api/file/gzxHamTq?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6118.png"  group-title="🎬 new 4k",Singh vs Kaur 2 (2026) Panjabi Movie HD ESub
 https://pixeldrain.dev/api/file/yrZw57sR?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6097.png"  group-title="🎬 new 4k",Mayookha (2026) (Hindi + Telugu) Dual Audio UnCut South Movie HD ESub
@@ -366,8 +358,6 @@ https://pixeldrain.dev/api/file/z2UyUuFd?download
 https://pixeldrain.dev/api/file/kFcw1iUx?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6088.png"  group-title="🎬 new 4k",Marrow (2026) (Hindi + English) Dual Audio Hollywood Movie HD ESub
 https://pixeldrain.dev/api/file/rJCVbe3g?download
-#EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5750.png"  group-title="🎬 new 4k",Raakaasa (2026) (Hindi + Telugu) Dual Audio UnCut South Movie HD ESub [720p]
-https://pixeldrain.dev/api/file/hn5GbpbC?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6064.png"  group-title="🎬 new 4k",Ranabaali (2026) (Hindi + Telugu) Dual Audio UnCut South Movie HD ESub [720p]
 https://pixeldrain.dev/api/file/8J7Nrzfi?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6074.png"  group-title="🎬 new 4k",The Third Murder (2026) (Hindi + Malayalam) Dual Audio UnCut South Movie HD ESub [720p]
@@ -394,8 +384,6 @@ https://pixeldrain.dev/api/file/CdEB9fiz?download
 https://pixeldrain.dev/api/file/VN1azbQG?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6062.png"  group-title="🎬 new 4k",Jailer 2 (2026) (Hindi + Tamil) Dual Audio UnCut South Movie HD ESub [720p]
 https://pixeldrain.dev/api/file/YNUxBtu8?download
-#EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6063.png"  group-title="🎬 new 4k",Parivarik ManuRanjan (2026) Bollywood Hindi Movie HD ESub [720p]
-https://pixeldrain.dev/api/file/wZqyzFDB?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6061.png"  group-title="🎬 new 4k",Sardaar Ji 3 (2025) Panjabi Movie HD ESub [720p]
 https://pixeldrain.dev/api/file/13aT3DhK?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6060.png"  group-title="🎬 new 4k",Blind Game (2026) Bollywood Hindi Movie HD ESub
@@ -404,8 +392,6 @@ https://pixeldrain.dev/api/file/KmKRbGsm?download
 https://pixeldrain.dev/api/file/NS9J5JFY?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6055.png"  group-title="🎬 new 4k",Parasakthi (2026) (Hindi + Tamil) Dual Audio UnCut South Movie HD ESub [720p]
 https://pixeldrain.dev/api/file/gLr7hHpL?download
-#EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6059.png"  group-title="🎬 new 4k",Lucky Man (2023) (Hindi + Tamil) Dual Audio UnCut South Movie HD ESub [720p]
-https://pixeldrain.dev/api/file/BvrXYtpt?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6054.png"  group-title="🎬 new 4k",Viruman (2022) (Hindi + Tamil) Dual Audio UnCut South Movie HD ESub [720p]
 https://pixeldrain.dev/api/file/XfTKHKLH?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6058.png"  group-title="🎬 new 4k",Other Mommy (2026) (Hindi + English) Dual Audio Hollywood Movie HD ESub [720p]
@@ -430,8 +416,6 @@ https://pixeldrain.dev/api/file/P6EF948W?download
 https://pixeldrain.dev/api/file/C4Are72r?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6043.png"  group-title="🎬 new 4k",Campus Drivers S01 (2026) Hindi Completed Web Series HEVC ESub
 https://pixeldrain.dev/api/file/PDe9m3UZ?download
-#EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6041.png"  group-title="🎬 new 4k",The Vvaan (2026) Bollywood Hindi Movie HD ESub [720p]
-https://pixeldrain.dev/api/file/wJZctFkU?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6036.png"  group-title="🎬 new 4k",Meesaya Murukku 2 (2026) (Hindi + Tamil) Dual Audio UnCut South Movie HD ESub [720p]
 https://pixeldrain.dev/api/file/TiPK7MXU?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6042.png"  group-title="🎬 new 4k",Nooru Kodi Vaanavil (2026) (Hindi + Tamil) Dual Audio UnCut South Movie HD ESub
@@ -490,8 +474,6 @@ https://pixeldrain.dev/api/file/zcnu4wSx?download
 https://pixeldrain.dev/api/file/oxF7HTib?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6015.png"  group-title="🎬 new 4k",All That We Never Were (2026) (Hindi + Spanish) Dual Audio Hollywood Movie HD ESub [720p]
 https://pixeldrain.dev/api/file/Qb1GbDLH?download
-#EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6022.png"  group-title="🎬 new 4k",Apocalypse Z - New World (2026) (Hindi + English) Dual Audio Hollywood Movie HD ESub [720p]
-https://pixeldrain.dev/api/file/iMNZoKqT?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6009.png"  group-title="🎬 new 4k",Immortal (2026) (Hindi + Tamil) Dual Audio UnCut South Movie HD ESub [720p]
 https://pixeldrain.dev/api/file/eWmB6Wfv?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6023.png"  group-title="🎬 new 4k",The Birthday Gift (2026) (Hindi + English) Dual Audio Hollywood Movie HD ESub [720p]
@@ -514,8 +496,6 @@ https://pixeldrain.dev/api/file/7epzQsvT?download
 https://pixeldrain.dev/api/file/yvwVh9gT?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5999.png"  group-title="🎬 new 4k",Churuli (2021) (Hindi + Malayalam) Dual Audio UnCut South Movie HD ESub [720p]
 https://pixeldrain.dev/api/file/qYt3mDZ9?download
-#EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5998.png"  group-title="🎬 new 4k",Verity (2026) (Hindi + English) Dual Audio Hollywood Movie HD ESub [720p]
-https://pixeldrain.dev/api/file/bRDXeeb3?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5997.png"  group-title="🎬 new 4k",Little Thomas (2026) Bollywood Hindi Movie HQCam
 https://pixeldrain.dev/api/file/1Je5swg4?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5995.png"  group-title="🎬 new 4k",Tu Hai Meri Kiran (2026) Bollywood Hindi Movie HQCam
@@ -590,12 +570,6 @@ https://pixeldrain.dev/api/file/F4aiEArA?download
 https://pixeldrain.dev/api/file/EeGeopbF?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6092.png"  group-title="🎬 new 4k",Dhindora S01 (2021) Hindi Completed Web Series HEVC ESub
 https://pixeldrain.dev/api/file/2R53etPj?download
-#EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6007.png"  group-title="🎬 new 4k",Pani (2024) (Hindi + Malayalam) Dual Audio UnCut South Movie HD ESub [720p]
-https://pixeldrain.dev/api/file/WTBAFjmi?download
-#EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5961.png"  group-title="🎬 new 4k",Maaveeran (2023) (Hindi + Tamil) Dual Audio UnCut South Movie HD ESub [720p]
-https://pixeldrain.dev/api/file/1rgsA7yS?download
-#EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5797.png"  group-title="🎬 new 4k",Vishwanath and Sons (2026) (Hindi + Tamil) Dual Audio UnCut South Movie HD ESub [720p]
-https://pixeldrain.dev/api/file/uepoHEYY?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5801.png"  group-title="🎬 new 4k",The Revolutionaries S01 (2026) Hindi Completed Web Series HEVC ESub
 https://pixeldrain.dev/api/file/BPUMpyCH?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5991.png"  group-title="🎬 new 4k",Thunivu (2023) (Hindi + Tamil) Dual Audio UnCut South Movie HD ESub [720p]
@@ -672,8 +646,6 @@ https://pixeldrain.dev/api/file/rqMtHhwK?download
 https://pixeldrain.dev/api/file/9YXWP6gN?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5755.png"  group-title="🎬 new 4k",Twilight (2008) (Hindi + English) Dual Audio Hollywood Movie HD ESub
 https://pixeldrain.dev/api/file/NTYjEcfk?download
-#EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5752.png"  group-title="🎬 new 4k",The Orphans (2025) (Hindi + English) Dual Audio Hollywood Movie HD ESub [720p]
-https://pixeldrain.dev/api/file/feKkj8Xp?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5753.png"  group-title="🎬 new 4k",Margin Call (2011) (Hindi + English) Dual Audio Hollywood Movie BluRay HD ESub
 https://pixeldrain.dev/api/file/8JM1MMng?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5754.png"  group-title="🎬 new 4k",Badland (2019) (Hindi + English) Dual Audio Hollywood Movie BluRay HD ESub
@@ -722,8 +694,6 @@ https://pixeldrain.dev/api/file/gEg7huxa?download
 https://pixeldrain.dev/api/file/YBHVLjZD?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5718.png"  group-title="🎬 new 4k",Surrender (2025) (Hindi + Tamil) Dual Audio UnCut South Movie HD ESub
 https://pixeldrain.dev/api/file/NYwcV1YK?download
-#EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5704.png"  group-title="🎬 new 4k",CSI Sanatan (2023) (Hindi + Telugu) Dual Audio UnCut South Movie HD ESub [720p]
-https://pixeldrain.dev/api/file/oXfzLpjE?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5703.png"  group-title="🎬 new 4k",Evil Dead Burn (2026) (Hindi + English) Dual Audio Hollywood Movie HD ESub [720p]
 https://pixeldrain.dev/api/file/w5N1u61Q?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5689.png"  group-title="🎬 new 4k",Samara (2023) (Hindi + Malayalam) Dual Audio UnCut South Movie HD ESub [720p]
@@ -738,8 +708,6 @@ https://pixeldrain.dev/api/file/j2dvfva8?download
 https://pixeldrain.dev/api/file/pkX8cvbj?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5669.png"  group-title="🎬 new 4k",Pyaar Prema Kalyanam (2026) (Hindi + Tamil) Dual Audio UnCut South Movie HD ESub [720p]
 https://pixeldrain.dev/api/file/3J2BABTn?download
-#EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5677.png"  group-title="🎬 new 4k",Backrooms (2026) (Hindi + English) Dual Audio Hollywood Movie HD ESub [720p]
-https://pixeldrain.dev/api/file/sQnrgRrk?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5676.png"  group-title="🎬 new 4k",Somebody (2024) (Hindi + Korean) Dual Audio Hollywood Movie HD ESub [720p]
 https://pixeldrain.dev/api/file/q2KL7xs2?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5725.png"  group-title="🎬 new 4k",White House Down (2013) (Hindi + English) Dual Audio Hollywood Movie BluRay HD ESub
@@ -760,8 +728,6 @@ https://pixeldrain.dev/api/file/w9vdZK5Y?download
 https://pixeldrain.dev/api/file/4vcXJF1X?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5671.png"  group-title="🎬 new 4k",The Great Grand Superhero (2026) Bollywood Hindi Movie HD ESub
 https://pixeldrain.dev/api/file/JngDRwDP?download
-#EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5659.png"  group-title="🎬 new 4k",Dheeram (2025) (Hindi + Malayalam) Dual Audio UnCut South Movie HD ESub [720p]
-https://pixeldrain.dev/api/file/XLtCphFB?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5682.png"  group-title="🎬 new 4k",Bury The Devil (2026) (Hindi + English) Dual Audio Hollywood Movie HD ESub [720p]
 https://pixeldrain.dev/api/file/mzAZFRni?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5681.png"  group-title="🎬 new 4k",Snake Woman (2025) (Hindi + Chinese) Dual Audio Hollywood Movie HD ESub [720p]
@@ -800,10 +766,6 @@ https://pixeldrain.dev/api/file/rJGdfaPr?download
 https://pixeldrain.dev/api/file/iuqrVUUm?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5622.png"  group-title="🎬 new 4k",Dont Say Good Luck (2026) (Hindi + English) Dual Audio Hollywood Movie HD ESub [720p]
 https://pixeldrain.dev/api/file/6vANJi1K?download
-#EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5711.png"  group-title="🎬 new 4k",Indra (2002) (Hindi + Telugu) Dual Audio UnCut South Movie HD ESub [720p]
-https://pixeldrain.dev/api/file/nMEW7JJr?download
-#EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5617.png"  group-title="🎬 new 4k",Moda Kavida Vatavarana (2026) (Hindi + Kannada) Dual Audio UnCut South Movie HD ESub [720p]
-https://pixeldrain.dev/api/file/emRpYoYY?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5633.png"  group-title="🎬 new 4k",Ranapati Shivray Swari Agra (2026) (Hindi + Marathi) Dual Audio UnCut Movie HD ESub [720p]
 https://pixeldrain.dev/api/file/Tsecauk9?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5612.png"  group-title="🎬 new 4k",Achyuta Avataaram (2026) (Hindi + Malayalam) Dual Audio UnCut South Movie HD ESub [720p]
@@ -820,18 +782,12 @@ https://pixeldrain.dev/api/file/hpnD7v5z?download
 https://pixeldrain.dev/api/file/VADyhat3?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5632.png"  group-title="🎬 new 4k",The Death of Robin Hood (2026) (Hindi + English) Dual Audio Hollywood Movie HD ESub [720p]
 https://pixeldrain.dev/api/file/37XkMFmu?download
-#EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5631.png"  group-title="🎬 new 4k",Green Snake (2025) (Hindi + Chinese) Dual Audio Hollywood Movie HD ESub [720p]
-https://pixeldrain.dev/api/file/gQCAjuBp?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5620.png"  group-title="🎬 new 4k",Awarapan (2007) Bollywood Hindi Movie HD ESub [720p]
 https://pixeldrain.dev/api/file/hFAAJqUt?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5607.png?dl1"  group-title="🎬 new 4k",Jumper (2026) Bollywood Hindi Movie HD ESub
 https://pixeldrain.dev/api/file/yYhekdih?download
-#EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5605.png"  group-title="🎬 new 4k",Aakhri Sawal (2026) Bollywood Hindi Movie HD ESub [720p]
-https://pixeldrain.dev/api/file/5tVyAx38?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5606.png"  group-title="🎬 new 4k",In the Grey (2026) (Hindi + English) Dual Audio Hollywood Movie HD ESub
 https://pixeldrain.dev/api/file/hJcYSKzY?download
-#EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5217.png"  group-title="🎬 new 4k",Euphoria (2026) (Hindi + Telugu) Dual Audio UnCut South Movie HD ESub [720p]
-https://pixeldrain.dev/api/file/2zbbhofL?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5534.png"  group-title="🎬 new 4k",Balan - The Boy (2026) (Hindi + Malayalam) Dual Audio UnCut South Movie HD ESub
 https://pixeldrain.dev/api/file/CetGBgMi?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5603.png"  group-title="🎬 new 4k",Pongala (2025) (Hindi + Malayalam) Dual Audio UnCut South Movie HD ESub [720p]
@@ -848,7 +804,7 @@ https://pixeldrain.dev/api/file/WjtvtgPc?download
 https://pixeldrain.dev/api/file/T9GqF9Ww?download
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031061/1797223564431166_AWCU19_India_vs_Thailand_Promo_landscape_thumb_dated.jpg" group-title="✨Upcoming Events✨", Upcoming India vs Thailand DP World Women's U Cup 2026 | 19 Asia
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
-#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000026531/1792220168107930_Indian_Super_League_Football_Landscape_Thumb_Dated.jpg" group-title="✨Upcoming Events✨", Upcoming - MG Indian Super League 2026-27 | 14 Dec Upcoming
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031087/179724316462758_ISL26_Chennaiyin-FC-vs-Inter-Kashi_promo_DDT_landscape_thumb.jpg" group-title="✨Upcoming Events✨", Upcoming - MG Indian Super League 2026-27 | 14 Dec Upcoming
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030776/1796717852920635_asia_cup_champions_india_oct_2025_landscape_thumbnail.jpg" group-title="✨Upcoming Events✨", Upcoming - Asia Cup 2027 | 14 Dec Upcoming
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
@@ -858,7 +814,7 @@ https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_6
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249535_53075_AM-W_NSW-W_fc-web.jpg" group-title="✨Upcoming Events✨", ACT Meteors vs New South Wales Breakers (Women's National Cricket League, 2026/27) | 04:30:00 AM 15-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_cricket-old.jpg" group-title="✨Upcoming Events✨", Sri Lanka Women vs Australia Women (Australia Women tour of Sri Lanka, 2026) | 10:00:00 AM 15-12-
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/SLvsAUSWeb.png" group-title="✨Upcoming Events✨", Sri Lanka Women vs Australia Women (Australia Women tour of Sri Lanka, 2026) | 10:00:00 AM 15-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/FIH_PRO_league_Men_2026_FC-WEB.jpg" group-title="✨Upcoming Events✨", Netherlands vs Belgium (FIH Pro League Men's Season 8 2026) | 07:00:00 PM 14-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
@@ -6010,12 +5966,6 @@ https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF9
 https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/voadoc.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Voice of America | VOA TV" tvg-logo="https://www.jagobd.com/wp-content/uploads/2019/10/vooa-150x150.jpg?x89217" group-title="🇧🇩BD User",Voice of America | VOA TV
 https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/voa.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="B0HVD5VH7Q" tvg-name="Bangladesh U19 vs. Nepal U19" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.2ad7aa27-09d5-45ba-ab90-9012cf41d380/4/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="🇧🇩BD User",Bangladesh U19 vs. Nepal U19
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd
 #EXTINF:-1 tvg-id="ten_cricket_hd" tvg-name="Ten Cricket HD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_02acdeae59c623909174fee5049a47ae_goplay_ten_ckt_logo.png",Ten Cricket HD
 https://drk6xq0vhn.gpcdn.net/hls/ten_cricket_hd.m3u8
 #EXTINF:-1 tvg-id="sony_sports_ten_5_hd" tvg-name="Sony Sports Ten 5 HD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2025/11/09/images_35c210582ce0f2725636ea0b92623692_goplay_thumbnail_0008_sony_sports_ten_5_hd.jpg",Sony Sports Ten 5 HD
