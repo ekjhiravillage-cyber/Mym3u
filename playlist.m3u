@@ -1,11 +1,11 @@
 #EXTM3U
 #EXTM3U
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030524/1796238121975912_ISL26_KeralaBlastersFC_vs_PunjabFC_landscape_thumb.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", Kerala Blasters FC vs Punjab FC - 14 Dec 2026 [ENG] - MG Indian Super League 2026-27
-https://sonyeventsglobal.akamaized.net/hls/live/2120300/footlive1412/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797303861~acl=/*~id=65971003774319076580742443442675~hmac=709ccfcde1851687269669708d692158b7baece380b85e0eaf129bbf9b0ff88f
+https://sonyeventsglobal.akamaized.net/hls/live/2120300/footlive1412/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797304467~acl=/*~id=60505130877895969936857703745479~hmac=c6a5f200b9e3c5de315b35bdb1453b4a3d3d7067e8991d9e826f9ef1b295255c
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030524/1796238121975912_ISL26_KeralaBlastersFC_vs_PunjabFC_landscape_thumb.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", Kerala Blasters FC vs Punjab FC - 14 Dec 2026 [HIN] - MG Indian Super League 2026-27
-https://sonyeventsglobal.akamaized.net/hls/live/2120299/footlive1412/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797303861~acl=/*~id=65971003774319076580742443442675~hmac=709ccfcde1851687269669708d692158b7baece380b85e0eaf129bbf9b0ff88f
+https://sonyeventsglobal.akamaized.net/hls/live/2120299/footlive1412/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797304467~acl=/*~id=60505130877895969936857703745479~hmac=c6a5f200b9e3c5de315b35bdb1453b4a3d3d7067e8991d9e826f9ef1b295255c
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030524/1796238121975912_ISL26_KeralaBlastersFC_vs_PunjabFC_landscape_thumb.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", Kerala Blasters FC vs Punjab FC - 14 Dec 2026 [MAL] - MG Indian Super League 2026-27
-https://sonyeventsglobal.akamaized.net/hls/live/2120307/footlive1412/MAL/std_lrh-800300010.m3u8?hdnea=exp=1797303861~acl=/*~id=65971003774319076580742443442675~hmac=709ccfcde1851687269669708d692158b7baece380b85e0eaf129bbf9b0ff88f
+https://sonyeventsglobal.akamaized.net/hls/live/2120307/footlive1412/MAL/std_lrh-800300010.m3u8?hdnea=exp=1797304467~acl=/*~id=60505130877895969936857703745479~hmac=c6a5f200b9e3c5de315b35bdb1453b4a3d3d7067e8991d9e826f9ef1b295255c
 #EXTINF:-1 tvg-id="4251644" tvg-name="Jwala Kings Vs Vedanta Royal" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251644_53191_JWK_VER_FC-App.png" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Jwala Kings Vs Vedanta Royal
 https://in-mc-vod.fancode.com/mumbai/4251644_english_hls_2b69f82e0071660_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 tvg-id="4251078" tvg-name="Dubai Capitals Vs Abu Dhabi Knight Riders" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251078_53162_ADKR_DC_FC-APP.jpg" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Dubai Capitals Vs Abu Dhabi Knight Riders
@@ -48,12 +48,6 @@ https://livetv.hotstar.com/mp2/gec-india-1540073624/4a56d383d1074f3d908a7f9b7a33
 #EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)
 #EXTHTTP:{"Cookie":"hdntl=exp=1797292868~acl=%2f*~id=de5ab34717c74d69e83fce82b904d8f5~data=hdntl~hmac=a19cd4cbe6353b651e221391ca52758cec4bc6fd94133b54bd3d032a3a2518e8","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
 https://livetv.hotstar.com/mp1/gec-india-1540068723/bf078703201f419b89e87fedda08b8f1/index.mpd
-#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPmrDTFULS06Piyyf6jVUULReD8DPSFDL52Spf3yNH6RBmW__2rRv1lB0y&s=10",Live-Netherlands vs. Belgium-FIH Pro League
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest.type=mpd
-https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/cricket.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Abu Dhabi Knight Riders – Dubai Capitals
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?gh7jb27f0b624wx9gz70/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Montenegro (W) – Romania (W)
@@ -912,13 +906,13 @@ https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_6
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251646_53191_ROS_GAW_FC-Web.png" group-title="✨Upcoming Events✨", Roorkee Striker vs Ganga Warriors (Haridwar T20 League 2026) | 05:00:00 PM 15-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251427_53183_SPA-W_GER-W_FC-WEB.jpg" group-title="✨Upcoming Events✨", Spain Women vs Germany Women (FIH Pro League Women's Season 8 2026) | 09:30:00 PM 14-12-
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/WI-vs-PAK_odi_fc-web.png" group-title="✨Upcoming Events✨", West Indies Women vs Pakistan Women (Pakistan Women tour of West Indies, 2026) | 11:30:00 PM 15-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png" group-title="✨Upcoming Events✨", Delhi Legends vs Chennai Kings (Super T10 League 2026) | 08:00:00 PM 15-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250993_53025_HAZ_ALQ_FC-Web_1795077036357.png" group-title="✨Upcoming Events✨", Al-Hazem FC vs Al-Qadsiah FC (Roshn Saudi League 2026-2027) | 08:20:00 PM 15-12-
-https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251427_53183_SPA-W_GER-W_FC-WEB.jpg" group-title="✨Upcoming Events✨", Spain Women vs Germany Women (FIH Pro League Women's Season 8 2026) | 09:30:00 PM 14-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250994_53025_AAS_ETT_FC-Web_1795077036222.png" group-title="✨Upcoming Events✨", Al-Ahli Saudi FC vs Al-Ettifaq (Roshn Saudi League 2026-2027) | 11:00:00 PM 15-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
