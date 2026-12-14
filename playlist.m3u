@@ -4,6 +4,12 @@
 https://sonyeventsglobal.akamaized.net/hls/live/2120306/criclive1412/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797280839~acl=/*~id=24459271594394412666075719056253~hmac=0b0dd49e66d73fbd894d019504975cc35c8384b96570e184acc5d47cd05bf639
 #EXTINF:-1 tvg-id="4251576" tvg-name="Chennai Kings Vs Up Challengers" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Chennai Kings Vs Up Challengers
 https://in-mc-vod.fancode.com/mumbai/4251576_english_hls_cd3b74ad9532539_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#EXTINF:-1 tvg-id="B0HSK65YXM" tvg-name="ACC Women's U19 Asia Cup 2026 - 7th Match - Sri Lanka Women U19 vs United Arab Emirates Women U19" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.6c2ef112-ccde-497b-9135-3ea094908495/1/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", ACC Women's U19 Asia Cup 2026 - 7th Match - Sri Lanka Women U19 vs United Arab Emirates Women U19 [cricbuz]
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=885f78660110060c866e1e6eb8e431ba:f8857fe9780d80973d5a06ec816bf10a
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/jcjmdnkrqe/out/v1/688e67968dc249d9a492e7cbbd7aa6e5/cenc.mpd
 #EXTINF:-1 tvg-id="B0HRQ3JRC5" tvg-name="Sri Lanka U19 vs. United States U19" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.936f8818-55fc-4b1e-9292-19f6b66eeaee/4/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", Sri Lanka U19 vs. United States U19 [prime]
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -878,19 +884,19 @@ https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_6
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251426_53183_NED-W_BEL-W_FC-WEB.jpg" group-title="✨Upcoming Events✨", Netherlands Women vs Belgium Women (FIH Pro League Women's Season 8 2026) | 04:30:00 PM 14-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251427_53183_SPA-W_GER-W_FC-WEB.jpg" group-title="✨Upcoming Events✨", Spain Women vs Germany Women (FIH Pro League Women's Season 8 2026) | 09:30:00 PM 14-12-
-https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png" group-title="✨Upcoming Events✨", Bihar Yoddhas vs Mumbai Xtreme (Super T10 League 2026) | 05:00:00 PM 15-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_cricket-old.jpg" group-title="✨Upcoming Events✨", Roorkee Striker vs Ganga Warriors (Haridwar T20 League 2026) | 05:00:00 PM 15-12-
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251427_53183_SPA-W_GER-W_FC-WEB.jpg" group-title="✨Upcoming Events✨", Spain Women vs Germany Women (FIH Pro League Women's Season 8 2026) | 09:30:00 PM 14-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png" group-title="✨Upcoming Events✨", Delhi Legends vs Chennai Kings (Super T10 League 2026) | 08:00:00 PM 15-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250993_53025_HAZ_ALQ_FC-Web_1795077036357.png" group-title="✨Upcoming Events✨", Al-Hazem FC vs Al-Qadsiah FC (Roshn Saudi League 2026-2027) | 08:20:00 PM 15-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249839_53101_ADL_BRB_fc-Web_1792223292102.jpg" group-title="✨Upcoming Events✨", Adelaide United vs Brisbane Roar (A-League 2026-27) | 02:00:00 PM 15-12-
-https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/WI-vs-PAK_odi_fc-web.png" group-title="✨Upcoming Events✨", West Indies Women vs Pakistan Women (Pakistan Women tour of West Indies, 2026) | 11:30:00 PM 15-12-
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249839_53101_ADL_BRB_fc-Web_1792223292102.jpg" group-title="✨Upcoming Events✨", Adelaide United vs Brisbane Roar (A-League 2026-27) | 02:00:00 PM 15-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250994_53025_AAS_ETT_FC-Web_1795077036222.png" group-title="✨Upcoming Events✨", Al-Ahli Saudi FC vs Al-Ettifaq (Roshn Saudi League 2026-2027) | 11:00:00 PM 15-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
@@ -913,6 +919,8 @@ https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_6
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png" group-title="✨Upcoming Events✨", UP Challengers vs Bengaluru Thunders (Super T10 League 2026) | 11:00:00 AM 16-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251103_53163_YSG_ROS_fc-web.jpg" group-title="✨Upcoming Events✨", Yalla Shabab Giants vs Royal Oman Stallions (Oman D20 2026) | 11:30:00 AM 16-12-
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251269_53175_THU_STR_fc-web.jpg" group-title="✨Upcoming Events✨", Sydney Thunder vs Adelaide Strikers (Big Bash League, 2026/27) | 01:45:00 PM 16-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 group-title="Sports" tvg-logo="https://play-lh.googleusercontent.com/er4ksK8s_fxjt_TM-mtCKsxi6PU7JZ7JA3jR5z0t0XvL2nBcI5aqQYkrjw8IAklO_Nip1CnXDd6gd92GeoJwdg",PGA Tour
 https://dbrb49pjoymg4.cloudfront.net/10001/99991281/hls/playlist.m3u8?ads.xumo_channelId=99991281
