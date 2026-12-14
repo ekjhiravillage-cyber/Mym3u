@@ -10,6 +10,8 @@ https://sonyeventsglobal.akamaized.net/hls/live/2120307/footlive1412/MAL/std_lrh
 https://in-mc-vod.fancode.com/mumbai/4251577_english_hls_873fae8f3b30394_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 tvg-id="4251644" tvg-name="Jwala Kings Vs Vedanta Royal" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251644_53191_JWK_VER_FC-App.png" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Jwala Kings Vs Vedanta Royal
 https://in-mc-vod.fancode.com/mumbai/4251644_english_hls_2b69f82e0071660_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#EXTINF:-1 tvg-id="4251356" tvg-name="Netherlands Vs Belgium" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/FIH_PRO_league_Men_2026_FC-WEB.jpg" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Netherlands Vs Belgium
+https://in-mc-vod.fancode.com/mumbai/4251356_english_hls_1a6c9bae5513426_2ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://assets.dishhomego.com.np/f_webp,q_85,w_250/dhome/posters/44c5d57c-c3bd-4ea6-a367-52c4388e5287.jpg",Live-Rajasthan United vs. Bengaluru United-I-League Soccer
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://raw.githubusercontent.com/Prtstream820894/Prt-live/refs/heads/main/key.json
