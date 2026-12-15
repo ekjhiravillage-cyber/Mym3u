@@ -40,8 +40,20 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yhzqmu3yn7/out/v1
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
 https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd
+#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/7266/1783001217266-h",Liverpool v Brighton &amp; Hove Albion-Premier League: Match Highlights
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=9bced3f4d794419e99012ad6c1090000:c4c7f22fc71445c28ea15cb3fdb1b3be
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest.type=mpd
+#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)
+#EXTHTTP:{"Cookie":"hdntl=exp=1797422474~acl=%2f*~id=50b7afd345c14d9986c243c64b174457~data=hdntl~hmac=8500a3688fc11f228df97fa4967a442e69aa8d2b10feb0d1888ea0df7f471612","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
+https://livetv.hotstar.com/mp2/gec-india-1540068726/07582d46912e46cbb5f802923a0257d1/index.mpd
 #EXTINF:-1 tvg-name="Sony Sports 3 Hindi" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/24_274.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Live-Indian Softball Cricket League-Indian Softball Cricket League
 https://dishmt.slivcdn.com/hls/live/2020592/TEN3SD/master.m3u8?hdnea=exp=1797376318~acl=/*~id=74026383509053853134147500255376~hmac=ea502623c4af05e9e0a4c88507ccd5d98b677b8e15c2e3140924d201afdee592
+#EXTINF:-1 tvg-name="Sony Sports 1" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/20_262.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Live-Kolkata Thunderbolts vs. Goa Guardians-Prime Volleyball League
+https://dishmt.slivcdn.com/hls/live/2011739/TEN1SD/master.m3u8?hdnea=exp=1797376318~acl=/*~id=74026383509053853134147500255376~hmac=ea502623c4af05e9e0a4c88507ccd5d98b677b8e15c2e3140924d201afdee592
+#EXTINF:-1 tvg-name="Sony Sports 4 Tamil" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/38_275.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Live-Kolkata Thunderbolts vs. Goa Guardians-Prime Volleyball League
+https://dishmt.slivcdn.com/hls/live/2020437/ten4sd/master.m3u8?hdnea=exp=1797376318~acl=/*~id=74026383509053853134147500255376~hmac=ea502623c4af05e9e0a4c88507ccd5d98b677b8e15c2e3140924d201afdee592
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/cricket.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",New Zealand (W) – Bangladesh (W)
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?d8a38298674a349f2dcc/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/cricket.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Brisbane Heat – Sydney Sixers
@@ -5324,8 +5336,6 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/DD_SATHEE_7_MOB/WDVLive/index.mpd
 https://jiotvmblive.cdn.jio.com/bpk-tv/DD_SATHEE_8_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="tapmad-20392" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797232110540x302.jpg" group-title="🇧🇩BD User",Mohammedan SC Ltd vs City Club - MATCHDAY 8 - Federation Cup 2026/27
 https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8
-#EXTINF:-1 tvg-id="1090559396_ENG" tvg-name="Pakistan vs Indonesia - 15 Dec 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031032/1797140568502875_AWCU19_15Dec_Pakistan_vs_Indonesia_live_landscape_thumb.jpg" group-title="🇧🇩BD User",Pakistan vs Indonesia - 15 Dec 2026 [ENG]
-https://sonyeventsglobal.akamaized.net/hls/live/2120308/criclive1512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797379019~acl=/*~id=23692002878219006613051797148435~hmac=b44127d734f2d2f2edea57893e1c9230e1cf9bb58b3ff9b4663475ccd6b5e613
 #EXTINF:-1 tvg-id="019de785-3984-7c6c-b734-30d6bb22b3b8" tvg-name="Ananda TV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_fb867854a7203c153946b83ab4e972e6_playmist_ananda_tv_400x400.jpg" group-title="🇧🇩BD User",Ananda TV
 https://tvsen6.aynaott.com/LeUAsthsyhhsrerytik/index.m3u8
 #EXTINF:-1 tvg-id="019de785-396e-7c75-b530-cb197f010279" tvg-name="Asian TV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_a5ac9561e182c07073e46bc30b3c8cab_playmist_asian_tv.png" group-title="🇧🇩BD User",Asian TV
