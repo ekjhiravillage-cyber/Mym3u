@@ -22,12 +22,12 @@ https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/5sxp9uvye
 #EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)
 #EXTHTTP:{"Cookie":"hdntl=exp=1797336066~acl=%2f*~id=52a9bb4e9502d8a39d1c1d79031cf469~data=hdntl~hmac=64effc48420021dece4e9a24b538ab997b73965d26a3ad85298ef403913f8581","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
 https://livetv.hotstar.com/mp1/gec-india-1540068723/bf078703201f419b89e87fedda08b8f1/index.mpd
-#EXTINF:-1 tvg-id="wrestling-1" tvg-logo="https://watchwrestling.re/wp-content/uploads/2026/12/WWE-Raw-John-Cena-Classic-121426-–-14th-December-2026.webp" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",WWE Raw John Cena Classic 12/14/26 – 14th December 2026 [Stream 1 HD]
-https://point.fromthyheart.site/dailymotion/live/playlist/4.m3u8
-#EXTINF:-1 tvg-id="wrestling-2" tvg-logo="https://watchwrestling.re/wp-content/uploads/2026/12/WWE-Raw-John-Cena-Classic-121426-–-14th-December-2026.webp" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",WWE Raw John Cena Classic 12/14/26 – 14th December 2026 [Stream 4 HD]
+#EXTINF:-1 tvg-id="wrestling-1" tvg-logo="https://watchwrestling.re/wp-content/uploads/2026/12/WWE-Raw-John-Cena-Classic-121426-–-14th-December-2026.webp" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",WWE Raw John Cena Classic 12/14/26 – 14th December 2026 [Stream 4 HD]
 https://point.fromthyheart.site/dailymotion/live/playlist/1.m3u8
-#EXTINF:-1 tvg-id="wrestling-3" tvg-logo="https://watchwrestling.re/wp-content/uploads/2026/12/WWE-Raw-John-Cena-Classic-121426-–-14th-December-2026.webp" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",WWE Raw John Cena Classic 12/14/26 – 14th December 2026 [Stream 3 HD]
+#EXTINF:-1 tvg-id="wrestling-2" tvg-logo="https://watchwrestling.re/wp-content/uploads/2026/12/WWE-Raw-John-Cena-Classic-121426-–-14th-December-2026.webp" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",WWE Raw John Cena Classic 12/14/26 – 14th December 2026 [Stream 3 HD]
 https://point.fromthyheart.site/dailymotion/live/playlist/5.m3u8
+#EXTINF:-1 tvg-id="wrestling-3" tvg-logo="https://watchwrestling.re/wp-content/uploads/2026/12/WWE-Raw-John-Cena-Classic-121426-–-14th-December-2026.webp" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",WWE Raw John Cena Classic 12/14/26 – 14th December 2026 [Stream 4 FHD]
+https://point.fromthyheart.site/dailymotion/live/playlist/4.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/nhl.jpeg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Philadelphia – Florida
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?otrh4j62e18pufguie20/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/nhl.jpeg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Montreal – Edmonton
@@ -884,11 +884,11 @@ https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_6
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png" group-title="✨Upcoming Events✨", Delhi Legends vs UP Challengers (Super T10 League 2026) | 02:00:00 PM 15-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249536_53075_SAU-W_WA-W_fc-web.jpg" group-title="✨Upcoming Events✨", South Australian Scorpions vs Western Australia Women (Women's National Cricket League, 2026/27) | 05:30:00 AM 16-12-
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png" group-title="✨Upcoming Events✨", Bihar Yoddhas vs Mumbai Xtreme (Super T10 League 2026) | 05:00:00 PM 15-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251646_53191_ROS_GAW_FC-Web.png" group-title="✨Upcoming Events✨", Roorkee Striker vs Ganga Warriors (Haridwar T20 League 2026) | 05:00:00 PM 15-12-
-https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249536_53075_SAU-W_WA-W_fc-web.jpg" group-title="✨Upcoming Events✨", South Australian Scorpions vs Western Australia Women (Women's National Cricket League, 2026/27) | 05:30:00 AM 16-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png" group-title="✨Upcoming Events✨", Delhi Legends vs Chennai Kings (Super T10 League 2026) | 08:00:00 PM 15-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
@@ -6173,6 +6173,8 @@ https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF9
 #EXTINF:-1 tvg-id="" tvg-name="Voice of America | VOA TV" tvg-logo="https://www.jagobd.com/wp-content/uploads/2019/10/vooa-150x150.jpg?x89217" group-title="🇧🇩BD User",Voice of America | VOA TV
 https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/voa.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="tapmad-20874" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17968009621020x576.jpg" group-title="🇧🇩BD User", Victorian Royals vs Melbourne Pirates - Group Stage - Melbourne Super League Premiers 2026
+https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8
+#EXTINF:-1 tvg-id="tapmad-20878" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17968071931020x576.jpg" group-title="🇧🇩BD User", Westside Falcons vs Melbourne Wolves - Group Stage - Melbourne Super League Premiers 2026
 https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8
 #EXTINF:-1 tvg-id="B0HTFNW5CL" tvg-name="WPT Cash Game No Limit Holdem - Part 3" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.505bc495-daf0-48cf-b2d5-29ae83f9ebbe/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="🇧🇩BD User",WPT Cash Game No Limit Holdem - Part 3
 #KODIPROP:inputstream=inputstream.adaptive
