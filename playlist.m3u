@@ -1,16 +1,10 @@
 #EXTM3U
 #EXTM3U
-#EXTINF:-1 tvg-id="4251268" tvg-name="Sydney Sixers Vs Brisbane Heat" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251268_53175_HEA_SIX_fc-app.jpg" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Sydney Sixers Vs Brisbane Heat
-https://in-mc-vod.fancode.com/mumbai/4251268_english_hls_f5bffbe6125429_7ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-#EXTINF:-1 tvg-id="4251645" tvg-name="Bhagwanpur Heroes Vs Har Ki Pauri Knight" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251645_53191_BHW_HKP_FC-App.png" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Bhagwanpur Heroes Vs Har Ki Pauri Knight
-https://in-mc-vod.fancode.com/mumbai/4251645_english_hls_860c22d91d99692_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-#EXTINF:-1 tvg-id="4251666" tvg-name="Bhutan Vs Bahrain" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251666_53193_BHU_BRN_fc-app.png" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Bhutan Vs Bahrain
-https://in-mc-vod.fancode.com/mumbai/4251666_english_hls_fb71714aae95854_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 tvg-id="4251581" tvg-name="Bihar Yoddhas Vs Mumbai Xtreme" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Bihar Yoddhas Vs Mumbai Xtreme
 https://in-mc-vod.fancode.com/mumbai/4251581_english_hls_e9951feb6773871_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 tvg-id="4251646" tvg-name="Roorkee Striker Vs Ganga Warriors" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251646_53191_ROS_GAW_FC-App.png" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Roorkee Striker Vs Ganga Warriors
 https://in-mc-vod.fancode.com/mumbai/4251646_english_hls_fb4a24488d28330_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/7266/1783001217266-h",Liverpool v Brighton &amp; Hove Albion-Premier League: Match Highlights
+#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/7266/1783001217266-h",Liverpool vs. Nottingham Forest-Premier League Highlights
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=9bced3f4d794419e99012ad6c1090000:c4c7f22fc71445c28ea15cb3fdb1b3be
 #KODIPROP:inputstream=inputstream.adaptive
@@ -892,9 +886,9 @@ https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_6
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251105_53163_MUT_IAI_fc-web.jpg" group-title="✨Upcoming Events✨", Muscat Thunderers vs IAS Invincibles (Oman D20 2026) | 08:30:00 PM 16-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/10_web.png" group-title="✨Upcoming Events✨", LA vs BOS vs Palm Beach Gardens, FL (WTGL 2026) | 06:30:00 AM 16-12-
-https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250997_53025_ALF_ANF_FC-Web_1795077036915.png" group-title="✨Upcoming Events✨", Al-Fayha FC vs Al-Nassr FC (Roshn Saudi League 2026-2027) | 09:30:00 PM 16-12-
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/10_web.png" group-title="✨Upcoming Events✨", LA vs BOS vs Palm Beach Gardens, FL (WTGL 2026) | 06:30:00 AM 16-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Kakinada-Premier-League-Auction-2026-Web.png" group-title="✨Upcoming Events✨", Auction vs Andhra Pradesh (Kakinada Premier League Auction) | 11:00:00 AM 16-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
