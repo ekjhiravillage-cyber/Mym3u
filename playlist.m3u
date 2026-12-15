@@ -1,13 +1,17 @@
 #EXTM3U
 #EXTM3U
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031032/1797140568502875_AWCU19_15Dec_Pakistan_vs_Indonesia_live_landscape_thumb.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", Pakistan vs Indonesia - 15 Dec 2026 [ENG] - DP World Women's U19 Asia Cup 2026
-https://sonyeventsglobal.akamaized.net/hls/live/2120308/criclive1512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797375988~acl=/*~id=69365765785748209335841696167981~hmac=6b67c1ee03544bf6019b767c4bb3fb9b8fc2bc3ce1a1e75d54fbcb0390c18277
+https://sonyeventsglobal.akamaized.net/hls/live/2120308/criclive1512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797376593~acl=/*~id=67468063685090189494737692162233~hmac=ffddc0f0507be4b87814c198e849e25b9b410543e0a9c9d75a720084be4cad93
 #EXTINF:-1 tvg-id="4251268" tvg-name="Sydney Sixers Vs Brisbane Heat" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251268_53175_HEA_SIX_fc-app.jpg" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Sydney Sixers Vs Brisbane Heat
 https://in-mc-vod.fancode.com/mumbai/4251268_english_hls_f5bffbe6125429_7ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 tvg-id="4251645" tvg-name="Bhagwanpur Heroes Vs Har Ki Pauri Knight" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251645_53191_BHW_HKP_FC-App.png" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Bhagwanpur Heroes Vs Har Ki Pauri Knight
 https://in-mc-vod.fancode.com/mumbai/4251645_english_hls_860c22d91d99692_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 tvg-id="4251666" tvg-name="Bhutan Vs Bahrain" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251666_53193_BHU_BRN_fc-app.png" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Bhutan Vs Bahrain
 https://in-mc-vod.fancode.com/mumbai/4251666_english_hls_fb71714aae95854_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#EXTINF:-1 tvg-id="4251581" tvg-name="Bihar Yoddhas Vs Mumbai Xtreme" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Bihar Yoddhas Vs Mumbai Xtreme
+https://in-mc-vod.fancode.com/mumbai/4251581_english_hls_e9951feb6773871_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#EXTINF:-1 tvg-id="4251646" tvg-name="Roorkee Striker Vs Ganga Warriors" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251646_53191_ROS_GAW_FC-App.png" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Roorkee Striker Vs Ganga Warriors
+https://in-mc-vod.fancode.com/mumbai/4251646_english_hls_fb4a24488d28330_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 tvg-id="B0HRTWH2G7" tvg-name="Big Bash League 2026-27 - 2nd Match - Brisbane Heat vs Sydney Sixers" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.6a6bed42-36f9-430d-9300-4700db9d6b0b/2/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", Big Bash League 2026-27 - 2nd Match - Brisbane Heat vs Sydney Sixers [cricbuz]
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -51,7 +55,7 @@ https://dishmt.slivcdn.com/hls/live/2011739/TEN1SD/master.m3u8?hdnea=exp=1797340
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/cricket.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",New Zealand (W) – Bangladesh (W)
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?d8a38298674a349f2dcc/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/cricket.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Brisbane Heat – Sydney Sixers
-https://prtstream-sports-channel.poonamchouhan076.workers.dev/?n3af625p2we29ef9ysa0/index.m3u8
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?azpjer93x9y2481v2785/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Admiral – Amur
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?yq167vm2kac0fuv5bj93/index.m3u8
 #EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://img10.hotstar.com/image/upload/sources/r1/cms/prod/7819/1797079587819-h",IND vs SL [Hindi]
