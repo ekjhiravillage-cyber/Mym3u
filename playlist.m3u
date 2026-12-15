@@ -1,9 +1,9 @@
 #EXTM3U
 #EXTM3U
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030995/1796994575913298_AWCU19_15Dec_India_vs_Thailand_live_landscape_thumb.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", India vs Thailand - 15 Dec 2026 [ENG] - DP World Women's U19 Asia Cup 2026
-https://sonyeventsglobal.akamaized.net/hls/live/2120303/criclive1512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797356598~acl=/*~id=89052934630160997361248691086020~hmac=917260b820941c44d2b87c0a6fe84947cff9792ff7089fc4c452b2686d621ccb
+https://sonyeventsglobal.akamaized.net/hls/live/2120303/criclive1512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797357204~acl=/*~id=79025574472137253628497059904517~hmac=135ac5bbdb905a59e51aa547876257c6cf93104b3fd59aa17edd613808fe94de
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030824/1796797257141479_NZ-W_vs_BAN-W_3rd-T20I_live_landscape_thumb.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", 3rd T20I - 14 Dec 2026 [ENG] - Bangladesh Women's Tour of New Zealand 2026
-https://sonyeventsglobal.akamaized.net/hls/live/2120301/criclive1512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797356598~acl=/*~id=89052934630160997361248691086020~hmac=917260b820941c44d2b87c0a6fe84947cff9792ff7089fc4c452b2686d621ccb
+https://sonyeventsglobal.akamaized.net/hls/live/2120301/criclive1512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797357204~acl=/*~id=79025574472137253628497059904517~hmac=135ac5bbdb905a59e51aa547876257c6cf93104b3fd59aa17edd613808fe94de
 #EXTINF:-1 tvg-id="4251662" tvg-name="Sri Lanka Women Vs Australia Women" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/SLvsAUSWeb.png" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Sri Lanka Women Vs Australia Women
 https://in-mc-vod.fancode.com/mumbai/4251662_english_hls_b34670dd6f91104_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 tvg-id="4251192" tvg-name="Uganda Vs Italy" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251192_53172_UGA_ITA_FC-App.png" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Uganda Vs Italy
@@ -42,8 +42,10 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zqt4jogw3u/out/v1
 https://dishmt.slivcdn.com/hls/live/2011739/TEN1SD/master.m3u8?hdnea=exp=1797340265~acl=/*~id=52112850268956639397381567068435~hmac=ce12659866b7aa70f34336c4ed48ccd3990aa8424a4b6ce54ca8f63a146331cc
 #EXTINF:-1 tvg-name="Sony Sports 5" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/18_265.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Live-New Zealand vs. Bangladesh-Women&#039;s T20 Cricket
 https://dishmt.slivcdn.com/hls/live/2020594/SONYSIXSD/master.m3u8?hdnea=exp=1797340265~acl=/*~id=52112850268956639397381567068435~hmac=ce12659866b7aa70f34336c4ed48ccd3990aa8424a4b6ce54ca8f63a146331cc
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/cricket.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",New Zealand (W) – Bangladesh (W)
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?d8a38298674a349f2dcc/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/nhl.jpeg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",San Jose – Vancouver
-https://prtstream-sports-channel.poonamchouhan076.workers.dev/?33993t607iw1cz3rv1ib/index.m3u8
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?yf8s424ldoctbxalb46m/index.m3u8
 #EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://img10.hotstar.com/image/upload/sources/r1/cms/prod/7819/1797079587819-h",IND vs SL [Hindi]
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=effcadcbcc634296a6cf65e231f10000:569c794c69ea496e9ad1887f557ea4dc
@@ -5469,9 +5471,9 @@ https://prod-linear-media.toffeelive.com/cdn/live/euro_sports_hd/playlist.m3u8?e
 #EXTINF:-1 tvg-id="-Xz3PJwBcqxnFHJBDAlE" tvg-name="Mohona TV" tvg-logo="https://assets-prod.services.toffeelive.com/-Xz3PJwBcqxnFHJBDAlE/posters/fecea361-8b60-4aeb-a530-6e27eee8178a.png" group-title="🇧🇩BD User",Mohona TV
 https://prod-linear-media.toffeelive.com/cdn/live/mohona_tv/playlist.m3u8?edge-cache-token=Expires=1797316221~Starts=1797312621~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=noTVIsMQTJ5k04Nn0gPjgnobVunqkORInxiRLy6qva1aUs-geWiK3aPHoEFPAhkBO3b17K25FiiUsSSFpbWaDQ
 #EXTINF:-1 tvg-id="1090559343_ENG" tvg-name="India vs Thailand - 15 Dec 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030995/1796994575913298_AWCU19_15Dec_India_vs_Thailand_live_landscape_thumb.jpg" group-title="🇧🇩BD User",India vs Thailand - 15 Dec 2026 [ENG]
-https://sonyeventsglobal.akamaized.net/hls/live/2120303/criclive1512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797353568~acl=/*~id=72115168559900674644084258911428~hmac=733145b137111d3eab2d1ba875e51a11c95039ad30e507f5adae69a04507fa1d
+https://sonyeventsglobal.akamaized.net/hls/live/2120303/criclive1512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797357204~acl=/*~id=79025574472137253628497059904517~hmac=135ac5bbdb905a59e51aa547876257c6cf93104b3fd59aa17edd613808fe94de
 #EXTINF:-1 tvg-id="1090559312_ENG" tvg-name="3rd T20I - 14 Dec 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030824/1796797257141479_NZ-W_vs_BAN-W_3rd-T20I_live_landscape_thumb.jpg" group-title="🇧🇩BD User",3rd T20I - 14 Dec 2026 [ENG]
-https://sonyeventsglobal.akamaized.net/hls/live/2120301/criclive1512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797353568~acl=/*~id=72115168559900674644084258911428~hmac=733145b137111d3eab2d1ba875e51a11c95039ad30e507f5adae69a04507fa1d
+https://sonyeventsglobal.akamaized.net/hls/live/2120301/criclive1512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797357204~acl=/*~id=79025574472137253628497059904517~hmac=135ac5bbdb905a59e51aa547876257c6cf93104b3fd59aa17edd613808fe94de
 #EXTINF:-1 tvg-id="019de785-3984-7c6c-b734-30d6bb22b3b8" tvg-name="Ananda TV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_fb867854a7203c153946b83ab4e972e6_playmist_ananda_tv_400x400.jpg" group-title="🇧🇩BD User",Ananda TV
 https://tvsen6.aynaott.com/LeUAsthsyhhsrerytik/index.m3u8
 #EXTINF:-1 tvg-id="019de785-396e-7c75-b530-cb197f010279" tvg-name="Asian TV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_a5ac9561e182c07073e46bc30b3c8cab_playmist_asian_tv.png" group-title="🇧🇩BD User",Asian TV
