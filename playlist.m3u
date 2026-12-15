@@ -6,30 +6,20 @@ https://in-mc-vod.fancode.com/mumbai/4251646_english_hls_fb4a24488d28330_1ta-di_
 https://in-mc-vod.fancode.com/mumbai/4251582_english_hls_f718e7da5e41050_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 tvg-id="4250993" tvg-name="Al Hazem Fc Vs Al Qadsiah Fc" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250993_53025_HAZ_ALQ_FC-App_1795077051336.png" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Al Hazem Fc Vs Al Qadsiah Fc
 https://in-mc-vod.fancode.com/mumbai/4250993_english_hls_23687ecea873027_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/270/1782998020270-h",Live-Falcon Risers Hyderabad vs. Ahmedabad Lions-Indian Street
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=c57bd6cb156c47c1bf86a6c4171d0000:e75d26242c9944aeb91e055d0f29ee4b
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest.type=mpd
-#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)
-#EXTHTTP:{"Cookie":"hdntl=exp=1797422474~acl=%2f*~id=50b7afd345c14d9986c243c64b174457~data=hdntl~hmac=8500a3688fc11f228df97fa4967a442e69aa8d2b10feb0d1888ea0df7f471612","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
-https://livetv.hotstar.com/mp2/gec-india-1540073624/4a56d383d1074f3d908a7f9b7a3321f1/index.mpd
-#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/1176/1783001141176-h",Totteham Hotspur vs. Liverpool-Premier League Highlights
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=ae3b1efc6eee47fa90e0360b16ad0000:3c8be3ec7a4e4ab6994725420d95f971
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest.type=mpd
-#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)
-#EXTHTTP:{"Cookie":"hdntl=exp=1797422474~acl=%2f*~id=50b7afd345c14d9986c243c64b174457~data=hdntl~hmac=8500a3688fc11f228df97fa4967a442e69aa8d2b10feb0d1888ea0df7f471612","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
-https://livetv.hotstar.com/mp1/gec-india-1540068723/bf078703201f419b89e87fedda08b8f1/index.mpd
 #EXTINF:-1 tvg-name="Sony Sports 3 Hindi" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/24_274.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Live-Indian Softball Cricket League-Indian Softball Cricket League
 https://dishmt.slivcdn.com/hls/live/2020592/TEN3SD/master.m3u8?hdnea=exp=1797376318~acl=/*~id=74026383509053853134147500255376~hmac=ea502623c4af05e9e0a4c88507ccd5d98b677b8e15c2e3140924d201afdee592
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Netherlands (W) – Poland (W)
-https://prtstream-sports-channel.poonamchouhan076.workers.dev/?a2o9t5kdpz7v2accl2fu/index.m3u8
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?ubkonrr584a1qj1d20ds/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/vb.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Renata – Ziraat Bankasy
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?yr168x1669ki24l83nci/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/vb.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Jakarta Bhayangkara – Al Ahly
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?xbfp5cbkefh70caxxnf7/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/sa.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Al-Hazem – Al Quadisiya
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?b1qbip7ckp9v0693wc6d/index.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Lokomotiv Orsha – Vitebsk
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?4k2uvg30stndnj70d10h/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Levski – Ludogorets
-https://prtstream-sports-channel.poonamchouhan076.workers.dev/?mggna9z8vu5tya4nr0wm/index.m3u8
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?w5u7o00b4kzrow87z3dg/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Galatasaray (W) – Voluntari (W)
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?1a13bmwm4u7mfnjuc0hn/index.m3u8
 #EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://img10.hotstar.com/image/upload/sources/r1/cms/prod/7819/1797079587819-h",IND vs SL [Hindi]
@@ -227,7 +217,7 @@ https://pixeldrain.dev/api/file/rL4T2VFk?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6169.png"  group-title="🎬 new 4k",Bhogi (2026) (Hindi + Telugu) Dual Audio UnCut South Movie HD ESub [720p]
 https://pub-abec1b9cb50f4a8f863b0d35e1c3bd25.r2.dev/wokkkg/%28FilmyFly.CA%29%20Bhogi%20%282026%29%20%28Hindi%20%2B%20Telugu%29%20Dual%20Audio%20UnCut%20South%20Movie%20HD%20720p%20ESub.mkv?expired=H6b216373281b37.23731235863cd689ed11bc89&userid=3616919890949&vaid=6b216373281c90.65465712
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6166.png"  group-title="🎬 new 4k",DNK (2026) (Hindi + Telugu) Dual Audio UnCut South Movie HD ESub [720p]
-https://pub-abec1b9cb50f4a8f863b0d35e1c3bd25.r2.dev/bkylfu/%28FilmyFly.CA%29%20DNK%20%282026%29%20%28Hindi%20%2B%20Telugu%29%20Dual%20Audio%20UnCut%20South%20Movie%20HD%20720p%20ESub.mkv?expired=H6b212e60558963.932119884e80f35116eedf48&userid=2386158862602&vaid=6b212e60558b23.09227318
+https://pub-abec1b9cb50f4a8f863b0d35e1c3bd25.r2.dev/bkylfu/%28FilmyFly.CA%29%20DNK%20%282026%29%20%28Hindi%20%2B%20Telugu%29%20Dual%20Audio%20UnCut%20South%20Movie%20HD%20720p%20ESub.mkv?expired=H6b2166a23eb1a7.1478066326e5107a0a35e700&userid=6550633828140&vaid=6b2166a23eb329.10019029
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6164.png"  group-title="🎬 new 4k",Itllu Arjuna (2026) (Hindi + Telugu) Dual Audio UnCut South Movie HD ESub [720p]
 https://pixeldrain.dev/api/file/aPNvV7Bb?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6162.png"  group-title="🎬 new 4k",Prahaar - The Untold Story of Ujjwal Nikam (2026) Bollywood Hindi Movie HD ESub [720p]
