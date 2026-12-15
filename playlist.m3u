@@ -1,7 +1,7 @@
 #EXTM3U
 #EXTM3U
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031032/1797140568502875_AWCU19_15Dec_Pakistan_vs_Indonesia_live_landscape_thumb.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", Pakistan vs Indonesia - 15 Dec 2026 [ENG] - DP World Women's U19 Asia Cup 2026
-https://sonyeventsglobal.akamaized.net/hls/live/2120308/criclive1512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797368107~acl=/*~id=95238384953888741249083615113400~hmac=91fae2d6570c7232309c79c2f1221a915663c25c24dc8dc2173d492fc89aa464
+https://sonyeventsglobal.akamaized.net/hls/live/2120308/criclive1512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797368714~acl=/*~id=98599002702569326708377960697714~hmac=65cc6f86c387203bed6b1f19bdcccce47af2764bdaffd0116a7513dcc2608563
 #EXTINF:-1 tvg-id="4251662" tvg-name="Sri Lanka Women Vs Australia Women" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/SLvsAUSWeb.png" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Sri Lanka Women Vs Australia Women
 https://in-mc-vod.fancode.com/mumbai/4251662_english_hls_b34670dd6f91104_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 tvg-id="4251268" tvg-name="Sydney Sixers Vs Brisbane Heat" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251268_53175_HEA_SIX_fc-app.jpg" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Sydney Sixers Vs Brisbane Heat
@@ -14,12 +14,6 @@ https://in-mc-vod.fancode.com/mumbai/4251666_english_hls_fb71714aae95854_1ta-di_
 https://in-mc-vod.fancode.com/mumbai/4251580_english_hls_f7dd059d9570475_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 tvg-id="4249839" tvg-name="Adelaide United Vs Brisbane Roar" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249839_53101_ADL_BRB_fc-Web_1792223292102.jpg" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Adelaide United Vs Brisbane Roar
 https://in-mc-vod.fancode.com/mumbai/4249839_english_hls_47e3f9581a38311_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-#EXTINF:-1 tvg-id="B0HTFTNB6B" tvg-name="ACC Women's U19 Asia Cup 2026 - 9th Match - India Women U19 vs Thailand Women U19" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.94c7c7d2-acbd-4a77-902e-f0c27e313f80/1/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", ACC Women's U19 Asia Cup 2026 - 9th Match - India Women U19 vs Thailand Women U19 [cricbuz]
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=c39a14df6405a215f4c01f4871dfd12f:28e4916664bcb3ab6f5726c24ba5f879
-https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/nkzdfjtdar/out/v1/d2b05ccba4e24be686167037a3630f02/cenc.mpd
 #EXTINF:-1 tvg-id="B0HRTWH2G7" tvg-name="Big Bash League 2026-27 - 2nd Match - Brisbane Heat vs Sydney Sixers" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.6a6bed42-36f9-430d-9300-4700db9d6b0b/2/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", Big Bash League 2026-27 - 2nd Match - Brisbane Heat vs Sydney Sixers [cricbuz]
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -31,31 +25,25 @@ https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/yhzqmu3yn7
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=3edf97b4c444e842505d8fec7446a792:d90f59243714e75a7f3edfc1145a5961
-https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/b6uvnyl7gy/out/v1/d417e4d6f9304906ba469d522ffb8dc9/cenc.mpd
-#EXTINF:-1 tvg-id="B0HVMSNFBC" tvg-name="India U19 vs. Thailand U19" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.ec612627-1aea-4861-9850-d3124642651f/4/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", India U19 vs. Thailand U19 [prime]
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/b6uvnyl7gy/out/v1/d417e4d6f9304906ba469d522ffb8dc9/cenc.mpd
 #EXTINF:-1 tvg-id="B0HRTWH2G7" tvg-name="Big Bash League 2026-27 - 2nd Match - Brisbane Heat vs Sydney Sixers" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.6a6bed42-36f9-430d-9300-4700db9d6b0b/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", Big Bash League 2026-27 - 2nd Match - Brisbane Heat vs Sydney Sixers [prime]
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=a4f9e2beead42048d161b0866da9a760:3b825e261502127f578e651dace95e20
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yhzqmu3yn7/out/v1/69638095c464448a8dfa9ab707efdfed/cenc.mpd
-#EXTINF:-1 tvg-id="B0HSJWPMYH" tvg-name="ACC Women's U19 Asia Cup 2026 - 10th Match - Pakistan Women U19 vs Indonesia Women U19" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.2258081f-2959-4d09-98c5-db718da1d29c/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", ACC Women's U19 Asia Cup 2026 - 10th Match - Pakistan Women U19 vs Indonesia Women U19 [prime]
+https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/yhzqmu3yn7/out/v1/69638095c464448a8dfa9ab707efdfed/cenc.mpd
+#EXTINF:-1 tvg-id="B0HV28PVCH" tvg-name="Pakistan U19 vs. Indonesia U19" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.a7764b1f-862f-401c-9c3e-0e0832b8f731/4/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", Pakistan U19 vs. Indonesia U19 [prime]
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
+https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd
+#EXTINF:-1 tvg-id="B0HSJWPMYH" tvg-name="ACC Women's U19 Asia Cup 2026 - 10th Match - Pakistan Women U19 vs Indonesia Women U19" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.2258081f-2959-4d09-98c5-db718da1d29c/4/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", ACC Women's U19 Asia Cup 2026 - 10th Match - Pakistan Women U19 vs Indonesia Women U19 [prime]
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=3edf97b4c444e842505d8fec7446a792:d90f59243714e75a7f3edfc1145a5961
 https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/9im9a8zszf/out/v1/f4b779cf8ee64f4ebd98260579552de2/cenc.mpd
-#EXTINF:-1 tvg-id="B0HTFTNB6B" tvg-name="ACC Women's U19 Asia Cup 2026 - 9th Match - India Women U19 vs Thailand Women U19" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.94c7c7d2-acbd-4a77-902e-f0c27e313f80/1/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", ACC Women's U19 Asia Cup 2026 - 9th Match - India Women U19 vs Thailand Women U19 [prime]
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=c39a14df6405a215f4c01f4871dfd12f:28e4916664bcb3ab6f5726c24ba5f879
-https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/zqt4jogw3u/out/v1/01cab7ccc1c944cea4e0eb983b040e4c/cenc.mpd
 #EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPmrDTFULS06Piyyf6jVUULReD8DPSFDL52Spf3yNH6RBmW__2rRv1lB0y&s=10",Live-Brisbane Heat vs. Sydney Sixers-Big Bash League Cricket
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814
@@ -64,6 +52,8 @@ https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/zqt4jogw3
 https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd
 #EXTINF:-1 tvg-name="Sony Sports 1" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/20_262.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Live-Pakistan U19 vs. Indonesia U19-2026 ACC Women&#039;s U19 Asia Cup
 https://dishmt.slivcdn.com/hls/live/2011739/TEN1SD/master.m3u8?hdnea=exp=1797340265~acl=/*~id=52112850268956639397381567068435~hmac=ce12659866b7aa70f34336c4ed48ccd3990aa8424a4b6ce54ca8f63a146331cc
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/cricket.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",New Zealand (W) – Bangladesh (W)
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?d8a38298674a349f2dcc/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/cricket.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Brisbane Heat – Sydney Sixers
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?azpjer93x9y2481v2785/index.m3u8
 #EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://img10.hotstar.com/image/upload/sources/r1/cms/prod/7819/1797079587819-h",IND vs SL [Hindi]
@@ -2172,7 +2162,7 @@ https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Twenty_Four_Ghanta/dash/Zee
 https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Anmol/dash/Zee_Anmol.mpd
 #EXTINF:-1 tvg-id="9504796" tvg-name="Zee Bangla HD" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/dd74c3cd17ff4baca804bce74b811384/version/0" group-title="Entertainment",Zee Bangla HD
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=5ec436d51ba941aa991a3af98e27ef22:c263b58475e6d298b4bf99f672666da1
+#KODIPROP:inputstream.adaptive.license_key=5ec436d51ba941aa991a3af98e27ef22:bd6e4c03954d93f80a49f9f6e59e3916
 https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Bangla_HD/dash/Zee_Bangla_HD.mpd
 #EXTINF:-1 tvg-id="9624894" tvg-name="Zee Bangla Sonar" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/f508a6918aac461382774c4a34f50c30/version/0" group-title="Entertainment",Zee Bangla Sonar
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
@@ -6192,30 +6182,24 @@ https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc0642156
 https://tencent-cdn.tapmad.com/v1/01a145d823d515fc600b1e3e9683de/01a145dc15751ea540a81c2b41b754/main.m3u8
 #EXTINF:-1 tvg-id="tapmad-20391" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17972320231020x576.jpg" group-title="🇧🇩BD User", Dhaka Wanderers Club vs Bangladesh Police FC - MATCHDAY 8 - Federation Cup 2026/27
 https://tencent-cdn.tapmad.com/v1/01a145b15ce115fc600b1e3e9683db/01a145b24db11ea557841e1612cf4c/main.m3u8
-#EXTINF:-1 tvg-id="B0HVMSNFBC" tvg-name="India U19 vs. Thailand U19" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.ec612627-1aea-4861-9850-d3124642651f/4/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="🇧🇩BD User",India U19 vs. Thailand U19
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd
 #EXTINF:-1 tvg-id="B0HRTWH2G7" tvg-name="Big Bash League 2026-27 - 2nd Match - Brisbane Heat vs Sydney Sixers" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.6a6bed42-36f9-430d-9300-4700db9d6b0b/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="🇧🇩BD User",Big Bash League 2026-27 - 2nd Match - Brisbane Heat vs Sydney Sixers
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=a4f9e2beead42048d161b0866da9a760:3b825e261502127f578e651dace95e20
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yhzqmu3yn7/out/v1/69638095c464448a8dfa9ab707efdfed/cenc.mpd
-#EXTINF:-1 tvg-id="B0HSJWPMYH" tvg-name="ACC Women's U19 Asia Cup 2026 - 10th Match - Pakistan Women U19 vs Indonesia Women U19" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.2258081f-2959-4d09-98c5-db718da1d29c/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="🇧🇩BD User",ACC Women's U19 Asia Cup 2026 - 10th Match - Pakistan Women U19 vs Indonesia Women U19
+https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/yhzqmu3yn7/out/v1/69638095c464448a8dfa9ab707efdfed/cenc.mpd
+#EXTINF:-1 tvg-id="B0HV28PVCH" tvg-name="Pakistan U19 vs. Indonesia U19" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.a7764b1f-862f-401c-9c3e-0e0832b8f731/4/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="🇧🇩BD User",Pakistan U19 vs. Indonesia U19
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
+https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd
+#EXTINF:-1 tvg-id="B0HSJWPMYH" tvg-name="ACC Women's U19 Asia Cup 2026 - 10th Match - Pakistan Women U19 vs Indonesia Women U19" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.2258081f-2959-4d09-98c5-db718da1d29c/4/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="🇧🇩BD User",ACC Women's U19 Asia Cup 2026 - 10th Match - Pakistan Women U19 vs Indonesia Women U19
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=3edf97b4c444e842505d8fec7446a792:d90f59243714e75a7f3edfc1145a5961
 https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/9im9a8zszf/out/v1/f4b779cf8ee64f4ebd98260579552de2/cenc.mpd
-#EXTINF:-1 tvg-id="B0HTFTNB6B" tvg-name="ACC Women's U19 Asia Cup 2026 - 9th Match - India Women U19 vs Thailand Women U19" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.94c7c7d2-acbd-4a77-902e-f0c27e313f80/1/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="🇧🇩BD User",ACC Women's U19 Asia Cup 2026 - 9th Match - India Women U19 vs Thailand Women U19
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=c39a14df6405a215f4c01f4871dfd12f:28e4916664bcb3ab6f5726c24ba5f879
-https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/zqt4jogw3u/out/v1/01cab7ccc1c944cea4e0eb983b040e4c/cenc.mpd
 #EXTINF:-1 tvg-id="ten_cricket_hd" tvg-name="Ten Cricket HD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_02acdeae59c623909174fee5049a47ae_goplay_ten_ckt_logo.png",Ten Cricket HD
 https://drk6xq0vhn.gpcdn.net/hls/ten_cricket_hd.m3u8
 #EXTINF:-1 tvg-id="sony_sports_ten_5_hd" tvg-name="Sony Sports Ten 5 HD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2025/11/09/images_35c210582ce0f2725636ea0b92623692_goplay_thumbnail_0008_sony_sports_ten_5_hd.jpg",Sony Sports Ten 5 HD
