@@ -1,15 +1,29 @@
 #EXTM3U
 #EXTM3U
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031034/1797141624427820_AWCU19_15Dec_Bangladesh_vs_UAE_live_landscape_thumb.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", Bangladesh vs UAE - 16 Dec 2026 [ENG] - DP World Women's U19 Asia Cup 2026
+https://sonyeventsglobal.akamaized.net/hls/live/2120299/criclive1612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797438955~acl=/*~id=64805988623353996087928117063385~hmac=2559f31daa53d1836b2c8f7e2eb50aa243732c7680b6400749f81d2784d2dd34
 #EXTINF:-1 tvg-id="4249536" tvg-name="Western Australia Women Vs South Australian Scorpions" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249536_53075_SAU-W_WA-W_fc-web.jpg" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Western Australia Women Vs South Australian Scorpions
 https://in-mc-vod.fancode.com/mumbai/4249536_english_hls_f4f19f727556801_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 tvg-id="4251667" tvg-name="Bahrain Vs Maldives" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251667_53193_BRN_MDV_fc-app.png" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Bahrain Vs Maldives
 https://in-mc-vod.fancode.com/mumbai/4251667_english_hls_187470027c66900_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#EXTINF:-1 tvg-id="B0HT38VYLD" tvg-name="ACC Women's U19 Asia Cup 2026 - 11th Match - Bangladesh Women U19 vs United Arab Emirates Women U19" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.8d13c2eb-7092-4007-8e82-272f1f446886/1/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", ACC Women's U19 Asia Cup 2026 - 11th Match - Bangladesh Women U19 vs United Arab Emirates Women U19 [cricbuz]
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=8abd70d32b5b0f54b080b1afcea3922a:1f67523632c510e8f891c6c60cf242e2
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/17n63jrqxo/out/v1/cef62c14669a4150b6af27236401029f/cenc.mpd
 #EXTINF:-1 tvg-id="B0HLYWMVMJ" tvg-name="WPT Bay 101 Shooting Star Championship Final Table" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.336e2e9c-842b-499d-9ed4-379e9b7480c6/5/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", WPT Bay 101 Shooting Star Championship Final Table [prime]
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=72c30ce1b2f3afcb4bda73d25866c54f:d67e3b3dbe99e6693a56295e54d313e0
 https://live-emt-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWIimAWpwcmltZXZpZGVvBBprNY2DBhprIccDA2ZmYXN0bHkCeChmaWQ6MDFhMjdiZjEtNjY5Yy03NGEwLTkyMTAtYmYzYTQ4MmJkNTM2GQE4oQWhAngzL3psaHl2c3UxeGsvb3V0L3YxLzE5Yzg2MGJkMmQ0MjQ5OGQ4ODY5ZjBkMTQwNTlhMTI1WCDxeZO6aRydoFAcVP8IE9H9e3-gWaxhpIFg-3mxA_y0WA/PDX/ed2a58325e9f4caea32716de944a113a/v1/dash/791992545818/imdb_amagi_amzn1_dv_live_csid_6336badc-8cb2-43b0-8106-8e7dfe05ae41_us-west-2_pdx_dash_h264/startover/clients/dash/manipulated-manifest-pdx-prod/enc/zlhyvsu1xk/out/v1/19c860bd2d42498d8869f0d14059a125/8d260e58-a945-4516-b34e-2e3c3e314b99-cenc.mpd?aws.sessionId=e669a776-b1f5-494c-8d98-4803f2865647
+#EXTINF:-1 tvg-id="B0HT38VYLD" tvg-name="ACC Women's U19 Asia Cup 2026 - 11th Match - Bangladesh Women U19 vs United Arab Emirates Women U19" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.8d13c2eb-7092-4007-8e82-272f1f446886/1/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", ACC Women's U19 Asia Cup 2026 - 11th Match - Bangladesh Women U19 vs United Arab Emirates Women U19 [prime]
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=8abd70d32b5b0f54b080b1afcea3922a:1f67523632c510e8f891c6c60cf242e2
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/17n63jrqxo/out/v1/cef62c14669a4150b6af27236401029f/cenc.mpd
 #EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://img10.hotstar.com/image/upload/f_auto,q_90,w_1920/sources/r1/cms/prod/7430/567430-h",Live-TATA IPL 2027 Player Auction-Cricket Pre Show
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=b7cdde012ce04e90a08b90622e020000:13603245acab444faef6cab5198de55f
@@ -51,9 +65,9 @@ https://point.fromthyheart.site/dailymotion/live/playlist/5.m3u8
 #EXTINF:-1 tvg-id="wrestling-3" tvg-logo="https://watchwrestling.re/wp-content/uploads/2022/12/Watch-WWE-NxT-Live-2022.webp" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",WWE NxT 12/15/26 – 15th December 2026 [Stream 4 FHD]
 https://point.fromthyheart.site/dailymotion/live/playlist/4.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/nhl.jpeg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Dallas – Washington
-https://prtstream-sports-channel.poonamchouhan076.workers.dev/?6jxav8w9hv9ml47l55u7/index.m3u8
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?57gg74y70gvpprxh13zd/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/nba.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Portland – Denver
-https://prtstream-sports-channel.poonamchouhan076.workers.dev/?b73wflyz183jhcj7cf4u/index.m3u8
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?03dxb1p7li9rqhiiv10l/index.m3u8
 #EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://iili.io/ouPSW5g.png",IND vs SL [Hindi]
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=effcadcbcc634296a6cf65e231f10000:569c794c69ea496e9ad1887f557ea4dc
@@ -736,9 +750,9 @@ https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_6
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251269_53175_THU_STR_fc-web.jpg" group-title="✨Upcoming Events✨", Sydney Thunder vs Adelaide Strikers (Big Bash League, 2026/27) | 01:45:00 PM 16-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Australia-vs-New-Zealand-Test-Series-webl_1797332506046.png" group-title="✨Upcoming Events✨", Australia vs New Zealand (New Zealand tour of Australia, 2026-27) | 06:00:00 AM 17-12-
-https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png" group-title="✨Upcoming Events✨", UP Challengers vs Bengaluru Thunders (Super T10 League 2026) | 11:00:00 AM 16-12-
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Australia-vs-New-Zealand-Test-Series-webl_1797332506046.png" group-title="✨Upcoming Events✨", Australia vs New Zealand (New Zealand tour of Australia, 2026-27) | 06:00:00 AM 17-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251103_53163_YSG_ROS_fc-web.jpg" group-title="✨Upcoming Events✨", Yalla Shabab Giants vs Royal Oman Stallions (Oman D20 2026) | 11:30:00 AM 16-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
@@ -772,8 +786,6 @@ https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_6
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250738_53016_CRY_SUN_fc-web.jpg" group-title="✨Upcoming Events✨", Crystal Palace vs Sunderland (Carabao Cup 2026-27) | 01:00:00 AM 17-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/FIH_PRO_league_Men_2026_FC-WEB.jpg" group-title="✨Upcoming Events✨", Belgium vs Germany (FIH Pro League Men's Season 8 2026) | 07:00:00 PM 16-12-
-https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249513_53078_ROM-W_RM-W_fc-web.jpg" group-title="✨Upcoming Events✨", Roma Women vs Real Madrid Women (UEFA Women's Champions League 2026-27) | 01:30:00 AM 17-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249514_53078_BAY-W_BAR-W_fc-web.jpg" group-title="✨Upcoming Events✨", Bayern Munich Women vs Barcelona Women (UEFA Women's Champions League 2026-27) | 01:30:00 AM 17-12-
@@ -802,9 +814,11 @@ https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_6
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Football_FC-Web_1796981019075.png" group-title="✨Upcoming Events✨", UE Sant Andreu vs Valencia CF (Copa del Rey 2026-27) | 01:30:00 AM 17-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/FIH_PRO_league_Men_2026_FC-WEB.jpg" group-title="✨Upcoming Events✨", Belgium vs Germany (FIH Pro League Men's Season 8 2026) | 07:00:00 PM 16-12-
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/FIH_PRO_league_Men_2026_FC-WEB.jpg" group-title="✨Upcoming Events✨", Spain vs Netherlands (FIH Pro League Men's Season 8 2026) | 12:00:00 AM 17-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251194_53172_ITA_KUW_FC-Web.png" group-title="✨Upcoming Events✨", Italy vs Kuwait (ICC Cricket World Cup Qualifiers Playoff, 2026) | 08:45:00 AM 17-12-
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Kakinada-Premier-League-Auction-2026-Web.png" group-title="✨Upcoming Events✨", Auction vs Andhra Pradesh (Kakinada Premier League Auction) | 11:00:00 AM 16-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 group-title="Sports" tvg-logo="https://play-lh.googleusercontent.com/er4ksK8s_fxjt_TM-mtCKsxi6PU7JZ7JA3jR5z0t0XvL2nBcI5aqQYkrjw8IAklO_Nip1CnXDd6gd92GeoJwdg",PGA Tour
 https://dbrb49pjoymg4.cloudfront.net/10001/99991281/hls/playlist.m3u8?ads.xumo_channelId=99991281
@@ -6610,6 +6624,12 @@ https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=72c30ce1b2f3afcb4bda73d25866c54f:d67e3b3dbe99e6693a56295e54d313e0
 https://live-emt-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWIimAWpwcmltZXZpZGVvBBprNY2DBhprIccDA2ZmYXN0bHkCeChmaWQ6MDFhMjdiZjEtNjY5Yy03NGEwLTkyMTAtYmYzYTQ4MmJkNTM2GQE4oQWhAngzL3psaHl2c3UxeGsvb3V0L3YxLzE5Yzg2MGJkMmQ0MjQ5OGQ4ODY5ZjBkMTQwNTlhMTI1WCDxeZO6aRydoFAcVP8IE9H9e3-gWaxhpIFg-3mxA_y0WA/PDX/ed2a58325e9f4caea32716de944a113a/v1/dash/791992545818/imdb_amagi_amzn1_dv_live_csid_6336badc-8cb2-43b0-8106-8e7dfe05ae41_us-west-2_pdx_dash_h264/startover/clients/dash/manipulated-manifest-pdx-prod/enc/zlhyvsu1xk/out/v1/19c860bd2d42498d8869f0d14059a125/8d260e58-a945-4516-b34e-2e3c3e314b99-cenc.mpd?aws.sessionId=e669a776-b1f5-494c-8d98-4803f2865647
+#EXTINF:-1 tvg-id="B0HT38VYLD" tvg-name="ACC Women's U19 Asia Cup 2026 - 11th Match - Bangladesh Women U19 vs United Arab Emirates Women U19" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.8d13c2eb-7092-4007-8e82-272f1f446886/1/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="🇧🇩BD User",ACC Women's U19 Asia Cup 2026 - 11th Match - Bangladesh Women U19 vs United Arab Emirates Women U19
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=8abd70d32b5b0f54b080b1afcea3922a:1f67523632c510e8f891c6c60cf242e2
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/17n63jrqxo/out/v1/cef62c14669a4150b6af27236401029f/cenc.mpd
 #EXTINF:-1 tvg-id="ten_cricket_hd" tvg-name="Ten Cricket HD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_02acdeae59c623909174fee5049a47ae_goplay_ten_ckt_logo.png",Ten Cricket HD
 https://drk6xq0vhn.gpcdn.net/hls/ten_cricket_hd.m3u8
 #EXTINF:-1 tvg-id="sony_sports_ten_5_hd" tvg-name="Sony Sports Ten 5 HD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2025/11/09/images_35c210582ce0f2725636ea0b92623692_goplay_thumbnail_0008_sony_sports_ten_5_hd.jpg",Sony Sports Ten 5 HD
