@@ -38,6 +38,10 @@ https://in-mc-vod.fancode.com/mumbai/4251269_english_hls_02be59af4e34129_7ta-di_
 https://in-mc-vod.fancode.com/mumbai/4251584_english_hls_e573fb58a313649_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 tvg-id="4251104" tvg-name="Majees Titans Vs Mustafa Fragrance House Strikers" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251104_53163_MAT_MFR_fc-App.jpg" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Majees Titans Vs Mustafa Fragrance House Strikers
 https://in-mc-vod.fancode.com/mumbai/4251104_english_hls_f6649b5f1421519_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#EXTINF:-1 tvg-id="4251585" tvg-name="Up Challengers Vs Bihar Yoddhas" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Up Challengers Vs Bihar Yoddhas
+https://in-mc-vod.fancode.com/mumbai/4251585_english_hls_bd96176e6397234_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#EXTINF:-1 tvg-id="4251648" tvg-name="Vedanta Royal Vs Ganga Warriors" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251648_53191_VER_GAW_FC-App.png" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Vedanta Royal Vs Ganga Warriors
+https://in-mc-vod.fancode.com/mumbai/4251648_english_hls_fbe3f25aa143555_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 tvg-id="4251428" tvg-name="Belgium Women Vs Germany Women" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251428_53183_BEL-W_GER-W_FC-App.jpg" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Belgium Women Vs Germany Women
 https://in-mc-vod.fancode.com/mumbai/4251428_english_hls_2af3ebf4f686248_2ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 tvg-id="B0HT8CPHTK" tvg-name="IPL 2027 Player Auction - IPL 2027 Auction" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.3b37e3d9-4d8c-4ba5-a01e-171518907b8e/3/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", IPL 2027 Player Auction - IPL 2027 Auction [cricbuz]
@@ -1642,6 +1646,8 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Dsports_HD_MOB/WDVLive/index.mpd
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.5 (Linux;Android 15) ExoPlayerLib/2.11.6
 #EXTHTTP:{"Cookie":"__hdnea__=st=1768956686~exp=1869043086~acl=/*~hmac="}
 https://jiotvmblive.cdn.jio.com/bpk-tv/Dsports_MOB/WDVLive/index.mpd
+#EXTINF:-1 tvg-logo="https://iili.io/oAq9d9S.png" group-title="Sports",Willow 2 by cricbuzz
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?e8oey16gag7v0o76mm87/index.m3u8
 #EXTINF:-1 tvg-logo="https://img.dge-prod.dicelaboratory.com/thumbnails/219027/original/latest.jpg" group-title="Sports",Sky sport 2 nz
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?hju4oxh37lu90y7qqip8/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZmQWNOUa3swzfgNmENFo9yxRIMhrpT8sq3pSaIZ7GxwgS2BsGehbg-Vo&s=10" group-title="Sports",QAZ Sport
