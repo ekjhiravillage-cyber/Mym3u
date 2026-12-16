@@ -25,7 +25,7 @@ https://jcevents.hotstar.com/bpk-tv/b4c84678b55d580d7a9037d265be102f/JioHotstar/
 #EXTHTTP:{"Cookie":"hdntl=exp=1797450602~acl=%2f*~id=64aed05bf5d55052e8f7def5a840c943~data=hdntl~hmac=6e4734d0c58118f0ffccde02032ff9863137ac5f4084fe8b8e71422195f6a171","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
 https://jcevents.hotstar.com/bpk-tv/ee610073191492bdc18f85cafadf2751/JioHotstar/ee610073191492bdc18f85cafadf2751.m3u8
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031035/1797142168387720_AWCU19_15Dec_Sri_Lanka_vs_Nepal_live_landscape_thumb.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", Sri Lanka vs Nepal - 16 Dec 2026 [ENG] - DP World Women's U19 Asia Cup 2026
-https://sonyeventsglobal.akamaized.net/hls/live/2120300/criclive1612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797457759~acl=/*~id=79381781951209344203142381190577~hmac=f168ad5ffb3f8b6abed4bc749aca494598219ee752e0d2d1f2799beb9a036a81
+https://sonyeventsglobal.akamaized.net/hls/live/2120300/criclive1612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797458329~acl=/*~id=92153123940366210957839513613016~hmac=81c8563add70175c32b7cb45e615db49d2d9fd88c0c4b39c408892816769be32
 #EXTINF:-1 tvg-id="4251269" tvg-name="Adelaide Strikers Vs Sydney Thunder" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251269_53175_THU_STR_fc-app_1797403063897.jpg" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Adelaide Strikers Vs Sydney Thunder
 https://in-mc-vod.fancode.com/mumbai/4251269_english_hls_02be59af4e34129_7ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 tvg-id="4251647" tvg-name="Jwala Kings Vs Roorkee Striker" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251647_53191_JWK_ROS_FC-App.png" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Jwala Kings Vs Roorkee Striker
@@ -858,7 +858,9 @@ https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_6
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Football_FC-Web_1796981019075.png" group-title="✨Upcoming Events✨", Reus FC Reddis vs Real Sociedad (Copa del Rey 2026-27) | 11:30:00 PM 16-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250738_53016_CRY_SUN_fc-web.jpg" group-title="✨Upcoming Events✨", Crystal Palace vs Sunderland (Carabao Cup 2026-27) | 01:00:00 AM 17-12-
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/South-Africa-vs-England-Test-Series-web.png" group-title="✨Upcoming Events✨", South Africa vs England (England tour of South Africa, 2026-27) | 01:30:00 PM 17-12-
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250738_53016_CRY_SUN_fc-web.png" group-title="✨Upcoming Events✨", Crystal Palace vs Sunderland (Carabao Cup 2026-27) | 01:00:00 AM 17-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249513_53078_ROM-W_RM-W_fc-web.jpg" group-title="✨Upcoming Events✨", Roma Women vs Real Madrid Women (UEFA Women's Champions League 2026-27) | 01:30:00 AM 17-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
@@ -878,7 +880,7 @@ https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_6
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249521_53078_SVT-W_PFC-W_fc-web.jpg" group-title="✨Upcoming Events✨", Servette Women vs Paris FC Women (UEFA Women's Champions League 2026-27) | 01:30:00 AM 17-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250739_53016_LIV_BOU_fc-web.jpg" group-title="✨Upcoming Events✨", Liverpool vs Bournemouth (Carabao Cup 2026-27) | 01:30:00 AM 17-12-
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250739_53016_LIV_BOU_fc-web.png" group-title="✨Upcoming Events✨", Liverpool vs Bournemouth (Carabao Cup 2026-27) | 01:30:00 AM 17-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Football_FC-Web_1796981019075.png" group-title="✨Upcoming Events✨", Mirandés vs Deportivo de La Coruna (Copa del Rey 2026-27) | 01:30:00 AM 17-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
@@ -888,8 +890,6 @@ https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_6
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Football_FC-Web_1796981019075.png" group-title="✨Upcoming Events✨", UE Sant Andreu vs Valencia CF (Copa del Rey 2026-27) | 01:30:00 AM 17-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/South-Africa-vs-England-Test-Series-web.png" group-title="✨Upcoming Events✨", South Africa vs England (England tour of South Africa, 2026-27) | 01:30:00 PM 17-12-
-https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251270_53175_HUR_HEA_fc-web_1797403063189.jpg" group-title="✨Upcoming Events✨", Hobart Hurricanes vs Brisbane Heat (Big Bash League, 2026-27) | 01:45:00 PM 17-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/FIH_PRO_league_Men_2026_FC-WEB.jpg" group-title="✨Upcoming Events✨", Belgium vs Germany (FIH Pro League Men's Season 8 2026) | 07:00:00 PM 16-12-
@@ -897,6 +897,8 @@ https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_6
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/FIH_PRO_league_Men_2026_FC-WEB.jpg" group-title="✨Upcoming Events✨", Spain vs Netherlands (FIH Pro League Men's Season 8 2026) | 12:00:00 AM 17-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251194_53172_ITA_KUW_FC-Web.png" group-title="✨Upcoming Events✨", Italy vs Kuwait (ICC Cricket World Cup Qualifiers Playoff, 2026) | 08:45:00 AM 17-12-
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251195_53172_JSY_CAN_FC-Web.png" group-title="✨Upcoming Events✨", Jersey vs Canada (ICC Cricket World Cup Qualifiers Playoff, 2026) | 08:45:00 AM 17-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 group-title="Sports" tvg-logo="https://play-lh.googleusercontent.com/er4ksK8s_fxjt_TM-mtCKsxi6PU7JZ7JA3jR5z0t0XvL2nBcI5aqQYkrjw8IAklO_Nip1CnXDd6gd92GeoJwdg",PGA Tour
 https://dbrb49pjoymg4.cloudfront.net/10001/99991281/hls/playlist.m3u8?ads.xumo_channelId=99991281
@@ -6005,7 +6007,7 @@ https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea
 #EXTINF:-1 tvg-id="tapmad-20817" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796286774540x302.jpg" group-title="🇧🇩BD User",Sydney Thunder vs Adelaide Strikers - Group Stage - Big Bash League 2026/27
 https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
 #EXTINF:-1 tvg-id="1090559492_ENG" tvg-name="Sri Lanka vs Nepal - 16 Dec 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031035/1797142168387720_AWCU19_15Dec_Sri_Lanka_vs_Nepal_live_landscape_thumb.jpg" group-title="🇧🇩BD User",Sri Lanka vs Nepal - 16 Dec 2026 [ENG]
-https://sonyeventsglobal.akamaized.net/hls/live/2120300/criclive1612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797454726~acl=/*~id=36882617024617820986565048343316~hmac=44092bfd04d84cedbd9f8bf46a93689ce8a498e07c419057304edf7505034135
+https://sonyeventsglobal.akamaized.net/hls/live/2120300/criclive1612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797458329~acl=/*~id=92153123940366210957839513613016~hmac=81c8563add70175c32b7cb45e615db49d2d9fd88c0c4b39c408892816769be32
 #EXTINF:-1 tvg-id="019de785-3984-7c6c-b734-30d6bb22b3b8" tvg-name="Ananda TV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_fb867854a7203c153946b83ab4e972e6_playmist_ananda_tv_400x400.jpg" group-title="🇧🇩BD User",Ananda TV
 https://tvsen6.aynaott.com/LeUAsthsyhhsrerytik/index.m3u8
 #EXTINF:-1 tvg-id="019de785-396e-7c75-b530-cb197f010279" tvg-name="Asian TV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_a5ac9561e182c07073e46bc30b3c8cab_playmist_asian_tv.png" group-title="🇧🇩BD User",Asian TV
