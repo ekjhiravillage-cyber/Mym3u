@@ -42,24 +42,6 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ektakvor9a/out/v1
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=25b957428b76a2ad2bc5f9c88a41c4d0:96b58bd4cb84a6fa4b750a5837012c8e
 https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/yasl4j3yza/out/v1/2a2206caab404447b545828f3c4169bd/cenc.mpd
-#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPmrDTFULS06Piyyf6jVUULReD8DPSFDL52Spf3yNH6RBmW__2rRv1lB0y&s=10",Live-1st Test, Day 1: South Africa vs. England-Test Cricket
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest.type=mpd
-https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd
-#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRr7htbkMSQ4fEigu0K6UYsnwozP75YspLe2_hP9www7MmYUtJ2B0oytHU&s=10",Live-Hobart Hurricanes vs. Brisbane Heat-Big Bash League Cricket
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=12ed56d780abcfebcd23aa27e4ac5014:6784567890abcfebcd23aa27e4ac2813
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest.type=mpd
-https://wbd.skandha.tv/EuroSport/EuroSport.isml/.mpd
-#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://assets.dishhomego.com.np/f_webp,q_85,w_250/dhome/posters/44c5d57c-c3bd-4ea6-a367-52c4388e5287.jpg",LIVE 8th KIYG-2026- Telangana
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=https://raw.githubusercontent.com/Prtstream820894/Prt-live/refs/heads/main/key.json
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest.type=mpd
-https://ottlive.dishhome.com.np/protected/jATOzZkB0RDJ74Ryniuo/dash/manifest.mpd
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/cricket.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Australia – New Zealand
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?d8a38298674a349f2dcc/index.m3u8
 #EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://iili.io/ouPSW5g.png",IND vs SL [Hindi]
