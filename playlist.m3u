@@ -2,16 +2,20 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="4251264" tvg-name="West Indies Women Vs Pakistan Women" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/WI-vs-PAK_odi_fc-web.png" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",West Indies Women Vs Pakistan Women
 https://in-mc-vod.fancode.com/mumbai/4251264_english_hls_1d8db238139892_7ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-#EXTINF:-1 tvg-id="4251080" tvg-name="Dubai Capitals Vs Mi Emirates" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251076_53162_MIE_DC_FC-WEB.jpg" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Dubai Capitals Vs Mi Emirates
-https://in-mc-vod.fancode.com/mumbai/4251080_english_hls_6be27b12a758623_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 tvg-id="4251108" tvg-name="Muscat Thunderers Vs Royal Oman Stallions" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251108_53163_MUT_ROS_fc-App.jpg" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Muscat Thunderers Vs Royal Oman Stallions
 https://in-mc-vod.fancode.com/mumbai/4251108_english_hls_e8b32a9b0f13575_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 tvg-id="4251504" tvg-name="Fc Andorra Vs Tenerife" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251504_53185_AND_TFE_FC-App.png" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Fc Andorra Vs Tenerife
 https://in-mc-vod.fancode.com/mumbai/4251504_english_hls_18ca770ad475561_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 tvg-id="4251505" tvg-name="Cadiz Vs Sporting De Gijón" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251505_53185_CDZ_SPG_FC-App.png" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Cadiz Vs Sporting De Gijón
 https://in-mc-vod.fancode.com/mumbai/4251505_english_hls_8ebc1daff686398_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-#EXTINF:-1 tvg-id="4251431" tvg-name="Spain Women Vs Belgium Women" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251431_53183_SPA-W_BEL-W_FC-App.jpg" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Spain Women Vs Belgium Women
-https://in-mc-vod.fancode.com/mumbai/4251431_english_hls_841b2a0c9273946_2ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/2523/1783001062523-h",Liverpool vs. Manchester United-Premier League Highlights
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=f718ac1c70414b7ead6ebffa05fa0000:7b3a3cb3eda946de88aa44bbaaa179bb
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest.type=mpd
+#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)
+#EXTHTTP:{"Cookie":"hdntl=exp=1797595265~acl=%2f*~id=bc43e3f0b20c725d08878d7e02926eec~data=hdntl~hmac=c54f749fb7bd763d0c767211f34533b5a9e10a95f2241d744f32f1b71a7ea287","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
+https://livetv.hotstar.com/mp1/gec-india-1540068301/c776132a964441e1b929b2c0451222af/index.mpd
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/cricket.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Dubai Capitals – MI Emirates
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?m7ld8u4835skh4pbh471/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/nl.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Excelsior `31 – NEC
@@ -20,16 +24,18 @@ https://prtstream-sports-channel.poonamchouhan076.workers.dev/?6xyas3s4vyzdzwhq8
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?s7n8sk3ph5tif21v1u24/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/vb.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Warta Zawiercie – Renata
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?m865q43s9s9b9cm14s82/index.m3u8
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",ACA Young Eagles
-https://prtstream-sports-channel.poonamchouhan076.workers.dev/?s7111sqo2w94f5uw5zeu/index.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Fenerbahce – Maccabi T-A
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?lnlx9mzw5bgnv6464ra0/index.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",ASVEL – Dubai
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?u1v75dpwj60qgv6q7476/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/pt.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",UD Leiria – Porto
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?6ufbz0jr3s314352t847/index.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Toulouse – Alterna SPVB
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?mu09546az2hj7bnad261/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/gscurling.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Grand Slam of Curling
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?57gg74y70gvpprxh13zd/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Karlovy Vary – Ocelari Trinec
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?v61dqa17g72mtdbc9y8c/index.m3u8
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Eczacibasi (W) – Scandicci (W)
-https://prtstream-sports-channel.poonamchouhan076.workers.dev/?811407a4m2wc2l6dc3kk/index.m3u8
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Olympiacos (W) – Le Cannet (W)
-https://prtstream-sports-channel.poonamchouhan076.workers.dev/?wqdzv5jrb04vp2b8qg8g/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Punks Vilnius – Energija
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?7bc3ncgar3jaa6771byo/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/futsal.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Berettyoujfalu – Nyirbatori
@@ -50,6 +56,10 @@ https://prtstream-sports-channel.poonamchouhan076.workers.dev/?bbu3qp5d5799imo2g
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?41o913nh7f3x5b1fa5sn/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Ingolstadt – Koelner Haie
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?v61dqa17g72mtdbc9y8c/index.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Wisla Plock – Lech Poznan
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?wl05zt8n6o7a5y55olb7/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/snooker.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Scottish Open
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?0whcothqpy39bn45exth/index.m3u8
 #EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://iili.io/ouPSW5g.png",IND vs SL [Hindi]
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=effcadcbcc634296a6cf65e231f10000:569c794c69ea496e9ad1887f557ea4dc
