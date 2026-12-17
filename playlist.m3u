@@ -26,14 +26,14 @@ https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapix
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=25b957428b76a2ad2bc5f9c88a41c4d0:96b58bd4cb84a6fa4b750a5837012c8e
 https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/yasl4j3yza/out/v1/2a2206caab404447b545828f3c4169bd/cenc.mpd
-#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/1176/1783001141176-h",Tottenham Hotspur vs. Liverpool-Premier League Highlights
+#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/7266/1783001217266-h",Bournemouth vs. Liverpool-Premier League Highlights
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=ae3b1efc6eee47fa90e0360b16ad0000:3c8be3ec7a4e4ab6994725420d95f971
+#KODIPROP:inputstream.adaptive.license_key=9bced3f4d794419e99012ad6c1090000:c4c7f22fc71445c28ea15cb3fdb1b3be
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest.type=mpd
 #EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)
 #EXTHTTP:{"Cookie":"hdntl=exp=1797508867~acl=%2f*~id=1e4df028b2abcfc780a801cdc068b062~data=hdntl~hmac=b55b464b152093c2385c91160e1d4530bfb9fb40e178fe4b94eacd2e2a1cd3af","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
-https://livetv.hotstar.com/mp1/gec-india-1540068723/bf078703201f419b89e87fedda08b8f1/index.mpd
+https://livetv.hotstar.com/mp2/gec-india-1540068726/07582d46912e46cbb5f802923a0257d1/index.mpd
 #EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRr7htbkMSQ4fEigu0K6UYsnwozP75YspLe2_hP9www7MmYUtJ2B0oytHU&s=10",Live-2nd Test, Day 1: Australia vs. New Zealand-Test Cricket
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=12ed56d780abcfebcd23aa27e4ac5014:6784567890abcfebcd23aa27e4ac2813
@@ -72,6 +72,14 @@ https://jcevents.hotstar.com/bpk-tv/b4c84678b55d580d7a9037d265be102f/JioHotstar/
 #EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)
 #EXTHTTP:{"Cookie":"hdntl=exp=1797508867~acl=%2f*~id=1e4df028b2abcfc780a801cdc068b062~data=hdntl~hmac=b55b464b152093c2385c91160e1d4530bfb9fb40e178fe4b94eacd2e2a1cd3af","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
 https://jcevents.hotstar.com/bpk-tv/ee610073191492bdc18f85cafadf2751/JioHotstar/ee610073191492bdc18f85cafadf2751.m3u8
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMTAxMGIyMDctNzdlNi00MGU3LWIwOTQtZjJhNWZlNzFlMTZmXkEyXkFqcGc@._V1_FMjpg_UY720_.jpg" group-title="✨New Movies",Avengers: Doomsday (2026) Hindi Dubbed
+https://speedostream1.com/embed-voq55z9luetx.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMzUxMzYyZDItNzAyYS00ODUzLWEzODMtMjMyMzkzNGZkNWIzXkEyXkFqcGc@._V1_FMjpg_UY600_.jpg" group-title="✨New Movies",Avengers: Doomsday (2026)
+https://speedostream1.com/embed-whvmr6rl8ui7.html
+#EXTINF:-1 tvg-logo="https://ingfree.website/ib/aGwv49yudM.jpg" group-title="✨New Movies",Khiladi Bhaiya (2023) Season 1 Episode 5 (Hunters Originals)
+https://speedostream1.com/embed-e1omn95fj868.html
+#EXTINF:-1 tvg-logo="https://ingfree.website/ib/fTnWUPV2ji.jpg" group-title="✨New Movies",Kaam Sukh (2025) Season 1 Episode 10 (Lookentertainment Exclusive)
+https://speedostream1.com/embed-kagfv1hgl3xv.html
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BZjVhNWIwYWEtZGRkYy00ZGIwLWExZGMtMzAwYTRmZDM3MTdhXkEyXkFqcGc@._V1_FMjpg_UY711_.jpg" group-title="✨New Movies",Dune: Part Three (2026)
 https://speedostream1.com/embed-6gp3phu2b5xl.html
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BOWFjMDU1ZTEtMzU5Ni00NzM0LTgzMjEtOTA1ZTY3N2E3YzZmXkEyXkFqcGc@._V1_FMjpg_UY600_.jpg" group-title="✨New Movies",Bandaa Singh Chaudhary (2024)
@@ -94,14 +102,6 @@ https://speedostream1.com/embed-8fym4m8z00jx.html
 https://speedostream1.com/embed-pchxiwuvgxlv.html
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BZDk2YWZhZmUtMGQzYS00YmJjLWI0ZjUtZmQ4ZTgxNWY4YjgyXkEyXkFqcGc@._V1_FMjpg_UY720_.jpg" group-title="✨New Movies",Avengers Doomsday World Premiere (2026)
 https://speedostream1.com/embed-q46avi9sw5gt.html
-#EXTINF:-1 tvg-logo="https://ingfree.website/ib/yd6cY4kteG.jpg" group-title="✨New Movies",Pati Patni Aur Paheli (2026) Season 1 Part 1 (Atrangii Originals)
-https://speedostream1.com/embed-b84o26y6rliz.html
-#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMjE5NWQ0ODYtOWU0NS00YWQ0LTlhNGYtZDgxZDZiYTYyMjI3XkEyXkFqcGc@._V1_FMjpg_UY710_.jpg" group-title="✨New Movies",Dark (2017) Season 1 Episode 10 Hindi Dubbed (Netflix)
-https://speedostream1.com/embed-hadi9noaxyiy.html
-#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMzUzYWFmNDEtZTE1OS00MGU1LTk0NTAtNzU0ZGNhZmVmYzNlXkEyXkFqcGc@._V1_FMjpg_UY592_.jpg" group-title="✨New Movies",Daniel and the Fiery Furnace (2026) Hindi Dubbed
-https://speedostream1.com/embed-xoczts6pt6fv.html
-#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BYzhhMjFlMWMtOWQ5MS00YTA3LWI2N2MtZjY3ZTA5Yjg5NTQxXkEyXkFqcGc@._V1_FMjpg_UY679_.jpg" group-title="✨New Movies",Pastt Tense (2026)
-https://speedostream1.com/embed-w68hsfrm98fc.html
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6137.png"  group-title="🎬 new 4k",Scene (2026) (Hindi + Tamil) Dual Audio UnCut South Movie HD ESub [720p]
 https://pixeldrain.dev/api/file/Yz2oyVPy?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6175.png"  group-title="🎬 new 4k",Campus Beats S07 (2026) Hindi Completed Web Series HEVC ESub
@@ -734,6 +734,16 @@ https://pixeldrain.dev/api/file/xoe9RwrC?download
 https://pixeldrain.dev/api/file/WjtvtgPc?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5593.png"  group-title="🎬 new 4k",Oru Durooha Saahacharyathil (2026) (Hindi HQ + Malayalam) Dual Audio UnCut South Movie HD ESub [720p]
 https://pixeldrain.dev/api/file/T9GqF9Ww?download
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031185/1797433678371918_AC26_womensU19_india_vs_Bangladesh_dated_landscape_thumb.jpg" group-title="✨Upcoming Events✨", Upcoming India vs Bangladesh DP World Women's U Cup 2026 | 19 Asia
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031087/179724492055958_ISL26_Mumbai-City-FC-vs-Mohun-Bagan-Super-Giant_promo_Today_landscape_thumb.jpg" group-title="✨Upcoming Events✨", Upcoming - MG Indian Super League 2026-27 | 17 Dec Upcoming
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030975/1796985950718156_ACC_Womens_U19_Asia_Cup_2026_GOB_Landscape_Thumb.jpg" group-title="✨Upcoming Events✨", Upcoming DP World Women's U Cup 2026 | 19 Asia
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030776/1796717852920635_asia_cup_champions_india_oct_2025_landscape_thumbnail.jpg" group-title="✨Upcoming Events✨", Upcoming - Asia Cup 2027 | 17 Dec Upcoming
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030577/1796315713018837_AsiaCup27_promo_landscape_thumb.jpg" group-title="✨Upcoming Events✨", Upcoming - DP World Asia Cup 2027 | 17 Dec Upcoming
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/South-Africa-vs-England-Test-Series-web.png" group-title="✨Upcoming Events✨", South Africa vs England (England tour of South Africa, 2026-27) | 01:30:00 PM 17-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251270_53175_HUR_HEA_fc-web_1797403063189.jpg" group-title="✨Upcoming Events✨", Hobart Hurricanes vs Brisbane Heat (Big Bash League, 2026-27) | 01:45:00 PM 17-12-
@@ -748,13 +758,13 @@ https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_6
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251650_53191_JWK_BHW_FC-Web.png" group-title="✨Upcoming Events✨", Jwala Kings vs Bhagwanpur Heroes (Haridwar T20 League 2026) | 05:00:00 PM 17-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/SLvsAUSWeb.png" group-title="✨Upcoming Events✨", Sri Lanka Women vs Australia Women (Australia Women tour of Sri Lanka, 2026) | 10:00:00 AM 18-12-
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251076_53162_MIE_DC_FC-WEB.jpg" group-title="✨Upcoming Events✨", MI Emirates vs Dubai Capitals (DP World ILT20 2026) | 08:00:00 PM 17-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png" group-title="✨Upcoming Events✨", Chennai Kings vs Delhi Legends (Super T10 League 2026) | 08:00:00 PM 17-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251108_53163_MUT_ROS_fc-web.jpg" group-title="✨Upcoming Events✨", Muscat Thunderers vs Royal Oman Stallions (Oman D20 2026) | 08:30:00 PM 17-12-
-https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/SLvsAUSWeb.png" group-title="✨Upcoming Events✨", Sri Lanka Women vs Australia Women (Australia Women tour of Sri Lanka, 2026) | 10:00:00 AM 18-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250998_53025_ALR_ITT_FC-Web_1795077036205.png" group-title="✨Upcoming Events✨", Al-Riyadh SC vs Al-Ittihad (Roshn Saudi League 2026-2027) | 08:15:00 PM 17-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
@@ -780,11 +790,11 @@ https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_6
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251197_53172_UGA_UAE_FC-Web.png" group-title="✨Upcoming Events✨", Uganda vs United Arab Emirates (ICC Cricket World Cup Qualifiers Playoff, 2026) | 08:45:00 AM 18-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Mini_Match_Card-2.png" group-title="✨Upcoming Events✨", Crewe Alexandra vs Salford City (League Two 2026-27) | 01:30:00 AM 18-12-
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251271_53175_STA_STR_fc-web_1797403063195.jpg" group-title="✨Upcoming Events✨", Melbourne Stars vs Adelaide Strikers (Big Bash League, 2026-27) | 01:45:00 PM 18-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251669_53193_BHU_MDV_fc-web.png" group-title="✨Upcoming Events✨", Bhutan vs Maldives (Gelephu Men's T20I Tri-Series 2026) | 09:00:00 AM 18-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251271_53175_STA_STR_fc-web_1797403063195.jpg" group-title="✨Upcoming Events✨", Melbourne Stars vs Adelaide Strikers (Big Bash League, 2026-27) | 01:45:00 PM 18-12-
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Mini_Match_Card-2.png" group-title="✨Upcoming Events✨", Crewe Alexandra vs Salford City (League Two 2026-27) | 01:30:00 AM 18-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Thailand-T20I-Invitational-web.png" group-title="✨Upcoming Events✨", Singapore vs Philippines (Thailand T20I Invitational 2026) | 12:00:00 PM 18-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
@@ -5905,7 +5915,7 @@ https://prod-linear-media.toffeelive.com/cdn/live/mohona_tv/playlist.m3u8?edge-c
 #EXTINF:-1 tvg-id="tapmad-20712" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796028814540x302.jpg" group-title="🇧🇩BD User",Australia vs New Zealand - 2nd Test - New Zealand Tour of Australia 2026/27
 https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8
 #EXTINF:-1 tvg-id="tapmad-21151" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796803595540x302.jpg" group-title="🇧🇩BD User",Knockout Stage - Draw - Knockout - AFC Champions League Two 2026/27
-https://vodintlv2.in-maa-1.linodeobjects.com/promos/AFCTWOPROMO/master.m3u8
+https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8
 #EXTINF:-1 tvg-id="019de785-3984-7c6c-b734-30d6bb22b3b8" tvg-name="Ananda TV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_fb867854a7203c153946b83ab4e972e6_playmist_ananda_tv_400x400.jpg" group-title="🇧🇩BD User",Ananda TV
 https://tvsen6.aynaott.com/LeUAsthsyhhsrerytik/index.m3u8
 #EXTINF:-1 tvg-id="019de785-396e-7c75-b530-cb197f010279" tvg-name="Asian TV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_a5ac9561e182c07073e46bc30b3c8cab_playmist_asian_tv.png" group-title="🇧🇩BD User",Asian TV
@@ -6602,6 +6612,8 @@ https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF9
 https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/voa.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="tapmad-20712" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17960288141020x576.jpg" group-title="🇧🇩BD User", Australia vs New Zealand - 2nd Test - New Zealand Tour of Australia 2026/27
 https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8
+#EXTINF:-1 tvg-id="tapmad-21151" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17968035951020x576.jpg" group-title="🇧🇩BD User", Knockout Stage - Draw - Knockout - AFC Champions League Two 2026/27
+https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8
 #EXTINF:-1 tvg-id="tapmad-20890" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17974097711020x576.jpg" group-title="🇧🇩BD User", MSL - Match Day 5 - Group Stage - Melbourne Super League Premiers 2026
 https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8
 #EXTINF:-1 tvg-id="B0HSYSGWL7" tvg-name="Australia vs. New Zealand" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.8b815c8b-1ab1-45c9-ab32-de1e822bc550/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="🇧🇩BD User",Australia vs. New Zealand
