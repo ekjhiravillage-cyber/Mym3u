@@ -46,7 +46,7 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/f5nxg7liet/out/v1
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=8bb96423f859ec58a97490c7ce1c07fb:f8739c4c4f285662a89e54a39d806a94
 https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/utgl3i8b7l/out/v1/439f00fe3af940a4963107b6bce2dd32/cenc.mpd
-#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/1176/1783001141176-h",Brentford vs. Liverpool-Premier League Highlights
+#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/1176/1783001141176-h",Liverpool vs. Manchester City-Premier League Highlights
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=ae3b1efc6eee47fa90e0360b16ad0000:3c8be3ec7a4e4ab6994725420d95f971
 #KODIPROP:inputstream=inputstream.adaptive
@@ -60,6 +60,8 @@ https://livetv.hotstar.com/mp1/gec-india-1540068723/bf078703201f419b89e87fedda08
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest.type=mpd
 https://wbd.skandha.tv/EuroSport/EuroSport.isml/.mpd
+#EXTINF:-1 tvg-name="Sony Sports 1" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/20_262.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Live-First Semifinal: India U19 vs. Bangladesh U19-2026 ACC Women&#039;s
+https://dishmt.slivcdn.com/hls/live/2011739/TEN1SD/master.m3u8?hdnea=exp=1797593064~acl=/*~id=26828746380462232184724596209047~hmac=b9541c9542f9e838aae92004da6aaba16d5aab8c2449e4eeff6295781e4dc27a
 #EXTINF:-1 tvg-name="Sony Sports 5" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/18_265.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Live-1st ODI: New Zealand vs. Bangladesh-Women&#039;s One-Day
 https://dishmt.slivcdn.com/hls/live/2020594/SONYSIXSD/master.m3u8?hdnea=exp=1797593064~acl=/*~id=26828746380462232184724596209047~hmac=b9541c9542f9e838aae92004da6aaba16d5aab8c2449e4eeff6295781e4dc27a
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/cricket.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",New Zealand (W) – Bangladesh (W)
@@ -5936,8 +5938,10 @@ https://prod-linear-media.toffeelive.com/cdn/live/euro_sports_hd/playlist.m3u8?e
 https://prod-linear-media.toffeelive.com/cdn/live/mohona_tv/playlist.m3u8?edge-cache-token=Expires=1797571822~Starts=1797568222~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=Vx_irWbNNJQfA1qb-8zWEzojRCuey_7CY_087U5gJP4P2hE-Y0OP1ivEYKDE6-i5dzzotU53H9vuiLUUhojuBA
 #EXTINF:-1 tvg-id="tapmad-20712" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796028814540x302.jpg" group-title="🇧🇩BD User",Australia vs New Zealand - 2nd Test - New Zealand Tour of Australia 2026/27
 https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8
+#EXTINF:-1 tvg-id="1090559741_ENG" tvg-name="Sri Lanka vs Pakistan - Semi-Final - 18 Dec 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031216/1797492194396749_AWCU19_18Dec_SF_SL_vs_PAK_live_landscape_thumb.jpg" group-title="🇧🇩BD User",Sri Lanka vs Pakistan - Semi-Final - 18 Dec 2026 [ENG]
+https://sonyeventsglobal.akamaized.net/hls/live/2105080/criclive1812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797612933~acl=/*~id=83978946989724306272868402886316~hmac=d852562196ccdc9da14619c993f069936e5c3dce2f712ee95866fed982e11575
 #EXTINF:-1 tvg-id="1090559740_ENG" tvg-name="1st ODI - 18 Dec 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031218/1797494888897945_NZ-W_vs_BAN-W_1st-ODI_live_landscape_thumb.jpg" group-title="🇧🇩BD User",1st ODI - 18 Dec 2026 [ENG]
-https://sonyeventsglobal.akamaized.net/hls/live/2037143/Criclive1712/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797609295~acl=/*~id=33350564946245253711388662716619~hmac=c4e6a7d37b93c53c325399bac54141aa421c1dece051f027313d7f4ee760bad5
+https://sonyeventsglobal.akamaized.net/hls/live/2037143/Criclive1712/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797612933~acl=/*~id=83978946989724306272868402886316~hmac=d852562196ccdc9da14619c993f069936e5c3dce2f712ee95866fed982e11575
 #EXTINF:-1 tvg-id="019de785-3984-7c6c-b734-30d6bb22b3b8" tvg-name="Ananda TV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_fb867854a7203c153946b83ab4e972e6_playmist_ananda_tv_400x400.jpg" group-title="🇧🇩BD User",Ananda TV
 https://tvsen6.aynaott.com/LeUAsthsyhAsdfdBf/index.m3u8
 #EXTINF:-1 tvg-id="019de785-396e-7c75-b530-cb197f010279" tvg-name="Asian TV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_a5ac9561e182c07073e46bc30b3c8cab_playmist_asian_tv.png" group-title="🇧🇩BD User",Asian TV
