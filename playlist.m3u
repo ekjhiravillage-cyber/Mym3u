@@ -16,20 +16,12 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tzg6tde2bs/out/v1
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=d61294f19fd9441f9a2bc2cfa0ec5e52:568c03e33d10bd22a1b90e78a4c5f71c
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tzg6tde2bs/out/v1/6a7fb85195b24991bf7aea117924a6d3/cenc.mpd
-#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/7266/1783001217266-h",Newcastle United v Liverpool-Premier League: Match Highlights
+#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://assets.dishhomego.com.np/f_webp,q_85,w_250/dhome/posters/44c5d57c-c3bd-4ea6-a367-52c4388e5287.jpg",Live-Eintracht Frankfurt vs. SC Freiburg-Women&#039;s Bundesliga Soccer
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=9bced3f4d794419e99012ad6c1090000:c4c7f22fc71445c28ea15cb3fdb1b3be
+#KODIPROP:inputstream.adaptive.license_key=https://raw.githubusercontent.com/Prtstream820894/Prt-live/refs/heads/main/key.json
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest.type=mpd
-#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)
-#EXTHTTP:{"Cookie":"hdntl=exp=1797681661~acl=%2f*~id=01ad9a646a9f6b1b737b4515d3371ffb~data=hdntl~hmac=4581f801ae49ec6f51b0f00ac50ce394a472093110abe792c0ffd25e77c5a093","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
-https://livetv.hotstar.com/mp2/gec-india-1540068726/07582d46912e46cbb5f802923a0257d1/index.mpd
-#EXTINF:-1 tvg-name="Sony Sports 3 Hindi" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/24_274.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Live-Malwa Royals vs. Punjab Golden Fighters-Indian Softball Cricket
-https://dishmt.slivcdn.com/hls/live/2020592/TEN3SD/master.m3u8?hdnea=exp=1797629186~acl=/*~id=20652038468521461611699160672494~hmac=f987d55841f0e63c409f66c5a3439cadc29c3dc22d359d510d4da26a39eb6fbe
-#EXTINF:-1 tvg-name="Sony Sports 1" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/20_262.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Live-Kochi Blue Spikers vs. Calicut Heroes-Prime Volleyball League
-https://dishmt.slivcdn.com/hls/live/2011739/TEN1SD/master.m3u8?hdnea=exp=1797629186~acl=/*~id=20652038468521461611699160672494~hmac=f987d55841f0e63c409f66c5a3439cadc29c3dc22d359d510d4da26a39eb6fbe
-#EXTINF:-1 tvg-name="Sony Sports 4 Tamil" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/38_275.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Live-Kochi Blue Spikers vs. Calicut Heroes-Prime Volleyball League
-https://dishmt.slivcdn.com/hls/live/2020437/ten4sd/master.m3u8?hdnea=exp=1797629186~acl=/*~id=20652038468521461611699160672494~hmac=f987d55841f0e63c409f66c5a3439cadc29c3dc22d359d510d4da26a39eb6fbe
+https://ottlive.dishhome.com.np/protected/jATOzZkB0RDJ74Ryniuo/dash/manifest.mpd
 #EXTINF:-1 tvg-id="9624886" tvg-name="Unite8 Sports 1 HD" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/396cbd0f0e8d492db65b304859af478d/version/0" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Live-Qualifier 2: Teams TBA-International League T20 Cricket
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=b82c40be960748128793a88ec16b96b6:9fd2bd87744e1b2aa0d1ae2368acfa63
@@ -706,6 +698,8 @@ https://pixeldrain.dev/api/file/KCpTK1b7?download
 https://pixeldrain.dev/api/file/rJGdfaPr?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5624.png"  group-title="🎬 new 4k",To the Max (2026) (Hindi + English) Dual Audio Hollywood Movie HD ESub [720p]
 https://pixeldrain.dev/api/file/iuqrVUUm?download
+#EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5622.png"  group-title="🎬 new 4k",Dont Say Good Luck (2026) (Hindi + English) Dual Audio Hollywood Movie HD ESub [720p]
+https://pixeldrain.dev/api/file/6vANJi1K?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5711.png"  group-title="🎬 new 4k",Indra (2002) (Hindi + Telugu) Dual Audio UnCut South Movie HD ESub [720p]
 https://pixeldrain.dev/api/file/nMEW7JJr?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5617.png"  group-title="🎬 new 4k",Moda Kavida Vatavarana (2026) (Hindi + Kannada) Dual Audio UnCut South Movie HD ESub [720p]
