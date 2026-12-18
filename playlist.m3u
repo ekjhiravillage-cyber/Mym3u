@@ -1,7 +1,7 @@
 #EXTM3U
 #EXTM3U
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031218/1797494888897945_NZ-W_vs_BAN-W_1st-ODI_live_landscape_thumb.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", 1st ODI - 18 Dec 2026 [ENG] - Bangladesh Women's Tour of New Zealand 2026
-https://sonyeventsglobal.akamaized.net/hls/live/2037143/Criclive1712/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797606870~acl=/*~id=61740780469302071429503541229833~hmac=b002f98f59e505fbd7e22a97396666fd2c2fa3ff838a6300e265f5b6fe27498f
+https://sonyeventsglobal.akamaized.net/hls/live/2037143/Criclive1712/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797607476~acl=/*~id=90662859432330691038282556684799~hmac=d97f598babb2e335f0772525ec690a66ea5a9692ef3eeba8d4c841c7f9491208
 #EXTINF:-1 tvg-id="4250960" tvg-name="New Zealand Vs Australia" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Australia-vs-New-Zealand-Test-Series-webl_1797415968505.png" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",New Zealand Vs Australia
 https://in-mc-vod.fancode.com/mumbai/4250960_english_hls_f92c6d849d12608_2ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 tvg-id="4251677" tvg-name="Thailand Vs Singapore" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Thailand-T20I-Invitational-web.png" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Thailand Vs Singapore
@@ -10,6 +10,8 @@ https://in-mc-vod.fancode.com/mumbai/4251677_english_hls_ecad4743fe23096_1ta-di_
 https://in-mc-vod.fancode.com/mumbai/4251196_english_hls_1802b67a2f67910_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 tvg-id="4251197" tvg-name="Uganda Vs United Arab Emirates" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251197_53172_UGA_UAE_FC-App.png" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Uganda Vs United Arab Emirates
 https://in-mc-vod.fancode.com/mumbai/4251197_english_hls_fc408818a845847_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#EXTINF:-1 tvg-id="4251669" tvg-name="Bhutan Vs Maldives" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251669_53193_BHU_MDV_fc-app.png" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Bhutan Vs Maldives
+https://in-mc-vod.fancode.com/mumbai/4251669_english_hls_acac62378670725_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 tvg-id="B0HPMK3QCS" tvg-name="New Zealand tour of Australia 2026-27 - 2nd Test - Australia vs New Zealand" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.12b18962-e63d-462f-a25f-3a6e7a6c2c79/6/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", New Zealand tour of Australia 2026-27 - 2nd Test - Australia vs New Zealand [cricbuz]
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -73,7 +75,7 @@ https://prtstream-sports-channel.poonamchouhan076.workers.dev/?1831x8qgz241c2ljg
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/nhl.jpeg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Utah Mammoth – Carolina
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?7tqm55ae7vl5voib7ofk/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/nba.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Denver – Atlanta
-https://prtstream-sports-channel.poonamchouhan076.workers.dev/?l42o36o78mbzn869qr1h/index.m3u8
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?etqwz2s0jj4jf3bmfuew/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",TNA Impact
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?shxwlf0q1034766l61ep/index.m3u8
 #EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://iili.io/ouPSW5g.png",IND vs SL [Hindi]
