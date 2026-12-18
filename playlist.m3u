@@ -1,5 +1,7 @@
 #EXTM3U
 #EXTM3U
+#EXTINF:-1 tvg-id="4249538" tvg-name="Tasmania Women Vs Victoria Women" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249538_53075_TAS-W_VCT-W_fc-web.jpg" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Tasmania Women Vs Victoria Women
+https://in-mc-vod.fancode.com/mumbai/4249538_english_hls_bcc29fc14161535_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 tvg-id="B0HSWCGQVS" tvg-name="Illinois Springfield vs MSU Billings - Men's Basketball" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.d24b4129-7533-4bdb-928b-56a7a64e6a4c/4/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", Illinois Springfield vs MSU Billings - Men's Basketball [prime]
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -12,8 +14,8 @@ https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/5sxp9uvy
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=b53ca5be81c34f510be1995a09a91f4d:21f595066124ffc97e2e29c232243b16
 https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/9zctjh0rki/out/v1/d2b255d8f5ce425fba6b85f173b7de4d/cenc.mpd
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",World Championships
-https://prtstream-sports-channel.poonamchouhan076.workers.dev/?0xkrzvr4l59mi1tcl89z/index.m3u8
+#EXTINF:-1 tvg-id="wrestling-1" tvg-logo="https://watchwrestling.re/wp-content/uploads/2024/09/Watch-WWE-Smackdown-Live-3725-–-7-March-2025.webp" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",WWE Smackdown 12/18/26 – 18th December 2026 [Stream 1 HD]
+https://hugh-cdn.fromthyheart.site/dailymotion/live/playlist/4.m3u8
 #EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://iili.io/ouPSW5g.png",IND vs SL [Hindi]
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=effcadcbcc634296a6cf65e231f10000:569c794c69ea496e9ad1887f557ea4dc
@@ -698,8 +700,6 @@ https://pixeldrain.dev/api/file/xoe9RwrC?download
 https://pixeldrain.dev/api/file/WjtvtgPc?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5593.png"  group-title="🎬 new 4k",Oru Durooha Saahacharyathil (2026) (Hindi HQ + Malayalam) Dual Audio UnCut South Movie HD ESub [720p]
 https://pixeldrain.dev/api/file/T9GqF9Ww?download
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249538_53075_TAS-W_VCT-W_fc-web.jpg" group-title="✨Upcoming Events✨", Tasmania Women vs Victoria Women (Women's National Cricket League, 2026-27) | 05:00:00 AM 19-12-
-https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Australia-vs-New-Zealand-Test-Series-webl_1797415968505.png" group-title="✨Upcoming Events✨", New Zealand vs Australia (New Zealand tour of Australia, 2026-27) | 06:00:00 AM 17-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/South-Africa-vs-England-Test-Series-web.png" group-title="✨Upcoming Events✨", England vs South Africa (England tour of South Africa, 2026-27) | 01:30:00 PM 17-12-
@@ -758,11 +758,11 @@ https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_6
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251432_53183_BEL-W_NED-W_FC-WEB.jpg" group-title="✨Upcoming Events✨", Belgium Women vs Netherlands Women (FIH Pro League Women's Season 8 2026) | 07:00:00 PM 19-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251433_53183_SPA-W_GER-W_FC-WEB.jpg" group-title="✨Upcoming Events✨", Spain Women vs Germany Women (FIH Pro League Women's Season 8 2026) | 09:30:00 PM 19-12-
-https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251198_53172_NAM_UAE_FC-Web.png" group-title="✨Upcoming Events✨", Namibia vs United Arab Emirates (ICC Cricket World Cup Qualifiers Playoff, 2026) | 08:45:00 AM 20-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251199_53172_ITA_JSY_FC-Web.png" group-title="✨Upcoming Events✨", Italy vs Jersey (ICC Cricket World Cup Qualifiers Playoff, 2026) | 08:45:00 AM 20-12-
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251433_53183_SPA-W_GER-W_FC-WEB.jpg" group-title="✨Upcoming Events✨", Spain Women vs Germany Women (FIH Pro League Women's Season 8 2026) | 09:30:00 PM 19-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251273_53175_SCO_HUR_fc-web_1797426127751.jpg" group-title="✨Upcoming Events✨", Perth Scorchers vs Hobart Hurricanes (Big Bash League, 2026-27) | 01:45:00 PM 20-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
