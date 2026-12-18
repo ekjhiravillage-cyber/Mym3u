@@ -2,8 +2,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="4251652" tvg-name="Ganga Warriors Vs Har Ki Pauri Knight" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251652_53191_GAW_HKP_FC-App.png" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Ganga Warriors Vs Har Ki Pauri Knight
 https://in-mc-vod.fancode.com/mumbai/4251652_english_hls_73fe0375a877783_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-#EXTINF:-1 tvg-id="4251349" tvg-name="Knockout Phase Draw" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/ii.png" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Knockout Phase Draw
-https://in-mc-vod.fancode.com/mumbai/4251349_english_hls_7a65402a2598017_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 tvg-id="B0HS5K661R" tvg-name="England tour of South Africa 2026-27 - 1st Test - South Africa vs England" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.79f9aa04-14c6-4700-96e2-bd5383694f54/5/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", England tour of South Africa 2026-27 - 1st Test - South Africa vs England [cricbuz]
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -30,14 +28,14 @@ https://hls-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/k0cafa7po
 #EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)
 #EXTHTTP:{"Cookie":"hdntl=exp=1797638458~acl=%2f*~id=76834f8efce310213ca0c2ab031fb9a7~data=hdntl~hmac=843749432c02efdb595bd3ef707f2b7eb7fab4fc97adae725c7171a6797a200e","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
 https://livetv.hotstar.com/mp2/gec-india-1540073624/4a56d383d1074f3d908a7f9b7a3321f1/index.mpd
-#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/1176/1783001141176-h",Live-Welcome to the Weekend-Welcome to the Weekend
+#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/7266/1783001217266-h",Liverpool vs. Nottingham Forest-Premier League Highlights
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=ae3b1efc6eee47fa90e0360b16ad0000:3c8be3ec7a4e4ab6994725420d95f971
+#KODIPROP:inputstream.adaptive.license_key=9bced3f4d794419e99012ad6c1090000:c4c7f22fc71445c28ea15cb3fdb1b3be
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest.type=mpd
 #EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)
 #EXTHTTP:{"Cookie":"hdntl=exp=1797638458~acl=%2f*~id=76834f8efce310213ca0c2ab031fb9a7~data=hdntl~hmac=843749432c02efdb595bd3ef707f2b7eb7fab4fc97adae725c7171a6797a200e","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
-https://livetv.hotstar.com/mp1/gec-india-1540068723/bf078703201f419b89e87fedda08b8f1/index.mpd
+https://livetv.hotstar.com/mp2/gec-india-1540068726/07582d46912e46cbb5f802923a0257d1/index.mpd
 #EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPmrDTFULS06Piyyf6jVUULReD8DPSFDL52Spf3yNH6RBmW__2rRv1lB0y&s=10",Live-1st Test, Day 2: South Africa vs. England-Test Cricket
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814
@@ -46,10 +44,12 @@ https://livetv.hotstar.com/mp1/gec-india-1540068723/bf078703201f419b89e87fedda08
 https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd
 #EXTINF:-1 tvg-name="Sony Sports 3 Hindi" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/24_274.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Live-Jharkhand Vanguard vs. Hima Hawks-Indian Softball Cricket League
 https://dishmt.slivcdn.com/hls/live/2020592/TEN3SD/master.m3u8?hdnea=exp=1797629186~acl=/*~id=20652038468521461611699160672494~hmac=f987d55841f0e63c409f66c5a3439cadc29c3dc22d359d510d4da26a39eb6fbe
+#EXTINF:-1 tvg-name="Sony Sports 1" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/20_262.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Live-Mumbai Meteors vs. Goa Guardians-Prime Volleyball League
+https://dishmt.slivcdn.com/hls/live/2011739/TEN1SD/master.m3u8?hdnea=exp=1797629186~acl=/*~id=20652038468521461611699160672494~hmac=f987d55841f0e63c409f66c5a3439cadc29c3dc22d359d510d4da26a39eb6fbe
 #EXTINF:-1 tvg-name="Sony Sports 5" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/18_265.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Live-2026 All Star Tennis Ball Cricket League-2026 All Star Tennis
 https://dishmt.slivcdn.com/hls/live/2020594/SONYSIXSD/master.m3u8?hdnea=exp=1797629186~acl=/*~id=20652038468521461611699160672494~hmac=f987d55841f0e63c409f66c5a3439cadc29c3dc22d359d510d4da26a39eb6fbe
-#EXTINF:-1 tvg-id="wrestling-1" tvg-logo="https://watchwrestling.re/wp-content/uploads/2024/09/Watch-WWE-Smackdown-Live-3725-–-7-March-2025.webp" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",WWE Smackdown 12/18/26 – 18th December 2026 [Stream 1 HD]
-https://hugh-cdn.fromthyheart.site/dailymotion/live/playlist/4.m3u8
+#EXTINF:-1 tvg-name="Sony Sports 4 Tamil" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/38_275.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Live-Mumbai Meteors vs. Goa Guardians-Prime Volleyball League
+https://dishmt.slivcdn.com/hls/live/2020437/ten4sd/master.m3u8?hdnea=exp=1797629186~acl=/*~id=20652038468521461611699160672494~hmac=f987d55841f0e63c409f66c5a3439cadc29c3dc22d359d510d4da26a39eb6fbe
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/cricket.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",South Africa – England
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?kd84hj7165bdgh43fmg3/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Champions League Draw
@@ -826,9 +826,11 @@ https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_6
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251433_53183_SPA-W_GER-W_FC-WEB.jpg" group-title="✨Upcoming Events✨", Spain Women vs Germany Women (FIH Pro League Women's Season 8 2026) | 09:30:00 PM 19-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/saudi-semi-miniv.png" group-title="✨Upcoming Events✨", Al-Qadsiah FC vs Al-Ahli Saudi FC (Saudi Super Cup 2026) | 09:30:00 PM 19-12-
-https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/SL-vs-AUS-Web.png" group-title="✨Upcoming Events✨", Sri Lanka Women vs Australia Women (Australia Women tour of Sri Lanka, 2026) | 10:00:00 AM 20-12-
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Thailand-T20I-Invitational-web.png" group-title="✨Upcoming Events✨", Philippines vs Thailand (Thailand T20I Invitational 2026) | 08:00:00 AM 20-12-
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/saudi-semi-miniv.png" group-title="✨Upcoming Events✨", Al-Qadsiah FC vs Al-Ahli Saudi FC (Saudi Super Cup 2026) | 09:30:00 PM 19-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 group-title="Sports" tvg-logo="https://play-lh.googleusercontent.com/er4ksK8s_fxjt_TM-mtCKsxi6PU7JZ7JA3jR5z0t0XvL2nBcI5aqQYkrjw8IAklO_Nip1CnXDd6gd92GeoJwdg",PGA Tour
 https://dbrb49pjoymg4.cloudfront.net/10001/99991281/hls/playlist.m3u8?ads.xumo_channelId=99991281
@@ -5782,8 +5784,6 @@ https://speedostream1.com/embed-zfaawserpopj.html
 https://speedostream1.com/embed-jjlm40qxesl2.html
 #EXTINF:-1 tvg-id="tapmad-20705" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796034944540x302.jpg" group-title="🇧🇩BD User",South Africa vs England - 1st Test - England Tour of South Africa 2026/27
 https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
-#EXTINF:-1 tvg-id="1090559743_ENG" tvg-name="India vs Bangladesh - Semi-Final - 18 Dec 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031210/1797487576683200_AWCU19_18Dec_SF_India_vs_Bangladesh_live_landscape_thumb.jpg" group-title="🇧🇩BD User",India vs Bangladesh - Semi-Final - 18 Dec 2026 [ENG]
-https://sonyeventsglobal.akamaized.net/hls/live/2094590/criclive1812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797638387~acl=/*~id=32870176526250642201064919707306~hmac=832e0ecbea91098b9c69c6289567dd49927d8e4ed5e64c5a9d1603765f3b62ba
 #EXTINF:-1 tvg-id="019de785-3984-7c6c-b734-30d6bb22b3b8" tvg-name="Ananda TV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_fb867854a7203c153946b83ab4e972e6_playmist_ananda_tv_400x400.jpg" group-title="🇧🇩BD User",Ananda TV
 https://tvsen6.aynaott.com/LeUAsthsyhAsdfdBf/index.m3u8
 #EXTINF:-1 tvg-id="019de785-396e-7c75-b530-cb197f010279" tvg-name="Asian TV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_a5ac9561e182c07073e46bc30b3c8cab_playmist_asian_tv.png" group-title="🇧🇩BD User",Asian TV
