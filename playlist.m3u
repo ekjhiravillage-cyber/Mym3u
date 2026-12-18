@@ -1,7 +1,7 @@
 #EXTM3U
 #EXTM3U
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031210/1797487576683200_AWCU19_18Dec_SF_India_vs_Bangladesh_live_landscape_thumb.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", India vs Bangladesh - Semi-Final - 18 Dec 2026 [ENG] - DP World Women's U19 Asia Cup 2026
-https://sonyeventsglobal.akamaized.net/hls/live/2094590/criclive1812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797634147~acl=/*~id=25964509078900098370177342747350~hmac=0139da05c12c0df3df79842de779387ed677d5eef7dcd71b00da6a15a6dac869
+https://sonyeventsglobal.akamaized.net/hls/live/2094590/criclive1812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797634724~acl=/*~id=09266300671773617526009687589172~hmac=a8af0a6903f8f465f3a1d060c7077c634ae2304b4dae8df36dd1c454657962fc
 #EXTINF:-1 tvg-id="4251128" tvg-name="England Vs South Africa" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/South-Africa-vs-England-Test-Series-web.png" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",England Vs South Africa
 https://in-mc-vod.fancode.com/mumbai/4251128_english_hls_8c2b8e42e692856_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 tvg-id="4251271" tvg-name="Adelaide Strikers Vs Melbourne Stars" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251271_53175_STA_STR_fc-app_1797403063156.jpg" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Adelaide Strikers Vs Melbourne Stars
@@ -54,14 +54,6 @@ https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapix
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=f45f480f51fe6d86177937aca6e2ee04:492b69ffaa467caeda4a52a8f72a32e9
 https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/1se7tjrcbw/out/v1/ac87fc6bcbd64720ab1284d16a91f3f2/cenc.mpd
-#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/1176/1783001141176-h",Live-Fantasy Premier League-Fantasy Premier League
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=ae3b1efc6eee47fa90e0360b16ad0000:3c8be3ec7a4e4ab6994725420d95f971
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest.type=mpd
-#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)
-#EXTHTTP:{"Cookie":"hdntl=exp=1797638458~acl=%2f*~id=76834f8efce310213ca0c2ab031fb9a7~data=hdntl~hmac=843749432c02efdb595bd3ef707f2b7eb7fab4fc97adae725c7171a6797a200e","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
-https://livetv.hotstar.com/mp1/gec-india-1540068723/bf078703201f419b89e87fedda08b8f1/index.mpd
 #EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPmrDTFULS06Piyyf6jVUULReD8DPSFDL52Spf3yNH6RBmW__2rRv1lB0y&s=10",Live-1st Test, Day 2: South Africa vs. England-Test Cricket
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814
@@ -5796,12 +5788,8 @@ https://speedostream1.com/embed-jjlm40qxesl2.html
 https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
 #EXTINF:-1 tvg-id="tapmad-20819" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796287146540x302.jpg" group-title="🇧🇩BD User",Melbourne Stars vs Adelaide Strikers - Group Stage - Big Bash League 2026/27
 https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
-#EXTINF:-1 tvg-id="tapmad-20396" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797233693540x302.jpg" group-title="🇧🇩BD User",Chattogram City FC vs Rahamatgonj MFS - Round 9 - Bangladesh Football League 2026/27
-https://multiregion-asia-cdn.tapmad.com/v1/01a154e351d61ea557841e1612cf79/01a154e3809215fc60e91e1786b098/main.m3u8
-#EXTINF:-1 tvg-id="tapmad-20395" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797233614540x302.jpg" group-title="🇧🇩BD User",Brothers Union Ltd vs Bashundhara Kings - Round 9 - Bangladesh Football League 2026/27
-https://multiregion-asia-cdn.tapmad.com/v1/01a154de56151ea540a81c2b41b77a/01a154de85c41567ee931e109fa5a5/main.m3u8
 #EXTINF:-1 tvg-id="1090559743_ENG" tvg-name="India vs Bangladesh - Semi-Final - 18 Dec 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031210/1797487576683200_AWCU19_18Dec_SF_India_vs_Bangladesh_live_landscape_thumb.jpg" group-title="🇧🇩BD User",India vs Bangladesh - Semi-Final - 18 Dec 2026 [ENG]
-https://sonyeventsglobal.akamaized.net/hls/live/2094590/criclive1812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797631119~acl=/*~id=58076502804496443199678627193815~hmac=46a44b3ec5f105091243454a503fb0ee0f38c0834f3521c25b5cec1fcfa7b915
+https://sonyeventsglobal.akamaized.net/hls/live/2094590/criclive1812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797634147~acl=/*~id=25964509078900098370177342747350~hmac=0139da05c12c0df3df79842de779387ed677d5eef7dcd71b00da6a15a6dac869
 #EXTINF:-1 tvg-id="019de785-3984-7c6c-b734-30d6bb22b3b8" tvg-name="Ananda TV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_fb867854a7203c153946b83ab4e972e6_playmist_ananda_tv_400x400.jpg" group-title="🇧🇩BD User",Ananda TV
 https://tvsen6.aynaott.com/LeUAsthsyhAsdfdBf/index.m3u8
 #EXTINF:-1 tvg-id="019de785-396e-7c75-b530-cb197f010279" tvg-name="Asian TV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_a5ac9561e182c07073e46bc30b3c8cab_playmist_asian_tv.png" group-title="🇧🇩BD User",Asian TV
