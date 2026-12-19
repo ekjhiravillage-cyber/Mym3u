@@ -107,14 +107,6 @@ https://livetv.hotstar.com/mp2/gec-india-1540065785/a00717b1324f45eb814eec9e48a1
 #EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)
 #EXTHTTP:{"Cookie":"hdntl=exp=1797745428~acl=%2f*~id=ab405d25cbb27ddc0cda6148b5f04321~data=hdntl~hmac=a5e0d1d5dcd189151f8e575fdafab7e268e6062e353396aa773a2d75cae720c9","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
 https://jcevents.hotstar.com/bpk-tv/082c75fa2fec61647e9192140d488d30/JioHotstar/082c75fa2fec61647e9192140d488d30.m3u8
-#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/2523/1783001062523-h",Liverpool vs. Manchester United-Premier League Highlights
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=f718ac1c70414b7ead6ebffa05fa0000:7b3a3cb3eda946de88aa44bbaaa179bb
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest.type=mpd
-#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)
-#EXTHTTP:{"Cookie":"hdntl=exp=1797745428~acl=%2f*~id=ab405d25cbb27ddc0cda6148b5f04321~data=hdntl~hmac=a5e0d1d5dcd189151f8e575fdafab7e268e6062e353396aa773a2d75cae720c9","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
-https://livetv.hotstar.com/mp1/gec-india-1540068301/c776132a964441e1b929b2c0451222af/index.mpd
 #EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/270/1782998020270-h",Live-Puducherry vs. Uttar Pradesh-Vijay Hazare Trophy
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=c57bd6cb156c47c1bf86a6c4171d0000:e75d26242c9944aeb91e055d0f29ee4b
@@ -123,14 +115,6 @@ https://livetv.hotstar.com/mp1/gec-india-1540068301/c776132a964441e1b929b2c04512
 #EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)
 #EXTHTTP:{"Cookie":"hdntl=exp=1797745428~acl=%2f*~id=ab405d25cbb27ddc0cda6148b5f04321~data=hdntl~hmac=a5e0d1d5dcd189151f8e575fdafab7e268e6062e353396aa773a2d75cae720c9","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
 https://livetv.hotstar.com/mp2/gec-india-1540073624/4a56d383d1074f3d908a7f9b7a3321f1/index.mpd
-#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/1176/1783001141176-h",Liverpool v Tottenham Hotspur-Premier League: Match Highlights
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=ae3b1efc6eee47fa90e0360b16ad0000:3c8be3ec7a4e4ab6994725420d95f971
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest.type=mpd
-#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)
-#EXTHTTP:{"Cookie":"hdntl=exp=1797745428~acl=%2f*~id=ab405d25cbb27ddc0cda6148b5f04321~data=hdntl~hmac=a5e0d1d5dcd189151f8e575fdafab7e268e6062e353396aa773a2d75cae720c9","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
-https://livetv.hotstar.com/mp1/gec-india-1540068723/bf078703201f419b89e87fedda08b8f1/index.mpd
 #EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPmrDTFULS06Piyyf6jVUULReD8DPSFDL52Spf3yNH6RBmW__2rRv1lB0y&s=10",Live-1st Test, Day 3: South Africa vs. England-Test Cricket
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814
@@ -837,9 +821,9 @@ https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_6
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Australia-vs-New-Zealand-Test-Series-webl_1797415968505.png" group-title="✨Upcoming Events✨", New Zealand vs Australia (New Zealand tour of Australia, 2026-27) | 06:00:00 AM 17-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/SL-vs-AUS-Web.png" group-title="✨Upcoming Events✨", Sri Lanka Women vs Australia Women (Australia Women tour of Sri Lanka, 2026) | 10:00:00 AM 20-12-
-https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251110_53163_MFR_MUT_fc-web.jpg" group-title="✨Upcoming Events✨", Mustafa Fragrance House Strikers vs Muscat Thunderers (Oman D20 2026) | 04:00:00 PM 19-12-
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/SL-vs-AUS-Web.png" group-title="✨Upcoming Events✨", Sri Lanka Women vs Australia Women (Australia Women tour of Sri Lanka, 2026) | 10:00:00 AM 20-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251654_53191_VER_ROS_FC-Web.png" group-title="✨Upcoming Events✨", Vedanta Royal vs Roorkee Striker (Haridwar T20 League 2026) | 05:00:00 PM 19-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
@@ -857,9 +841,9 @@ https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_6
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4247730_53004_BAR_RS_FC-Web.png" group-title="✨Upcoming Events✨", FC Barcelona vs Real Sociedad (LALIGA 2026-27) | 01:30:00 AM 20-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/FIH_PRO_league_Men_2026_FC-WEB.jpg" group-title="✨Upcoming Events✨", Belgium vs Netherlands (FIH Pro League Men's Season 8 2026) | 04:30:00 PM 19-12-
-https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251273_53175_SCO_HUR_fc-web_1797426127751.jpg" group-title="✨Upcoming Events✨", Perth Scorchers vs Hobart Hurricanes (Big Bash League, 2026-27) | 01:45:00 PM 20-12-
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/FIH_PRO_league_Men_2026_FC-WEB.jpg" group-title="✨Upcoming Events✨", Belgium vs Netherlands (FIH Pro League Men's Season 8 2026) | 04:30:00 PM 19-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/FIH_PRO_league_Men_2026_FC-WEB.jpg" group-title="✨Upcoming Events✨", Spain vs Germany (FIH Pro League Men's Season 8 2026) | 12:00:00 AM 20-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
@@ -896,6 +880,8 @@ https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_6
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250785_53038_MCI-W_EVE-W_fc-web.jpg" group-title="✨Upcoming Events✨", Manchester City Women vs Everton Women (Barclays Women's Super League 2026-27) | 05:30:00 PM 20-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250786_53038_CHL-W_ARS-W_fc-web.jpg" group-title="✨Upcoming Events✨", Charlton Athletic F.C Women vs Arsenal Women (Barclays Women's Super League 2026-27) | 05:30:00 PM 20-12-
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_cricket-old.jpg" group-title="✨Upcoming Events✨", Abu Dhabi Knight Riders vs Gulf Giants (DP World ILT20 2026) | 08:00:00 PM 20-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 group-title="Sports" tvg-logo="https://play-lh.googleusercontent.com/er4ksK8s_fxjt_TM-mtCKsxi6PU7JZ7JA3jR5z0t0XvL2nBcI5aqQYkrjw8IAklO_Nip1CnXDd6gd92GeoJwdg",PGA Tour
 https://dbrb49pjoymg4.cloudfront.net/10001/99991281/hls/playlist.m3u8?ads.xumo_channelId=99991281
