@@ -2,6 +2,14 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="4249538" tvg-name="Tasmania Women Vs Victoria Women" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249538_53075_TAS-W_VCT-W_fc-web.jpg" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Tasmania Women Vs Victoria Women
 https://in-mc-vod.fancode.com/mumbai/4249538_english_hls_bcc29fc14161535_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#EXTINF:-1 tvg-id="4250960" tvg-name="New Zealand Vs Australia" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Australia-vs-New-Zealand-Test-Series-webl_1797415968505.png" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",New Zealand Vs Australia
+https://in-mc-vod.fancode.com/mumbai/4250960_english_hls_f92c6d849d57300_2ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#EXTINF:-1 tvg-id="B0HPMK3QCS" tvg-name="New Zealand tour of Australia 2026-27 - 2nd Test - Australia vs New Zealand" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.12b18962-e63d-462f-a25f-3a6e7a6c2c79/7/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", New Zealand tour of Australia 2026-27 - 2nd Test - Australia vs New Zealand [cricbuz]
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=6b360918eed29645389669cf6ffc5605:5deeaa7960d3eb6f47f7d798ffdd0a52
+https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/9esanr5aqi/out/v1/b6a5828a55834fca832998562a619810/cenc.mpd
 #EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRr7htbkMSQ4fEigu0K6UYsnwozP75YspLe2_hP9www7MmYUtJ2B0oytHU&s=10",Live-2nd Test, Day 3: Australia vs. New Zealand-Test Cricket
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=12ed56d780abcfebcd23aa27e4ac5014:6784567890abcfebcd23aa27e4ac2813
@@ -758,13 +766,13 @@ https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_6
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Thailand-T20I-Invitational-web.png" group-title="✨Upcoming Events✨", Philippines vs Thailand (Thailand T20I Invitational 2026) | 08:00:00 AM 20-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249875_53101_WEL_AFC_fc-Web_1792223293367.jpg" group-title="✨Upcoming Events✨", Wellington Phoenix vs Auckland (A-League 2026-27) | 09:30:00 AM 19-12-
-https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249876_53101_BRB_SYW_fc-Web_1792223292296.jpg" group-title="✨Upcoming Events✨", Brisbane Roar vs Western Sydney Wanderers (A-League 2026-27) | 11:30:00 AM 19-12-
-https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251198_53172_NAM_UAE_FC-Web.png" group-title="✨Upcoming Events✨", Namibia vs United Arab Emirates (ICC Cricket World Cup Qualifiers Playoff, 2026) | 08:45:00 AM 20-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251199_53172_ITA_JSY_FC-Web.png" group-title="✨Upcoming Events✨", Italy vs Jersey (ICC Cricket World Cup Qualifiers Playoff, 2026) | 08:45:00 AM 20-12-
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249875_53101_WEL_AFC_fc-Web_1792223293367.jpg" group-title="✨Upcoming Events✨", Wellington Phoenix vs Auckland (A-League 2026-27) | 09:30:00 AM 19-12-
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249876_53101_BRB_SYW_fc-Web_1792223292296.jpg" group-title="✨Upcoming Events✨", Brisbane Roar vs Western Sydney Wanderers (A-League 2026-27) | 11:30:00 AM 19-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249877_53101_MLC_MLV_fc-Web_1792223293467.jpg" group-title="✨Upcoming Events✨", Melbourne City vs Melbourne Victory (A-League 2026-27) | 02:15:00 PM 19-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
