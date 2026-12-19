@@ -41,13 +41,25 @@ https://in-mc-vod.fancode.com/mumbai/4249876_english_hls_629719d56472656_1ta-di_
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=6b360918eed29645389669cf6ffc5605:5deeaa7960d3eb6f47f7d798ffdd0a52
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/vxax3rngwx/out/v1/279d16e81a0c4c6189e16643de4daf1c/cenc.mpd
+https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/vxax3rngwx/out/v1/279d16e81a0c4c6189e16643de4daf1c/cenc.mpd
 #EXTINF:-1 tvg-id="B0HS5K661R" tvg-name="England tour of South Africa 2026-27 - 1st Test - South Africa vs England" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.79f9aa04-14c6-4700-96e2-bd5383694f54/7/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", England tour of South Africa 2026-27 - 1st Test - South Africa vs England [cricbuz]
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=764f0b6d1ca4f33451b5643147ab7dac:a0306cb521bdc21cf420326b8b005985
-https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/essdrccgsp/out/v1/ec34f31e848043da9b5ab4c48cbdf89f/cenc.mpd
+https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/essdrccgsp/out/v1/ec34f31e848043da9b5ab4c48cbdf89f/cenc.mpd
+#EXTINF:-1 tvg-id="B0HSW8HVMF" tvg-name="Big Bash League 2026-27 - 6th Match - Sydney Thunder vs Sydney Sixers" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.37b526b0-c081-4e2c-b7a9-d6a45721695c/2/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", Big Bash League 2026-27 - 6th Match - Sydney Thunder vs Sydney Sixers [cricbuz]
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=cfbd989fbd676cdc3f677529ecdd6891:df96d77a048385d92920d35856bfaed0
+https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/ltxgrmamei/out/v1/04dbc98f37e6440ab0aa2129f7b8b1a0/cenc.mpd
+#EXTINF:-1 tvg-id="B0HS7F4Y96" tvg-name="India vs. Sri Lanka" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.c4649146-7991-4b79-b3b7-51f1c80a6f6e/3/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", India vs. Sri Lanka [cricbuz]
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=3630a97ffaca4d3c0583544bea59ceab:de1207365f0e033854e6320284c46436
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lpma4bgdgw/out/v1/02cd0765d7ab4486a74a716836471b09/cenc.mpd
 #EXTINF:-1 tvg-id="B0HSW8HVMF" tvg-name="Big Bash League 2026-27 - 6th Match - Sydney Thunder vs Sydney Sixers" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.37b526b0-c081-4e2c-b7a9-d6a45721695c/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", Big Bash League 2026-27 - 6th Match - Sydney Thunder vs Sydney Sixers [prime]
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -110,8 +122,6 @@ https://wbd.skandha.tv/EuroSport/EuroSport.isml/.mpd
 https://d1iwj24qiokrul.cloudfront.net/live/media/Unite8_Sports_1_HD/dash/Unite8_Sports_1_HD.mpd
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/cricket.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Australia – New Zealand
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?d8a38298674a349f2dcc/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/au.webp" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Melbourne City (W) – Melbourne Victory (W)
-https://prtstream-sports-channel.poonamchouhan076.workers.dev/?e7ju4jee2r3z1iz8s89x/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/au.webp" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Brisbane Roar – Western Sydney
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?m7ld8u4835skh4pbh471/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Adelaide 36ers – Brisbane Bullets
