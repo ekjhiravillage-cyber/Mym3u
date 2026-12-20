@@ -1,7 +1,7 @@
 #EXTM3U
 #EXTM3U
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031218/1797495350815945_NZ-W_vs_BAN-W_2nd-ODI_live_landscape_thumb.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", 2nd ODI - 21 Dec 2026 [ENG] - Bangladesh Women's Tour of New Zealand 2026
-https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797845504~acl=/*~id=51412099307819678208256085338337~hmac=1b7b722437b0748012037e13fb54ad77889c21ad8d4814e17d6d3a97c386d5ce
+https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797846109~acl=/*~id=28805046050358150617076542581773~hmac=c93526b262039e4d6b567e28387b730961da2552dafad01be5db3c285911a43b
 #EXTINF:-1 tvg-id="4251265" tvg-name="Pakistan Women Vs West Indies Women" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/WI-vs-PAK_odi_fc-web.png" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Pakistan Women Vs West Indies Women
 https://in-mc-vod.fancode.com/mumbai/4251265_english_hls_5b5547c61b37766_7ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 tvg-id="4247732" tvg-name="Deportivo De La Coruna Vs Real Madrid" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4247732_53004_COR_RM_FC-App.png" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Deportivo De La Coruna Vs Real Madrid
@@ -34,19 +34,18 @@ https://ABDJJLFAAAAAAAAMMU55C7NA6QL4B.ta-enf.emt-cf.live.pv-cdn.net/$T$2D3RhEOhA
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=b53ca5be81c34f510be1995a09a91f4d:21f595066124ffc97e2e29c232243b16
 https://hls-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/gtmg6uplro/out/v1/6d4b1ce1834f4eb886955044e1c094e7/cenc.mpd
-#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://tv.assets.pressassociation.io/1d8067b9-04a5-53bf-b35b-a076f196a62b.jpg",Live: Serie A
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest.type=mpd
-#EXTHTTP:{"Cookie":"hdntl=exp=1797745428~acl=%2f*~id=ab405d25cbb27ddc0cda6148b5f04321~data=hdntl~hmac=a5e0d1d5dcd189151f8e575fdafab7e268e6062e353396aa773a2d75cae720c9","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
 #EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://tv.assets.pressassociation.io/b0680644-b67e-5cba-b48e-aa8b9a210340.jpg",Live: Snooker Home Nations Series Scottish Open
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest.type=mpd
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd
+#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://tv.assets.pressassociation.io/faa30e46-2740-58a6-860f-95aa1659f821.jpg",Live: Women's One-Day International Cricket
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest.type=mpd
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd
 #EXTINF:-1 tvg-logo="https://tv.assets.pressassociation.io/1dcaa9fa-71d9-5f7c-9391-3d17c52875e2.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Live NFL
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?0xkrzvr4l59mi1tcl89z/index.m3u8
 #EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://tv.assets.pressassociation.io/264bff3c-4fe4-5412-a723-a403bd98fd92.jpg",Live LaLiga
@@ -61,10 +60,6 @@ https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/m6sqanvm2m/
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest.type=mpd
 https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd
-#EXTINF:-1 tvg-id="9624886" tvg-name="Unite8 Sports 1 HD" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/396cbd0f0e8d492db65b304859af478d/version/0" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Live-Atalanta vs. Napoli-Italian Serie A Soccer
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=38774c25e6e2419ba3a277ea50d51534:7ddadd3e0c61d294139f2b35add0baa7
-https://d1iwj24qiokrul.cloudfront.net/live/media/Unite8_Sports_1_HD/dash/Unite8_Sports_1_HD.mpd
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/cricket.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Abu Dhabi Knight Riders – Gulf Giants
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?0whcothqpy39bn45exth/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/nfl.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",The NFL Redzone
@@ -80,7 +75,7 @@ https://prtstream-sports-channel.poonamchouhan076.workers.dev/?7bc3ncgar3jaa6771
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/nba.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Toronto – Houston
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?uvomd2hr1szuwutj1syz/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/pt.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Santa Clara – Vitoria
-https://prtstream-sports-channel.poonamchouhan076.workers.dev/?yqo9c18yev941pr29zwa/index.m3u8
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?etqwz2s0jj4jf3bmfuew/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/nba.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Memphis – Phoenix
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?vyb87vwvq03uoe0x13fv/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/nfl.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Las Vegas Raiders – Denver Broncos
