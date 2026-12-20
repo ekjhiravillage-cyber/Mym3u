@@ -14,6 +14,8 @@ https://in-mc-vod.fancode.com/mumbai/4251082_english_hls_fa11d404c820516_1ta-di_
 https://in-mc-vod.fancode.com/mumbai/4251114_english_hls_18a30776d428917_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 tvg-id="4247729" tvg-name="Rc Celta Vs Atletico De Madrid" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4247729_53004_CEV_ATM_FC-App.png" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Rc Celta Vs Atletico De Madrid
 https://in-mc-vod.fancode.com/mumbai/4247729_english_hls_0b6d4423cc18554_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#EXTINF:-1 tvg-id="4250884" tvg-name="Al Nassr Fc Vs Al Kholood Club" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Al-Nassr-semi-webtv.png" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Al Nassr Fc Vs Al Kholood Club
+https://in-mc-vod.fancode.com/mumbai/4250884_english_hls_385ef85fbe9045_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 tvg-id="4251364" tvg-name="Germany Vs Belgium" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/FIH_PRO_league_Men_2026_FC-WEB.jpg" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Germany Vs Belgium
 https://in-mc-vod.fancode.com/mumbai/4251364_english_hls_20de3a0d2d3020_2ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 tvg-id="4251621" tvg-name="Albacete Vs Rcd Mallorca" tvg-logo="https://images.fancode.com/aig/match/v1797164445600/4251621_CASACARDS_SPORTY_APP.png" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Albacete Vs Rcd Mallorca
@@ -906,8 +908,6 @@ https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_6
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251002_53025_ALR_AHS_FC-Web_1795077036166.png" group-title="✨Upcoming Events✨", Al-Riyadh SC vs Al Hilal SFC (Roshn Saudi League 2026-2027) | 08:15:00 PM 21-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251003_53025_ITT_ASF_FC-Web_1795077036142.png" group-title="✨Upcoming Events✨", Al-Ittihad vs Al-Shabab FC (Roshn Saudi League 2026-2027) | 10:30:00 PM 21-12-
-https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Al-Nassr-semi-webtv.png" group-title="✨Upcoming Events✨", Al-Nassr FC vs Al-Kholood Club (Saudi Super Cup 2026) | 09:30:00 PM 20-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251435_53183_SPA-W_NED-W_FC-WEB.jpg" group-title="✨Upcoming Events✨", Spain Women vs Netherlands Women (FIH Pro League Women's Season 8 2026) | 10:30:00 PM 20-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
