@@ -1,11 +1,11 @@
 #EXTM3U
 #EXTM3U
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031292/1797664549938972_AC26_womens_U19_final_SL_vs_INDIA_live_landscape_thumb.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", Sri Lanka vs India - Final - 20 Dec 2026 [ENG] - DP World Women's U19 Asia Cup 2026
-https://sonyeventsglobal.akamaized.net/hls/live/2120299/criclive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797812798~acl=/*~id=56001081377226612213218297034165~hmac=a2786cd337153e8e173bbee2d2fa738adc0698833c09d03541be9c228be29e28
+https://sonyeventsglobal.akamaized.net/hls/live/2120299/criclive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797813404~acl=/*~id=55298690880058856388844428537766~hmac=969f29aadef25fcd5a6c214bc347e440cb2e6962fdace1913f65d849b15baec1
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796310189683168_ISL26_SportingClubDelhi_vs_ChurchillBrothersFC_landscape_thumb.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", Sporting Club Delhi vs Churchill Brothers FC - 20 Dec 2026 [ENG] - MG Indian Super League 2026-27
-https://sonyeventsglobal.akamaized.net/hls/live/2120303/Footlive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797812798~acl=/*~id=56001081377226612213218297034165~hmac=a2786cd337153e8e173bbee2d2fa738adc0698833c09d03541be9c228be29e28
+https://sonyeventsglobal.akamaized.net/hls/live/2120303/Footlive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797813404~acl=/*~id=55298690880058856388844428537766~hmac=969f29aadef25fcd5a6c214bc347e440cb2e6962fdace1913f65d849b15baec1
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796310189683168_ISL26_SportingClubDelhi_vs_ChurchillBrothersFC_landscape_thumb.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", Sporting Club Delhi vs Churchill Brothers FC - 20 Dec 2026 [HIN] - MG Indian Super League 2026-27
-https://sonyeventsglobal.akamaized.net/hls/live/2120301/Footlive2012/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797812798~acl=/*~id=56001081377226612213218297034165~hmac=a2786cd337153e8e173bbee2d2fa738adc0698833c09d03541be9c228be29e28
+https://sonyeventsglobal.akamaized.net/hls/live/2120301/Footlive2012/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797813404~acl=/*~id=55298690880058856388844428537766~hmac=969f29aadef25fcd5a6c214bc347e440cb2e6962fdace1913f65d849b15baec1
 #EXTINF:-1 tvg-id="4251128" tvg-name="England Vs South Africa" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/South-Africa-vs-England-Test-Series-web.png" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",England Vs South Africa
 https://in-mc-vod.fancode.com/mumbai/4251128_english_hls_8c2b8e42e652929_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 tvg-id="4251113" tvg-name="Royal Oman Stallions Vs Majees Titans" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251113_53163_YSG_ROS_fc-App.jpg" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Royal Oman Stallions Vs Majees Titans
@@ -37,19 +37,19 @@ https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/51fa
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=7374732aa0dee3cd66789d0ffa442b4c:88191fb5e58cebbfde1e64c1de7a39a7
-https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/is2xrpisgr/out/v1/fb453c7d9e25465791a84d125dcb5d65/cenc.mpd
-#EXTINF:-1 tvg-id="B0HQD1VD8J" tvg-name="ACC Women's U19 Asia Cup 2026 - Final - Sri Lanka Women U19 vs India Women U19" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.6debd02b-62a0-4485-b244-b6357c46b3f1/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", ACC Women's U19 Asia Cup 2026 - Final - Sri Lanka Women U19 vs India Women U19 [prime]
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=9cbb7ea5a9fb6839a7a8fe09acf897b0:6c2499c1905b1537d5ef1135f854072d
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/51fa04gmll/out/v1/c55aeb9b339a4280993fbfba4d6a1f3d/cenc.mpd
+https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/is2xrpisgr/out/v1/fb453c7d9e25465791a84d125dcb5d65/cenc.mpd
 #EXTINF:-1 tvg-id="B0HT89V365" tvg-name="Charlton vs. Arsenal" tvg-logo="https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.e2237c61-c527-47aa-a1d9-edb634593fb3/2/BOXART-16X9/en-US/1920x1080._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMpng_.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", Charlton vs. Arsenal [prime]
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861
-https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd
+https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd
+#EXTINF:-1 tvg-id="B0HQD1VD8J" tvg-name="ACC Women's U19 Asia Cup 2026 - Final - Sri Lanka Women U19 vs India Women U19" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.6debd02b-62a0-4485-b244-b6357c46b3f1/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", ACC Women's U19 Asia Cup 2026 - Final - Sri Lanka Women U19 vs India Women U19 [prime]
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=9cbb7ea5a9fb6839a7a8fe09acf897b0:6c2499c1905b1537d5ef1135f854072d
+https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/51fa04gmll/out/v1/c55aeb9b339a4280993fbfba4d6a1f3d/cenc.mpd
 #EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://tv.assets.pressassociation.io/850d810e-0708-5639-aa68-a57c927bbcfe.jpg",Live: Men's Alpine Skiing World Cup
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
@@ -155,10 +155,10 @@ https://prtstream-sports-channel.poonamchouhan076.workers.dev/?6xyas3s4vyzdzwhq8
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?yq167vm2kac0fuv5bj93/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Dziki Warszawa – Dabrowa Gornicza
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?n045s6n3x6oo4o915oph/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/in.webp" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Delhi – Churchill Brothers
-https://prtstream-sports-channel.poonamchouhan076.workers.dev/?dls039elnyfb8mr6i8hb/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/it.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Dolomiti Bellunesi – Pergolettese
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?zgvb1sim8u5xy58ujw65/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/it.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Desenzano Calvina – Cittadella
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?6xj4wznh07215ecz5ifj/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/it.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Inter U-23 – Casarano
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?gnyfg0q640uig34chltj/index.m3u8
 #EXTINF:-1 group-title="✨New Movies" tvg-logo="https://cdn.mos.cms.futurecdn.net/v2/t:0,l:240,cw:1440,ch:1080,q:80,w:1440/zMnisVnhSCtr7rVGXqGLqn.jpg",Avengers Doomsday (1080) dvd preview
@@ -827,7 +827,7 @@ https://pixeldrain.dev/api/file/xoe9RwrC?download
 https://pixeldrain.dev/api/file/WjtvtgPc?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5593.png"  group-title="🎬 new 4k",Oru Durooha Saahacharyathil (2026) (Hindi HQ + Malayalam) Dual Audio UnCut South Movie HD ESub [720p]
 https://pixeldrain.dev/api/file/T9GqF9Ww?download
-#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031164/1797411839556670_ISL26_Odisha-FC-vs-Kerala-Blasters-FC_promo_Tonight_landscape_thumb.jpg" group-title="✨Upcoming Events✨", Upcoming - MG Indian Super League 2026-27 | 20 Dec Upcoming
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000026531/1792220168107930_Indian_Super_League_Football_Landscape_Thumb_Dated.jpg" group-title="✨Upcoming Events✨", Upcoming - MG Indian Super League 2026-27 | 20 Dec Upcoming
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030776/1796717852920635_asia_cup_champions_india_oct_2025_landscape_thumbnail.jpg" group-title="✨Upcoming Events✨", Upcoming - Asia Cup 2027 | 20 Dec Upcoming
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
@@ -6558,19 +6558,19 @@ https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a154
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=7374732aa0dee3cd66789d0ffa442b4c:88191fb5e58cebbfde1e64c1de7a39a7
-https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/is2xrpisgr/out/v1/fb453c7d9e25465791a84d125dcb5d65/cenc.mpd
-#EXTINF:-1 tvg-id="B0HQD1VD8J" tvg-name="ACC Women's U19 Asia Cup 2026 - Final - Sri Lanka Women U19 vs India Women U19" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.6debd02b-62a0-4485-b244-b6357c46b3f1/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="🇧🇩BD User",ACC Women's U19 Asia Cup 2026 - Final - Sri Lanka Women U19 vs India Women U19
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=9cbb7ea5a9fb6839a7a8fe09acf897b0:6c2499c1905b1537d5ef1135f854072d
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/51fa04gmll/out/v1/c55aeb9b339a4280993fbfba4d6a1f3d/cenc.mpd
+https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/is2xrpisgr/out/v1/fb453c7d9e25465791a84d125dcb5d65/cenc.mpd
 #EXTINF:-1 tvg-id="B0HT89V365" tvg-name="Charlton vs. Arsenal" tvg-logo="https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.e2237c61-c527-47aa-a1d9-edb634593fb3/2/BOXART-16X9/en-US/1920x1080._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMpng_.png" group-title="🇧🇩BD User",Charlton vs. Arsenal
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861
-https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd
+https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd
+#EXTINF:-1 tvg-id="B0HQD1VD8J" tvg-name="ACC Women's U19 Asia Cup 2026 - Final - Sri Lanka Women U19 vs India Women U19" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.6debd02b-62a0-4485-b244-b6357c46b3f1/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="🇧🇩BD User",ACC Women's U19 Asia Cup 2026 - Final - Sri Lanka Women U19 vs India Women U19
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=9cbb7ea5a9fb6839a7a8fe09acf897b0:6c2499c1905b1537d5ef1135f854072d
+https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/51fa04gmll/out/v1/c55aeb9b339a4280993fbfba4d6a1f3d/cenc.mpd
 #EXTINF:-1 tvg-id="ten_cricket_hd" tvg-name="Ten Cricket HD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_02acdeae59c623909174fee5049a47ae_goplay_ten_ckt_logo.png",Ten Cricket HD
 https://drk6xq0vhn.gpcdn.net/hls/ten_cricket_hd.m3u8
 #EXTINF:-1 tvg-id="sony_sports_ten_5_hd" tvg-name="Sony Sports Ten 5 HD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2025/11/09/images_35c210582ce0f2725636ea0b92623692_goplay_thumbnail_0008_sony_sports_ten_5_hd.jpg",Sony Sports Ten 5 HD
