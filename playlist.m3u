@@ -1,15 +1,11 @@
 #EXTM3U
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796310189683168_ISL26_SportingClubDelhi_vs_ChurchillBrothersFC_landscape_thumb.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", Sporting Club Delhi vs Churchill Brothers FC - 20 Dec 2026 [ENG] - MG Indian Super League 2026-27
-https://sonyeventsglobal.akamaized.net/hls/live/2120303/Footlive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797817662~acl=/*~id=51880722343615404974128426457394~hmac=6f8e4a895f69df5814d051c73d51bd1525476f10141eab505fdce3988796730e
-#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796310189683168_ISL26_SportingClubDelhi_vs_ChurchillBrothersFC_landscape_thumb.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", Sporting Club Delhi vs Churchill Brothers FC - 20 Dec 2026 [HIN] - MG Indian Super League 2026-27
-https://sonyeventsglobal.akamaized.net/hls/live/2120301/Footlive2012/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797817662~acl=/*~id=51880722343615404974128426457394~hmac=6f8e4a895f69df5814d051c73d51bd1525476f10141eab505fdce3988796730e
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796310599912168_ISL26_OdishaFC_vs_Kerala_BlastersFC_landscape_thumb.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", Odisha FC vs Kerala Blasters FC - 20 Dec 2026 [ENG] - MG Indian Super League 2026-27
-https://sonyeventsglobal.akamaized.net/hls/live/2120306/Footlive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797817662~acl=/*~id=51880722343615404974128426457394~hmac=6f8e4a895f69df5814d051c73d51bd1525476f10141eab505fdce3988796730e
+https://sonyeventsglobal.akamaized.net/hls/live/2120306/Footlive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797818271~acl=/*~id=45218332350472759735214104405287~hmac=278b5e72763ea50cd6e73ef09cebf96f479d32333fa31ea2b3db91fdfab588f5
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796310599912168_ISL26_OdishaFC_vs_Kerala_BlastersFC_landscape_thumb.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", Odisha FC vs Kerala Blasters FC - 20 Dec 2026 [HIN] - MG Indian Super League 2026-27
-https://sonyeventsglobal.akamaized.net/hls/live/2120304/Footlive2012/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797817662~acl=/*~id=51880722343615404974128426457394~hmac=6f8e4a895f69df5814d051c73d51bd1525476f10141eab505fdce3988796730e
+https://sonyeventsglobal.akamaized.net/hls/live/2120304/Footlive2012/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797818271~acl=/*~id=45218332350472759735214104405287~hmac=278b5e72763ea50cd6e73ef09cebf96f479d32333fa31ea2b3db91fdfab588f5
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796310599912168_ISL26_OdishaFC_vs_Kerala_BlastersFC_landscape_thumb.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", Odisha FC vs Kerala Blasters FC - 20 Dec 2026 [MAL] - MG Indian Super League 2026-27
-https://sonyeventsglobal.akamaized.net/hls/live/2120307/Footlive2012/MAL/std_lrh-800300010.m3u8?hdnea=exp=1797817662~acl=/*~id=51880722343615404974128426457394~hmac=6f8e4a895f69df5814d051c73d51bd1525476f10141eab505fdce3988796730e
+https://sonyeventsglobal.akamaized.net/hls/live/2120307/Footlive2012/MAL/std_lrh-800300010.m3u8?hdnea=exp=1797818271~acl=/*~id=45218332350472759735214104405287~hmac=278b5e72763ea50cd6e73ef09cebf96f479d32333fa31ea2b3db91fdfab588f5
 #EXTINF:-1 tvg-id="4251128" tvg-name="England Vs South Africa" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/South-Africa-vs-England-Test-Series-web.png" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",England Vs South Africa
 https://in-mc-vod.fancode.com/mumbai/4251128_english_hls_8c2b8e42e652929_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 tvg-id="4251113" tvg-name="Royal Oman Stallions Vs Majees Titans" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251113_53163_YSG_ROS_fc-App.jpg" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Royal Oman Stallions Vs Majees Titans
@@ -74,7 +70,7 @@ https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/m6sqanvm2m/
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest.type=mpd
 https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd
-#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/270/1782998020270-h",Live-Bengaluru Strikers vs. Tiigers of Kolkata-Indian Street Premier
+#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/270/1782998020270-h",Live-Chennai Singams vs. Srinagar Ke Veer-Indian Street Premier
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=c57bd6cb156c47c1bf86a6c4171d0000:e75d26242c9944aeb91e055d0f29ee4b
 #KODIPROP:inputstream=inputstream.adaptive
@@ -82,12 +78,6 @@ https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/bcj3iscpd6/
 #EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)
 #EXTHTTP:{"Cookie":"hdntl=exp=1797811262~acl=%2f*~id=56d04cb17c9eca9b6c69cd84a8c16a45~data=hdntl~hmac=dd812c56ecb5311aa29ba91b27567328cd6f3f5d1b112b9cef1cd94e35ef8339","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
 https://livetv.hotstar.com/mp2/gec-india-1540073624/4a56d383d1074f3d908a7f9b7a3321f1/index.mpd
-#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://assets.dishhomego.com.np/f_webp,q_85,w_250/dhome/posters/44c5d57c-c3bd-4ea6-a367-52c4388e5287.jpg",Live-Sreenidi Deccan FC vs. Dempo SC-I-League Soccer
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=https://raw.githubusercontent.com/Prtstream820894/Prt-live/refs/heads/main/key.json
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest.type=mpd
-https://ottlive.dishhome.com.np/protected/jATOzZkB0RDJ74Ryniuo/dash/manifest.mpd
 #EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/1176/1783001141176-h",Live-Brighton &amp; Hove Albion vs. Ipswich Town-Premier League Soccer
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=ae3b1efc6eee47fa90e0360b16ad0000:3c8be3ec7a4e4ab6994725420d95f971
@@ -123,7 +113,7 @@ https://d1iwj24qiokrul.cloudfront.net/live/media/Unite8_Sports_1_HD/dash/Unite8_
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Fenerbahce – Turk Telekom
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?feja38jmkgi221lwo7yg/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/nhl.jpeg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Chicago – Ottawa
-https://prtstream-sports-channel.poonamchouhan076.workers.dev/?bp9sc3vt26dy2rac028l/index.m3u8
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?5cvn9l8oguz09af37t07/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/es.jpeg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Rayo Vallecano – Malaga
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?oekgipcvhdb63fka4672/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/nl.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Feyenoord – Twente
