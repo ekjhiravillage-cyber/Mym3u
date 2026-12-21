@@ -51,26 +51,12 @@ https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/bcj3iscpd6/
 https://livetv.hotstar.com/mp1/gec-india-1540068723/bf078703201f419b89e87fedda08b8f1/index.mpd
 #EXTINF:-1 tvg-name="Sony Sports 3 Hindi" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/24_274.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",UFC 335 - Oliveira vs Lopes-UFC Fight Night
 https://dishmt.slivcdn.com/hls/live/2020592/TEN3SD/master.m3u8?hdnea=exp=1797917862~acl=/*~id=57434521225031562438095422253695~hmac=09512e9c7610f54d2d1142cb9903e718ccfa43894c52988bc6523c844a96c96c
-#EXTINF:-1 tvg-id="amzn1.dv.gti.66dd914e-7bae-479c-9262-1f3b4020b9f0" tvg-name="Kaun Banega Crorepati" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.66dd914e-7bae-479c-9262-1f3b4020b9f0/1/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Kaun Banega Crorepati
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=f381a19fd8f3744faa5a7719e0748dbb:0d90cea336ade77009e957c704fd286c
-https://dash-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/n2usflng9h/out/v1/8053b10271794fdc94816e2482d179d0/cenc.mpd
-#EXTINF:-1 tvg-id="amzn1.dv.gti.affb6da9-07f7-4e20-ace8-ea59e66de913" tvg-name="Kon Honaar Crorepati" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.affb6da9-07f7-4e20-ace8-ea59e66de913/1/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Kon Honaar Crorepati
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=8082d26a438cce35bd66a9059d61aba7:ac74fbb2d8fec118598068ecc9143a54
-https://ss-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/193ihzxaph/out/v1/99fc94b1d1bb4b85b81fc8fd6b0f63af/cenc.mpd
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/pt.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Rio Ave – Benfica
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?sc44y0kou6xl86yl4rfv/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/nhl.jpeg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Toronto – Washington
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?bp9sc3vt26dy2rac028l/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/snooker.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Championship League
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?qrjm7rglw2b69e817512/index.m3u8
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",U Craiova – Otelul Galati
-https://prtstream-sports-channel.poonamchouhan076.workers.dev/?n6hxh0ccc4671t9zb9ks/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Ultimate Pool
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?m7ld8u4835skh4pbh471/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Nes Ziona – Hapoel Eilat
