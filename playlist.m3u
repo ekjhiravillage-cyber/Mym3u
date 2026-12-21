@@ -1,7 +1,5 @@
 #EXTM3U
 #EXTM3U
-#EXTINF:-1 tvg-id="4251002" tvg-name="Al Riyadh Sc Vs Al Hilal Sfc" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251002_53025_ALR_AHS_FC-App_1795077050677.png" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Al Riyadh Sc Vs Al Hilal Sfc
-https://in-mc-vod.fancode.com/mumbai/4251002_english_hls_9b3feb99e447730_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 tvg-id="4251003" tvg-name="Al Ittihad Vs Al Shabab Fc" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251003_53025_ITT_ASF_FC-App_1795077051477.png" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Al Ittihad Vs Al Shabab Fc
 https://in-mc-vod.fancode.com/mumbai/4251003_english_hls_961e33a4d652163_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 tvg-id="B0HS8HMDZ1" tvg-name="Bowling" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.dda7cd4d-f36f-4443-ba4f-f823098e03c5/8/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", Bowling [prime]
@@ -25,6 +23,14 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1
 #EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)
 #EXTHTTP:{"Cookie":"hdntl=exp=1797897662~acl=%2f*~id=78b35755b697dfbd5ceb4eefdf30a3f4~data=hdntl~hmac=c08c5ba9b091dcbf42eff9a9b5340ff5fcf03c186e32d1d7e535cfe02794aba9","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
 https://livetv.hotstar.com/mp1/gec-india-1540068723/bf078703201f419b89e87fedda08b8f1/index.mpd
+#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/7266/1783001217266-h",Bournemouth vs. Liverpool-Premier League Highlights
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=9bced3f4d794419e99012ad6c1090000:c4c7f22fc71445c28ea15cb3fdb1b3be
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest.type=mpd
+#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)
+#EXTHTTP:{"Cookie":"hdntl=exp=1797897662~acl=%2f*~id=78b35755b697dfbd5ceb4eefdf30a3f4~data=hdntl~hmac=c08c5ba9b091dcbf42eff9a9b5340ff5fcf03c186e32d1d7e535cfe02794aba9","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
+https://livetv.hotstar.com/mp2/gec-india-1540068726/07582d46912e46cbb5f802923a0257d1/index.mpd
 #EXTINF:-1 tvg-name="Sony Sports 3 Hindi" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/24_274.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Live-South Zone vs. Coral Strikers-Indian Softball Cricket League
 https://dishmt.slivcdn.com/hls/live/2020592/TEN3SD/master.m3u8?hdnea=exp=1797881725~acl=/*~id=58887059029481528836483584779613~hmac=2ebc46914f68758e4627f6e5955af28c08929f5252b05d81ec0830e9387d48ea
 #EXTINF:-1 tvg-name="Sony Sports 1" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/20_262.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Live-First Semifinal: Teams TBA-Prime Volleyball League
@@ -43,10 +49,8 @@ https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/n2usflng9h/out/v1
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=8082d26a438cce35bd66a9059d61aba7:ac74fbb2d8fec118598068ecc9143a54
 https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/193ihzxaph/out/v1/99fc94b1d1bb4b85b81fc8fd6b0f63af/cenc.mpd
-#EXTINF:-1 tvg-id="wrestling-1" tvg-logo="https://watchwrestling.re/wp-content/uploads/2025/01/Watch-WWE-Raw-11325-–-13-January-2025.webp" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",WWE Raw 12/21/26 – 21st December 2026 [Stream 1 HD]
-https://hugh-cdn.fromthyheart.site/dailymotion/live/playlist/11.m3u8
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",World Championships
-https://prtstream-sports-channel.poonamchouhan076.workers.dev/?kd84hj7165bdgh43fmg3/index.m3u8
+#EXTINF:-1 tvg-logo="https://play-lh.googleusercontent.com/6UdXS80c2Ro81aF2HRmtppJuu6o1IEC07II7QvwgXzldct4U7EhqykrGCRcF6QtWAalPnjDOYhnTQ9_ckE9W" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Ironi Modiin – Hapoel Kfar Saba
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?ssfkyhre1ye6bj9wy80b/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Ocelari Trinec – Plzen
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?v61dqa17g72mtdbc9y8c/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Radnicki – Tamis
@@ -59,6 +63,26 @@ https://prtstream-sports-channel.poonamchouhan076.workers.dev/?7c4em45zutg2bq9ln
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?d8a38298674a349f2dcc/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/plusliga.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Bielsko-Biala (W) – Bydgoszcz (W)
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?ax33saj7fen4huxov06v/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/sa.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Al-Ittihad Jeddah – Al-Shabab Riyadh
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?30q3u830r69ebvf43z27/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/tr.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Trabzonspor – Kocaelispor
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?yr168x1669ki24l83nci/index.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",HamKam – Kongsvinger
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?fp7d9byxpd0ryhvkn2yb/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/tr.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Manisa – Sariyer
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?a2zj9mgfr008n3k4ovxr/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/cy.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Olympiakos Nicosia – Pafos
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?xr3hn1l7gk7quw3s6ktq/index.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Gliwice – Anwil Wloclawek
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?2la235z7zgo4xtpf2211/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/de.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Wolfsburg (W) – Union Berlin (W)
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?ijmrj1pqlx910w8c7ejb/index.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Maccabi Jaffa – Ashdod
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?73p1q1r740w70wp21zcd/index.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Hapoel Kfar Shalem – Bnei Yehuda
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?4b3ajd0xcr7o672wr0lk/index.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Kisvarda (W) – Budaors (W)
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?y6kgcoj0d9rx9klgoovr/index.m3u8
 #EXTINF:-1 group-title="✨New Movies" tvg-logo="https://cdn.mos.cms.futurecdn.net/v2/t:0,l:240,cw:1440,ch:1080,q:80,w:1440/zMnisVnhSCtr7rVGXqGLqn.jpg",Avengers Doomsday (1080) dvd preview
 https://pixeldrain.dev/api/file/a67XrJWM?download
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BYThhM2VmNmItMDI3YS00YzU2LWEyOTEtYjUwNTFlNmQ0MDdhXkEyXkFqcGc@._V1_FMjpg_UY600_.jpg" group-title="✨New Movies",Chor Nikal Ke Bhaga 2 (2026)
@@ -725,14 +749,6 @@ https://pixeldrain.dev/api/file/xoe9RwrC?download
 https://pixeldrain.dev/api/file/WjtvtgPc?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5593.png"  group-title="🎬 new 4k",Oru Durooha Saahacharyathil (2026) (Hindi HQ + Malayalam) Dual Audio UnCut South Movie HD ESub [720p]
 https://pixeldrain.dev/api/file/T9GqF9Ww?download
-#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031331/1797836980677622_ISL26_Bengaluru-FC-vs-Punjab-FC_promo_DDT_landscape_thumb.jpg" group-title="✨Upcoming Events✨", Upcoming - MG Indian Super League 2026-27 | 21 Dec Upcoming
-https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
-#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031350/1797863937069789_ISL26_BFC_vs_KBFC_promo_landscape_thumb.jpg" group-title="✨Upcoming Events✨", Upcoming - MG Indian Super League 2026-27 | 21 Dec Upcoming
-https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
-#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030776/1796717852920635_asia_cup_champions_india_oct_2025_landscape_thumbnail.jpg" group-title="✨Upcoming Events✨", Upcoming - Asia Cup 2027 | 21 Dec Upcoming
-https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
-#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030577/1796315713018837_AsiaCup27_promo_landscape_thumb.jpg" group-title="✨Upcoming Events✨", Upcoming - DP World Asia Cup 2027 | 21 Dec Upcoming
-https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251275_53175_SIX_REN_fc-web_1797426127773.jpg" group-title="✨Upcoming Events✨", Sydney Sixers vs Melbourne Renegades (Big Bash League, 2026-27) | 01:45:00 PM 22-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4247733_53004_ATH_RB_FC-Web.png" group-title="✨Upcoming Events✨", Athletic Club vs Real Betis (LALIGA 2026-27) | 01:30:00 AM 22-12-
