@@ -1,7 +1,7 @@
 #EXTM3U
 #EXTM3U
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031218/1797495350815945_NZ-W_vs_BAN-W_2nd-ODI_live_landscape_thumb.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", 2nd ODI - 21 Dec 2026 [ENG] - Bangladesh Women's Tour of New Zealand 2026
-https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797855193~acl=/*~id=22871582085490975390416970464297~hmac=0f1a9b1b233734fd903e103a0aa08f6c44e0575703abc26e8b0b62146bb14fe8
+https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797855798~acl=/*~id=95146426967134697841828357610604~hmac=b63dcb0fa4185b2af94c131b3b328dfa6bf6e68a0dbc750f1b0eee5e29296b33
 #EXTINF:-1 tvg-id="4249539" tvg-name="Tasmania Women Vs Victoria Women" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249539_53075_TAS-W_VCT-W_fc-web.jpg" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Tasmania Women Vs Victoria Women
 https://in-mc-vod.fancode.com/mumbai/4249539_english_hls_9d9f3a5d7578273_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 tvg-id="B0HPMK3QCS" tvg-name="New Zealand tour of Australia 2026-27 - 2nd Test - Australia vs New Zealand" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.12b18962-e63d-462f-a25f-3a6e7a6c2c79/11/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", New Zealand tour of Australia 2026-27 - 2nd Test - Australia vs New Zealand [cricbuz]
@@ -58,10 +58,6 @@ https://dishmt.slivcdn.com/hls/live/2020594/SONYSIXSD/master.m3u8?hdnea=exp=1797
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?0whcothqpy39bn45exth/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/cricket.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",New Zealand (W) – Bangladesh (W)
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?e7ju4jee2r3z1iz8s89x/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/nfl.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",The NFL Redzone
-https://prtstream-sports-channel.poonamchouhan076.workers.dev/?pyb04y5m4mmxb8pip3oa/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/nfl.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Los Angeles Rams – Dallas Cowboys
-https://prtstream-sports-channel.poonamchouhan076.workers.dev/?x94d6ouvc98s0fsjaf8z/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/nhl.jpeg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Detroit – Tampa Bay
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?bp9sc3vt26dy2rac028l/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/nhl.jpeg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Winnipeg – Dallas
@@ -72,10 +68,18 @@ https://prtstream-sports-channel.poonamchouhan076.workers.dev/?5cvn9l8oguz09af37
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?0xkrzvr4l59mi1tcl89z/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/nba.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Miami – Sacramento
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?t5q0n5o4xucedkrcu170/index.m3u8
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Grand Slam
-https://prtstream-sports-channel.poonamchouhan076.workers.dev/?d84uvq447yuas275abzn/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/nhl.jpeg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",NY Islanders – Rangers
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?14kryg161qqbml4iy8n9/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/nhl.jpeg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Edmonton – Anaheim
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?dxndda6o14w675yv28we/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/nba.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Atlanta – Oklahoma
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?o012d2jzzdlkwe82vn5v/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/surf.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",World Surf League
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?f3ch457ms59t243e8eq1/index.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Sweden U20 – Canada U20
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?0knuv8j1w9qwl2nd8w5t/index.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Municipal – Xelaju MC
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?30q3u830r69ebvf43z27/index.m3u8
 #EXTINF:-1 group-title="✨New Movies" tvg-logo="https://cdn.mos.cms.futurecdn.net/v2/t:0,l:240,cw:1440,ch:1080,q:80,w:1440/zMnisVnhSCtr7rVGXqGLqn.jpg",Avengers Doomsday (1080) dvd preview
 https://pixeldrain.dev/api/file/a67XrJWM?download
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BYThhM2VmNmItMDI3YS00YzU2LWEyOTEtYjUwNTFlNmQ0MDdhXkEyXkFqcGc@._V1_FMjpg_UY600_.jpg" group-title="✨New Movies",Chor Nikal Ke Bhaga 2 (2026)
