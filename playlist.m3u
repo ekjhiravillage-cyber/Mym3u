@@ -15,32 +15,26 @@ https://dishmt.slivcdn.com/hls/live/2020592/TEN3SD/master.m3u8?hdnea=exp=1797881
 https://dishmt.slivcdn.com/hls/live/2011739/TEN1SD/master.m3u8?hdnea=exp=1797881725~acl=/*~id=58887059029481528836483584779613~hmac=2ebc46914f68758e4627f6e5955af28c08929f5252b05d81ec0830e9387d48ea
 #EXTINF:-1 tvg-name="Sony Sports 4 Tamil" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/38_275.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Live-Second Semifinal: Teams TBA-Prime Volleyball League
 https://dishmt.slivcdn.com/hls/live/2020437/ten4sd/master.m3u8?hdnea=exp=1797881725~acl=/*~id=58887059029481528836483584779613~hmac=2ebc46914f68758e4627f6e5955af28c08929f5252b05d81ec0830e9387d48ea
-#EXTINF:-1 tvg-id="amzn1.dv.gti.ae8b2084-a720-42a6-b0d1-1da3ac7e4160" tvg-name="Mumbai City FC vs Inter Kashi - 21 Dec 2026" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.ae8b2084-a720-42a6-b0d1-1da3ac7e4160/1/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Mumbai City FC vs Inter Kashi - 21 Dec 2026
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=8efde2bd4af38faa798c06bb9c0f3d19:3bc761dea31fc6cc3f4b4530020f5af3
-https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/5txbnfohr6/out/v1/6201f492e7a247d1b26e10b788eedc91/cenc.mpd
 #EXTINF:-1 tvg-id="amzn1.dv.gti.66dd914e-7bae-479c-9262-1f3b4020b9f0" tvg-name="Kaun Banega Crorepati" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.66dd914e-7bae-479c-9262-1f3b4020b9f0/1/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Kaun Banega Crorepati
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=f381a19fd8f3744faa5a7719e0748dbb:0d90cea336ade77009e957c704fd286c
-https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/n2usflng9h/out/v1/8053b10271794fdc94816e2482d179d0/cenc.mpd
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/n2usflng9h/out/v1/8053b10271794fdc94816e2482d179d0/cenc.mpd
 #EXTINF:-1 tvg-id="amzn1.dv.gti.affb6da9-07f7-4e20-ace8-ea59e66de913" tvg-name="Kon Honaar Crorepati" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.affb6da9-07f7-4e20-ace8-ea59e66de913/1/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Kon Honaar Crorepati
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=8082d26a438cce35bd66a9059d61aba7:ac74fbb2d8fec118598068ecc9143a54
-https://a96aivottlinear-a.akamaihd.net/OTTB/fra-nitro/live/clients/dash/enc/193ihzxaph/out/v1/99fc94b1d1bb4b85b81fc8fd6b0f63af/cenc.mpd
-#EXTINF:-1 tvg-id="wrestling-1" tvg-logo="https://watchwrestling.re/wp-content/uploads/2025/01/Watch-WWE-Raw-11325-–-13-January-2025.webp" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",WWE Raw 12/21/26 – 21st December 2026 [Stream 1 HD]
-https://hugh-cdn.fromthyheart.site/dailymotion/live/playlist/11.m3u8
+https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/193ihzxaph/out/v1/99fc94b1d1bb4b85b81fc8fd6b0f63af/cenc.mpd
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/cricket.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",South Africa – England
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?kd84hj7165bdgh43fmg3/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",World Championships
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?kd84hj7165bdgh43fmg3/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/sa.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Al-Riyadh – Al-Hilal Riyadh
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?l133ja072s8443686wwd/index.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",PAOK (W) – OFN Ionias (W)
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?k6x10k9n11x0ypfd9fi6/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Ocelari Trinec – Plzen
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?v61dqa17g72mtdbc9y8c/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Radnicki – Tamis
