@@ -2,6 +2,8 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="4251002" tvg-name="Al Riyadh Sc Vs Al Hilal Sfc" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251002_53025_ALR_AHS_FC-App_1795077050677.png" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Al Riyadh Sc Vs Al Hilal Sfc
 https://in-mc-vod.fancode.com/mumbai/4251002_english_hls_9b3feb99e447730_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#EXTINF:-1 tvg-id="4251003" tvg-name="Al Ittihad Vs Al Shabab Fc" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251003_53025_ITT_ASF_FC-App_1795077051477.png" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Al Ittihad Vs Al Shabab Fc
+https://in-mc-vod.fancode.com/mumbai/4251003_english_hls_961e33a4d652163_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://tv.assets.pressassociation.io/c5b4e812-d2e2-57bf-8cdb-cd285c063d60.jpg",Live: Men's Alpine Skiing World Cup
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
@@ -39,8 +41,6 @@ https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/193ihzxaph/
 https://hugh-cdn.fromthyheart.site/dailymotion/live/playlist/11.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",World Championships
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?kd84hj7165bdgh43fmg3/index.m3u8
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",PAOK (W) – OFN Ionias (W)
-https://prtstream-sports-channel.poonamchouhan076.workers.dev/?k6x10k9n11x0ypfd9fi6/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Ocelari Trinec – Plzen
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?v61dqa17g72mtdbc9y8c/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Radnicki – Tamis
@@ -719,6 +719,14 @@ https://pixeldrain.dev/api/file/xoe9RwrC?download
 https://pixeldrain.dev/api/file/WjtvtgPc?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5593.png"  group-title="🎬 new 4k",Oru Durooha Saahacharyathil (2026) (Hindi HQ + Malayalam) Dual Audio UnCut South Movie HD ESub [720p]
 https://pixeldrain.dev/api/file/T9GqF9Ww?download
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031331/1797836980677622_ISL26_Bengaluru-FC-vs-Punjab-FC_promo_DDT_landscape_thumb.jpg" group-title="✨Upcoming Events✨", Upcoming - MG Indian Super League 2026-27 | 21 Dec Upcoming
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031350/1797863937069789_ISL26_BFC_vs_KBFC_promo_landscape_thumb.jpg" group-title="✨Upcoming Events✨", Upcoming - MG Indian Super League 2026-27 | 21 Dec Upcoming
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030776/1796717852920635_asia_cup_champions_india_oct_2025_landscape_thumbnail.jpg" group-title="✨Upcoming Events✨", Upcoming - Asia Cup 2027 | 21 Dec Upcoming
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030577/1796315713018837_AsiaCup27_promo_landscape_thumb.jpg" group-title="✨Upcoming Events✨", Upcoming - DP World Asia Cup 2027 | 21 Dec Upcoming
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251275_53175_SIX_REN_fc-web_1797426127773.jpg" group-title="✨Upcoming Events✨", Sydney Sixers vs Melbourne Renegades (Big Bash League, 2026-27) | 01:45:00 PM 22-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4247733_53004_ATH_RB_FC-Web.png" group-title="✨Upcoming Events✨", Athletic Club vs Real Betis (LALIGA 2026-27) | 01:30:00 AM 22-12-
