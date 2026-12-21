@@ -1,7 +1,7 @@
 #EXTM3U
 #EXTM3U
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031218/1797495350815945_NZ-W_vs_BAN-W_2nd-ODI_live_landscape_thumb.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", 2nd ODI - 21 Dec 2026 [ENG] - Bangladesh Women's Tour of New Zealand 2026
-https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797867909~acl=/*~id=28209676105132993136117192549709~hmac=c95ed01eaedf0ade32a05b7a2c73257aea8b6a8e379c53ade4dc17e883fad09f
+https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797868514~acl=/*~id=62768372085286968033434579972454~hmac=fc63f3e10cab3f8011b0ad41808114abd061a19de27f78f135ded2098acbaffd
 #EXTINF:-1 tvg-id="4250960" tvg-name="New Zealand Vs Australia" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Australia-vs-New-Zealand-Test-Series-webl_1797415968505.png" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",New Zealand Vs Australia
 https://in-mc-vod.fancode.com/mumbai/4250960_english_hls_f92c6d849d91969_2ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 tvg-id="4249539" tvg-name="Tasmania Women Vs Victoria Women" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249539_53075_TAS-W_VCT-W_fc-web.jpg" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Tasmania Women Vs Victoria Women
@@ -49,6 +49,14 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1
 #EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)
 #EXTHTTP:{"Cookie":"hdntl=exp=1797897662~acl=%2f*~id=78b35755b697dfbd5ceb4eefdf30a3f4~data=hdntl~hmac=c08c5ba9b091dcbf42eff9a9b5340ff5fcf03c186e32d1d7e535cfe02794aba9","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
 https://livetv.hotstar.com/mp2/gec-india-1540073624/4a56d383d1074f3d908a7f9b7a3321f1/index.mpd
+#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/1176/1783001141176-h",Liverpool v Tottenham Hotspur-Premier League: Match Highlights
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=ae3b1efc6eee47fa90e0360b16ad0000:3c8be3ec7a4e4ab6994725420d95f971
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest.type=mpd
+#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)
+#EXTHTTP:{"Cookie":"hdntl=exp=1797897662~acl=%2f*~id=78b35755b697dfbd5ceb4eefdf30a3f4~data=hdntl~hmac=c08c5ba9b091dcbf42eff9a9b5340ff5fcf03c186e32d1d7e535cfe02794aba9","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
+https://livetv.hotstar.com/mp1/gec-india-1540068723/bf078703201f419b89e87fedda08b8f1/index.mpd
 #EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPmrDTFULS06Piyyf6jVUULReD8DPSFDL52Spf3yNH6RBmW__2rRv1lB0y&s=10",Live-2nd Test, Day 5: Australia vs. New Zealand-Test Cricket
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814
@@ -67,12 +75,18 @@ https://wbd.skandha.tv/EuroSport/EuroSport.isml/.mpd
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest.type=mpd
 https://ottlive.dishhome.com.np/protected/jATOzZkB0RDJ74Ryniuo/dash/manifest.mpd
+#EXTINF:-1 tvg-id="amzn1.dv.gti.d9bf3f33-4ca3-4654-9ee4-ecb46a9106c5" tvg-name="2nd ODI - 21 Dec 2026" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.d9bf3f33-4ca3-4654-9ee4-ecb46a9106c5/2/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",2nd ODI - 21 Dec 2026
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=bb2d448138f2344deeb8f549065aed93:7ac22b1929b5686652c40105bdedb073
+https://a96aivottlinear-a.akamaihd.net/OTTB/fra-nitro/live/clients/dash/enc/bihilhomhu/out/v1/74d10023b03f49faa166c1ac5505aa01/cenc.mpd
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/cricket.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",New Zealand (W) – Bangladesh (W)
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?e7ju4jee2r3z1iz8s89x/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/cricket.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Australia – New Zealand
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?d8a38298674a349f2dcc/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/nba.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Boston – Detroit
-https://prtstream-sports-channel.poonamchouhan076.workers.dev/?m96tk1sld6z067qadnsa/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/nfl.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Minnesota Vikings – Detroit Lions
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?z3sr2d8sboe5a046dzx1/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/surf.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",World Surf League
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?f3ch457ms59t243e8eq1/index.m3u8
 #EXTINF:-1 group-title="✨New Movies" tvg-logo="https://cdn.mos.cms.futurecdn.net/v2/t:0,l:240,cw:1440,ch:1080,q:80,w:1440/zMnisVnhSCtr7rVGXqGLqn.jpg",Avengers Doomsday (1080) dvd preview
@@ -5910,7 +5924,7 @@ https://prod-linear-media.toffeelive.com/cdn/live/mohona_tv/playlist.m3u8?edge-c
 #EXTINF:-1 tvg-id="tapmad-20712" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796028814540x302.jpg" group-title="🇧🇩BD User",Australia vs New Zealand - 2nd Test - New Zealand Tour of Australia 2026/27
 https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
 #EXTINF:-1 tvg-id="1090560170_ENG" tvg-name="2nd ODI - 21 Dec 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031218/1797495350815945_NZ-W_vs_BAN-W_2nd-ODI_live_landscape_thumb.jpg" group-title="🇧🇩BD User",2nd ODI - 21 Dec 2026 [ENG]
-https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797864878~acl=/*~id=29898894727897878451277292665679~hmac=d433710032e5d82161bae834a8b329c7493f49430a7e52fad33c611332e6a943
+https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797868514~acl=/*~id=62768372085286968033434579972454~hmac=fc63f3e10cab3f8011b0ad41808114abd061a19de27f78f135ded2098acbaffd
 #EXTINF:-1 tvg-id="019de785-3984-7c6c-b734-30d6bb22b3b8" tvg-name="Ananda TV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_fb867854a7203c153946b83ab4e972e6_playmist_ananda_tv_400x400.jpg" group-title="🇧🇩BD User",Ananda TV
 https://tvsen6.aynaott.com/LeUAsthsyhAsdfdBf/index.m3u8
 #EXTINF:-1 tvg-id="019de785-396e-7c75-b530-cb197f010279" tvg-name="Asian TV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_a5ac9561e182c07073e46bc30b3c8cab_playmist_asian_tv.png" group-title="🇧🇩BD User",Asian TV
@@ -6535,10 +6549,10 @@ https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF9
 https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/mohonatv.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Movie Bangla" tvg-logo="https://www.jagobd.com/wp-content/uploads/2016/02/moviebangla-150x150.jpg?x89217" group-title="🇧🇩BD User",Movie Bangla
 https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/moviebanglalink2.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Music Bangla" tvg-logo="https://www.jagobd.com/wp-content/uploads/2024/12/musicbangla-150x150.jpg?x89217" group-title="🇧🇩BD User",Music Bangla
-https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/musicbangla44.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Music Bangla" tvg-logo="https://www.jagobd.com/wp-content/uploads/2024/12/mb-150x150.jpg?x89217" group-title="🇧🇩BD User",Music Bangla
 https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/musicbangla2025.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Music Bangla" tvg-logo="https://www.jagobd.com/wp-content/uploads/2024/12/musicbangla-150x150.jpg?x89217" group-title="🇧🇩BD User",Music Bangla
+https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/musicbangla44.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="My TV" tvg-logo="https://www.jagobd.com/wp-content/uploads/2015/12/mytv-150x150.jpg?x89217" group-title="🇧🇩BD User",My TV
 https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/mytv-up-off.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="NAN TV" tvg-logo="https://www.jagobd.com/wp-content/uploads/2019/11/NAN-TV-Logo-02-150x150.png?x89217" group-title="🇧🇩BD User",NAN TV
