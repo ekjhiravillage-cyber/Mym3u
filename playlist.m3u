@@ -23,7 +23,7 @@ https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/quoe
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=0a1b5aebb086d5765b8b970dde0b154d:41942588e7a50f0bc20c4da6957edddb
-https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/quoehmvafb/out/v1/98c20ec4b3814658902846c7a3b4b785/cenc.mpd
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/quoehmvafb/out/v1/98c20ec4b3814658902846c7a3b4b785/cenc.mpd
 #EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://tv.assets.pressassociation.io/61168ab6-041e-5e97-ae3c-cf64a071685f.jpg",Live Big Bash League
 https://crimson-dew-93bb.prtstream.workers.dev/?url=https%3A%2F%2Fbl.rutube.ru%2Flivestream%2F7c13a51576b9ff2601f08f5d57dd5169%2Findex.m3u8%3Fs%3DESeK2qWTROnqUU-EqdtYBw%26e%3D2075227853%26scheme%3Dhttps
 #EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/1176/1783001141176-h",Live-Netherlands vs. Germany-FIH Pro League
@@ -7262,10 +7262,6 @@ https://speedostream1.com/embed-zge84c0wh6r9.html
 https://speedostream1.com/embed-w6fbo57zanbt.html
 #EXTINF:-1 tvg-id="tapmad-20823" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797564625540x302.jpg" group-title="🇧🇩BD User",Sydney Sixers vs Melbourne Renegades - Group Stage - Big Bash League 2026/27
 https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
-#EXTINF:-1 tvg-id="tapmad-20402" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797928734540x302.jpg" group-title="🇧🇩BD User",Brothers Union Ltd vs Fortis FC Ltd. - MATCHDAY 9 - Federation Cup 2026/27
-https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
-#EXTINF:-1 tvg-id="tapmad-20401" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797928624540x302.jpg" group-title="🇧🇩BD User",Fakirerpool Young Mens Club Chattogram City FC - MATCHDAY 9 - Federation Cup 2026/27
-https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8
 #EXTINF:-1 tvg-id="tapmad-20400" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797928519540x302.jpg" group-title="🇧🇩BD User",Abahani Ltd. Dhaka vs Rahamatgonj MFS - MATCHDAY 9 - Federation Cup 2026/27
 https://tencent-cdn.tapmad.com/v1/01a14a80166b1ea557841e1612cf55/01a14a8047211ea557841e1612cf58/main.m3u8
 #EXTINF:-1 tvg-id="019de785-3984-7c6c-b734-30d6bb22b3b8" tvg-name="Ananda TV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_fb867854a7203c153946b83ab4e972e6_playmist_ananda_tv_400x400.jpg" group-title="🇧🇩BD User",Ananda TV
@@ -7975,7 +7971,7 @@ https://tencent-cdn.tapmad.com/v1/01a14a80166b1ea557841e1612cf55/01a14a8047211ea
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=0a1b5aebb086d5765b8b970dde0b154d:41942588e7a50f0bc20c4da6957edddb
-https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/quoehmvafb/out/v1/98c20ec4b3814658902846c7a3b4b785/cenc.mpd
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/quoehmvafb/out/v1/98c20ec4b3814658902846c7a3b4b785/cenc.mpd
 #EXTINF:-1 tvg-id="ten_cricket_hd" tvg-name="Ten Cricket HD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_02acdeae59c623909174fee5049a47ae_goplay_ten_ckt_logo.png",Ten Cricket HD
 https://drk6xq0vhn.gpcdn.net/hls/ten_cricket_hd.m3u8
 #EXTINF:-1 tvg-id="sony_sports_ten_5_hd" tvg-name="Sony Sports Ten 5 HD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2025/11/09/images_35c210582ce0f2725636ea0b92623692_goplay_thumbnail_0008_sony_sports_ten_5_hd.jpg",Sony Sports Ten 5 HD
