@@ -124,6 +124,34 @@ https://livetv.hotstar.com/mp2/gec-india-1540065785/a00717b1324f45eb814eec9e48a1
 #EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)
 #EXTHTTP:{"Cookie":"hdntl=exp=1797984064~acl=%2f*~id=ee38f67bc4d073cb2a8354a356aae383~data=hdntl~hmac=b7d9e8d16725747967b744e3aaf5e91dbc7ab54d04ed710c77f958d1bae2102f","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
 https://livetv.hotstar.com/mp2/gec-india-1540073624/4a56d383d1074f3d908a7f9b7a3321f1/index.mpd
+#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/1176/1783001141176-h",Live-Spain vs. Belgium-Women&#039;s FIH Pro League
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=ae3b1efc6eee47fa90e0360b16ad0000:3c8be3ec7a4e4ab6994725420d95f971
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest.type=mpd
+#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)
+#EXTHTTP:{"Cookie":"hdntl=exp=1797984064~acl=%2f*~id=ee38f67bc4d073cb2a8354a356aae383~data=hdntl~hmac=b7d9e8d16725747967b744e3aaf5e91dbc7ab54d04ed710c77f958d1bae2102f","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
+https://livetv.hotstar.com/mp1/gec-india-1540068723/bf078703201f419b89e87fedda08b8f1/index.mpd
+#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/7266/1783001217266-h",Bournemouth vs. Liverpool-Premier League Highlights
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=9bced3f4d794419e99012ad6c1090000:c4c7f22fc71445c28ea15cb3fdb1b3be
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest.type=mpd
+#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)
+#EXTHTTP:{"Cookie":"hdntl=exp=1797984064~acl=%2f*~id=ee38f67bc4d073cb2a8354a356aae383~data=hdntl~hmac=b7d9e8d16725747967b744e3aaf5e91dbc7ab54d04ed710c77f958d1bae2102f","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
+https://livetv.hotstar.com/mp2/gec-india-1540068726/07582d46912e46cbb5f802923a0257d1/index.mpd
+#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPmrDTFULS06Piyyf6jVUULReD8DPSFDL52Spf3yNH6RBmW__2rRv1lB0y&s=10",Live-Spain vs. Belgium-Women&#039;s FIH Pro League
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest.type=mpd
+https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd
+#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRr7htbkMSQ4fEigu0K6UYsnwozP75YspLe2_hP9www7MmYUtJ2B0oytHU&s=10",Live-Spain vs. Belgium-Women&#039;s FIH Pro League
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=12ed56d780abcfebcd23aa27e4ac5014:6784567890abcfebcd23aa27e4ac2813
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest.type=mpd
+https://wbd.skandha.tv/EuroSport/EuroSport.isml/.mpd
 #EXTINF:-1 tvg-name="Sony Sports 3 Hindi" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/24_274.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Live-South Zone vs. Hima Hawks-Indian Softball Cricket League
 https://dishmt.slivcdn.com/hls/live/2020592/TEN3SD/master.m3u8?hdnea=exp=1797953933~acl=/*~id=74429999316902857113316946679751~hmac=4a75b67577ede107940e95980593092c9c30f6a51021585097aafd89c02d42e6
 #EXTINF:-1 tvg-name="Sony Sports 2" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/22_261.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Live-Bengaluru FC vs. Punjab FC-Indian Super League Soccer
@@ -7256,10 +7284,12 @@ https://speedostream1.com/embed-l4piatej2d6d.html
 https://speedostream1.com/embed-zge84c0wh6r9.html
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMzgwY2IwZTAtMzkwZC00NjNiLWE1M2MtZTY0NDQ4OGUwOTAyXkEyXkFqcGc@._V1_FMjpg_UY480_.jpg" group-title="✨ Hot series ✨",Mukhiyaa (2023) Season 1 Episode 5 (Hulchul Originals)
 https://speedostream1.com/embed-w6fbo57zanbt.html
+#EXTINF:-1 tvg-id="tapmad-20718" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797455419540x302.jpg" group-title="🇧🇩BD User",India vs Sri Lanka - 1st T20I - Sri Lanka Tour of India 2026
+https://vodintlv2.in-maa-1.linodeobjects.com/INDIAvsSRI2026/PROMO/master.m3u8
 #EXTINF:-1 tvg-id="1090560295_ENG" tvg-name="Bengaluru FC vs Punjab FC - 22 Dec 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796318603351168_ISL26_BengaluruFC_vs_punjabFC_landscape_thumb.jpg" group-title="🇧🇩BD User",Bengaluru FC vs Punjab FC - 22 Dec 2026 [ENG]
-https://sonyeventsglobal.akamaized.net/hls/live/2120299/footlive2212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797983572~acl=/*~id=04302714544673859259251675142013~hmac=6eaa6263b2549d543d08127b9029c76913cdf9ae0b0c1a231da79fb33965186c
+https://sonyeventsglobal.akamaized.net/hls/live/2120299/footlive2212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797987207~acl=/*~id=70467224468377885497052831107452~hmac=f9f273f2621cc3428ae21043d5fe4f86df3c03eab7360a91e7eefb898b6dd255
 #EXTINF:-1 tvg-id="1090560295_HIN" tvg-name="Bengaluru FC vs Punjab FC - 22 Dec 2026 [HIN]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796318603351168_ISL26_BengaluruFC_vs_punjabFC_landscape_thumb.jpg" group-title="🇧🇩BD User",Bengaluru FC vs Punjab FC - 22 Dec 2026 [HIN]
-https://sonyeventsglobal.akamaized.net/hls/live/2120301/footlive2212/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797983572~acl=/*~id=04302714544673859259251675142013~hmac=6eaa6263b2549d543d08127b9029c76913cdf9ae0b0c1a231da79fb33965186c
+https://sonyeventsglobal.akamaized.net/hls/live/2120301/footlive2212/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797987207~acl=/*~id=70467224468377885497052831107452~hmac=f9f273f2621cc3428ae21043d5fe4f86df3c03eab7360a91e7eefb898b6dd255
 #EXTINF:-1 tvg-id="019de785-3984-7c6c-b734-30d6bb22b3b8" tvg-name="Ananda TV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_fb867854a7203c153946b83ab4e972e6_playmist_ananda_tv_400x400.jpg" group-title="🇧🇩BD User",Ananda TV
 https://tvsen6.aynaott.com/LeUAsthsyhAsdfdBf/index.m3u8
 #EXTINF:-1 tvg-id="019de785-396e-7c75-b530-cb197f010279" tvg-name="Asian TV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_a5ac9561e182c07073e46bc30b3c8cab_playmist_asian_tv.png" group-title="🇧🇩BD User",Asian TV
