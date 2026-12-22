@@ -1,9 +1,9 @@
 #EXTM3U
 #EXTM3U
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796318603351168_ISL26_BengaluruFC_vs_punjabFC_landscape_thumb.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", Bengaluru FC vs Punjab FC - 22 Dec 2026 [ENG] - MG Indian Super League 2026-27
-https://sonyeventsglobal.akamaized.net/hls/live/2120299/footlive2212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797982359~acl=/*~id=55257374889106663355547070751084~hmac=0232c577cd008eb6a4e4089190dcc446633bfc5c52045cccb363dc2edbd3ff7e
+https://sonyeventsglobal.akamaized.net/hls/live/2120299/footlive2212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797982966~acl=/*~id=28102004611744226441926778470926~hmac=f8d845f797c8168fd2546c9d477434158acfa5ee14751a1c77535ef323b8c511
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796318603351168_ISL26_BengaluruFC_vs_punjabFC_landscape_thumb.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", Bengaluru FC vs Punjab FC - 22 Dec 2026 [HIN] - MG Indian Super League 2026-27
-https://sonyeventsglobal.akamaized.net/hls/live/2120301/footlive2212/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797982359~acl=/*~id=55257374889106663355547070751084~hmac=0232c577cd008eb6a4e4089190dcc446633bfc5c52045cccb363dc2edbd3ff7e
+https://sonyeventsglobal.akamaized.net/hls/live/2120301/footlive2212/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797982966~acl=/*~id=28102004611744226441926778470926~hmac=f8d845f797c8168fd2546c9d477434158acfa5ee14751a1c77535ef323b8c511
 #EXTINF:-1 tvg-id="4251275" tvg-name="Melbourne Renegades Vs Sydney Sixers" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251275_53175_SIX_REN_fc-app_1797426126802.jpg" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Melbourne Renegades Vs Sydney Sixers
 https://in-mc-vod.fancode.com/mumbai/4251275_english_hls_ae21d76d1950388_7ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 tvg-id="4251659" tvg-name="Ganga Warriors Vs Jwala Kings" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Mini_1797882309858.png" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Ganga Warriors Vs Jwala Kings
@@ -68,7 +68,7 @@ https://livetv.hotstar.com/mp1/gec-india-1540068723/bf078703201f419b89e87fedda08
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest.type=mpd
 https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd
-#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRr7htbkMSQ4fEigu0K6UYsnwozP75YspLe2_hP9www7MmYUtJ2B0oytHU&s=10",Live-Sydney Sixers vs. Melbourne Renegades-Big Bash League Cricket
+#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRr7htbkMSQ4fEigu0K6UYsnwozP75YspLe2_hP9www7MmYUtJ2B0oytHU&s=10",Live-Netherlands vs. Germany-FIH Pro League
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=12ed56d780abcfebcd23aa27e4ac5014:6784567890abcfebcd23aa27e4ac2813
 #KODIPROP:inputstream=inputstream.adaptive
@@ -90,6 +90,8 @@ https://prtstream-sports-channel.poonamchouhan076.workers.dev/?kd84hj7165bdgh43f
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?3o6cehuy44s7bu4px6bk/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Istanbul Genclik – Fenerbahce
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?8pyh0ywz4ohrw6kq2c53/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/tr.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Konyaspor – Umraniyespor
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?mggna9z8vu5tya4nr0wm/index.m3u8
 #EXTINF:-1 group-title="✨New Movies" tvg-logo="https://cdn.mos.cms.futurecdn.net/v2/t:0,l:240,cw:1440,ch:1080,q:80,w:1440/zMnisVnhSCtr7rVGXqGLqn.jpg",Avengers Doomsday (1080) dvd preview
 https://pixeldrain.dev/api/file/a67XrJWM?download
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HZ6NUAEXYAA0b6U.jpg" group-title="✨New Movies",The Great Indian Kapil Show (2026) Season 5 Episode 13 (Netflix)
