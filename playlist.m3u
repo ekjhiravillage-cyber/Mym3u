@@ -160,9 +160,9 @@ https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd
 #KODIPROP:inputstream.adaptive.manifest.type=mpd
 https://wbd.skandha.tv/EuroSport/EuroSport.isml/.mpd
 #EXTINF:-1 tvg-name="Sony Sports 3 Hindi" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/24_274.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Live-Punjab Golden Fighters vs. Coral Strikers-Indian Softball
-https://dishmt.slivcdn.com/hls/live/2020592/TEN3SD/master.m3u8?hdnea=exp=1797953933~acl=/*~id=74429999316902857113316946679751~hmac=4a75b67577ede107940e95980593092c9c30f6a51021585097aafd89c02d42e6
+https://dishmt.slivcdn.com/hls/live/2020592/TEN3SD/master.m3u8?hdnea=exp=1797990087~acl=/*~id=82489850127910672327439733308741~hmac=9f0a7b27b05d155bd874ffb5a7f2ea137362ad184627d48644707ea61c062f73
 #EXTINF:-1 tvg-name="Sony Sports 2" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/22_261.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Live-FC Goa vs. Mohun Bagan Super Giant-Indian Super League Soccer
-https://dishmt.slivcdn.com/hls/live/2020590/TEN2SD/master.m3u8?hdnea=exp=1797953933~acl=/*~id=74429999316902857113316946679751~hmac=4a75b67577ede107940e95980593092c9c30f6a51021585097aafd89c02d42e6
+https://dishmt.slivcdn.com/hls/live/2020590/TEN2SD/master.m3u8?hdnea=exp=1797990087~acl=/*~id=82489850127910672327439733308741~hmac=9f0a7b27b05d155bd874ffb5a7f2ea137362ad184627d48644707ea61c062f73
 #EXTINF:-1 tvg-id="amzn1.dv.gti.afaac283-a363-407d-8a31-b6639ab9e06f" tvg-name="Bengaluru FC vs Punjab FC - 22 Dec 2026" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.afaac283-a363-407d-8a31-b6639ab9e06f/1/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Bengaluru FC vs Punjab FC - 22 Dec 2026
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -179,12 +179,20 @@ https://dash-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/l1qze9nu
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?kd84hj7165bdgh43fmg3/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/cricket.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",South Africa (W) – India (W)
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?azpjer93x9y2481v2785/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/cricket.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",India – Sri Lanka
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?azpjer93x9y2481v2785/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Eczacibasi (W) – Turk Hava Yollari (W)
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?01p9w1zq8nbq5bm2s16s/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",X2O Badkamers Trophy
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?euu695kwze0tzr32gb71/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",World Championships
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?kd84hj7165bdgh43fmg3/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/tr.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Kasimpasa – Malatya Belediyespor
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?yr168x1669ki24l83nci/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/mhl.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Snezhnye Barsy – Reaktor
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?7c4em45zutg2bq9lnyyd/index.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Galatasaray – Altekma
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?lnlx9mzw5bgnv6464ra0/index.m3u8
 #EXTINF:-1 group-title="✨New Movies" tvg-logo="https://cdn.mos.cms.futurecdn.net/v2/t:0,l:240,cw:1440,ch:1080,q:80,w:1440/zMnisVnhSCtr7rVGXqGLqn.jpg",Avengers Doomsday (1080) dvd preview
 https://pixeldrain.dev/api/file/a67XrJWM?download
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HZ6NUAEXYAA0b6U.jpg" group-title="✨New Movies",The Great Indian Kapil Show (2026) Season 5 Episode 13 (Netflix)
@@ -234,9 +242,9 @@ https://pixeldrain.dev/api/file/PX36iTgs?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6096.png"  group-title="🎬 new 4k",O.M - Operation Mole (2026) South (Clear) Dubbed Movie HDRip
 https://pixeldrain.dev/api/file/rL4T2VFk?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6169.png"  group-title="🎬 new 4k",Bhogi (2026) (Hindi + Telugu) Dual Audio UnCut South Movie HD ESub [720p]
-https://pub-abec1b9cb50f4a8f863b0d35e1c3bd25.r2.dev/wokkkg/%28FilmyFly.CA%29%20Bhogi%20%282026%29%20%28Hindi%20%2B%20Telugu%29%20Dual%20Audio%20UnCut%20South%20Movie%20HD%20720p%20ESub.mkv?expired=H6b2a46db45a138.92635306995eee59c37c5949&userid=8286213103823&vaid=6b2a46db45a255.10580695
+https://pub-abec1b9cb50f4a8f863b0d35e1c3bd25.r2.dev/wokkkg/%28FilmyFly.CA%29%20Bhogi%20%282026%29%20%28Hindi%20%2B%20Telugu%29%20Dual%20Audio%20UnCut%20South%20Movie%20HD%20720p%20ESub.mkv?expired=H6b2a7f1c76f0c8.9772175084561405ff53dadc&userid=8242357088306&vaid=6b2a7f1c76f211.40845404
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6166.png"  group-title="🎬 new 4k",DNK (2026) (Hindi + Telugu) Dual Audio UnCut South Movie HD ESub [720p]
-https://pub-abec1b9cb50f4a8f863b0d35e1c3bd25.r2.dev/bkylfu/%28FilmyFly.CA%29%20DNK%20%282026%29%20%28Hindi%20%2B%20Telugu%29%20Dual%20Audio%20UnCut%20South%20Movie%20HD%20720p%20ESub.mkv?expired=H6b2a46d3d793b6.362883034012017d8bb5bc37&userid=5428546188224&vaid=6b2a46d3d794e1.63398657
+https://pub-abec1b9cb50f4a8f863b0d35e1c3bd25.r2.dev/bkylfu/%28FilmyFly.CA%29%20DNK%20%282026%29%20%28Hindi%20%2B%20Telugu%29%20Dual%20Audio%20UnCut%20South%20Movie%20HD%20720p%20ESub.mkv?expired=H6b2a7f2ab195a4.67689616dd1d5144cd2718a7&userid=5586663228617&vaid=6b2a7f2ab19665.60157188
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6164.png"  group-title="🎬 new 4k",Itllu Arjuna (2026) (Hindi + Telugu) Dual Audio UnCut South Movie HD ESub [720p]
 https://pixeldrain.dev/api/file/aPNvV7Bb?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6162.png"  group-title="🎬 new 4k",Prahaar - The Untold Story of Ujjwal Nikam (2026) Bollywood Hindi Movie HD ESub [720p]
@@ -248,7 +256,7 @@ https://pixeldrain.dev/api/file/z9BaZ3gA?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6167.png"  group-title="🎬 new 4k",How to Make a Killing (2026) (Hindi + English) Dual Audio Hollywood Movie BluRay HD ESub [720p]
 https://pixeldrain.dev/api/file/3ZkEk76r?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6165.png"  group-title="🎬 new 4k",Aaram (2026) (Hindi + Malayalam) Dual Audio UnCut South Movie HD ESub [720p]
-https://pub-abec1b9cb50f4a8f863b0d35e1c3bd25.r2.dev/7q4rzz/%28FilmyFly.CA%29%20Aaram%20%282026%29%20%28Hindi%20%2B%20Malayalam%29%20Dual%20Audio%20UnCut%20South%20Movie%20HD%20720p%20ESub.mkv?expired=H6b2a46dcb84623.403491064431d64dcdc03876&userid=7504641073427&vaid=6b2a46dcb84728.87984181
+https://pub-abec1b9cb50f4a8f863b0d35e1c3bd25.r2.dev/7q4rzz/%28FilmyFly.CA%29%20Aaram%20%282026%29%20%28Hindi%20%2B%20Malayalam%29%20Dual%20Audio%20UnCut%20South%20Movie%20HD%20720p%20ESub.mkv?expired=H6b2a7f2c4ac694.98166798219b70de11917a52&userid=3549735245050&vaid=6b2a7f2c4ac7c9.88380660
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6163.png"  group-title="🎬 new 4k",John Doe (2026) (Hindi + Tamil) Dual Audio UnCut South Movie HD ESub [720p]
 https://pixeldrain.dev/api/file/trYaSpKH?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6159.png"  group-title="🎬 new 4k",Bouma (2026) (Hindi + Malayalam) Dual Audio UnCut South Movie HD ESub [720p]
