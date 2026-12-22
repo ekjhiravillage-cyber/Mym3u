@@ -153,18 +153,12 @@ https://wbd.skandha.tv/EuroSport/EuroSport.isml/.mpd
 https://dishmt.slivcdn.com/hls/live/2020592/TEN3SD/master.m3u8?hdnea=exp=1797990087~acl=/*~id=82489850127910672327439733308741~hmac=9f0a7b27b05d155bd874ffb5a7f2ea137362ad184627d48644707ea61c062f73
 #EXTINF:-1 tvg-name="Sony Sports 2" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/22_261.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Live-FC Goa vs. Mohun Bagan Super Giant-Indian Super League Soccer
 https://dishmt.slivcdn.com/hls/live/2020590/TEN2SD/master.m3u8?hdnea=exp=1797990087~acl=/*~id=82489850127910672327439733308741~hmac=9f0a7b27b05d155bd874ffb5a7f2ea137362ad184627d48644707ea61c062f73
-#EXTINF:-1 tvg-id="amzn1.dv.gti.afaac283-a363-407d-8a31-b6639ab9e06f" tvg-name="Bengaluru FC vs Punjab FC - 22 Dec 2026" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.afaac283-a363-407d-8a31-b6639ab9e06f/1/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Bengaluru FC vs Punjab FC - 22 Dec 2026
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=b11bde5e979063d2261063729072a1d8:649148bba07e0b9c55fac3db0e349ad9
-https://a96aivottlinear-a.akamaihd.net/OTTB/fra-nitro/live/clients/dash/enc/h3na4sywry/out/v1/099ceb862e7644d0aec14449441fefde/cenc.mpd
 #EXTINF:-1 tvg-id="amzn1.dv.gti.9ecbc229-efeb-4adb-8444-177d59bd27e4" tvg-name="FC Goa vs Mohun Bagan Super Giant - 22 Dec 2026" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.9ecbc229-efeb-4adb-8444-177d59bd27e4/1/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",FC Goa vs Mohun Bagan Super Giant - 22 Dec 2026
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=ed92d5b252dbc0f11710e03a14395d45:f5fbb599dcad946b7169b9899ef69eed
-https://dash-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/l1qze9nuom/out/v1/bb06f6bc738d47a3a441cf72f77bfac2/cenc.mpd
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/l1qze9nuom/out/v1/bb06f6bc738d47a3a441cf72f77bfac2/cenc.mpd
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/cricket.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Sydney Sixers – Melbourne Renegades
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?kd84hj7165bdgh43fmg3/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/cricket.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",South Africa (W) – India (W)
@@ -183,6 +177,8 @@ https://prtstream-sports-channel.poonamchouhan076.workers.dev/?yr168x1669ki24l83
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?7c4em45zutg2bq9lnyyd/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Galatasaray – Altekma
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?lnlx9mzw5bgnv6464ra0/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/in.webp" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Goa – Mohun Bagan
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?dls039elnyfb8mr6i8hb/index.m3u8
 #EXTINF:-1 group-title="✨New Movies" tvg-logo="https://cdn.mos.cms.futurecdn.net/v2/t:0,l:240,cw:1440,ch:1080,q:80,w:1440/zMnisVnhSCtr7rVGXqGLqn.jpg",Avengers Doomsday (1080) dvd preview
 https://pixeldrain.dev/api/file/a67XrJWM?download
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HZ6NUAEXYAA0b6U.jpg" group-title="✨New Movies",The Great Indian Kapil Show (2026) Season 5 Episode 13 (Netflix)
