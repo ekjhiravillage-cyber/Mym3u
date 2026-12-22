@@ -1,5 +1,7 @@
 #EXTM3U
 #EXTM3U
+#EXTINF:-1 tvg-id="4251758" tvg-name="Auction" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/MTCC-League-Auction-2027-Web.png" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Auction
+https://in-mc-vod.fancode.com/mumbai/4251758_english_hls_afc047edea71291_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 tvg-id="B0HTVR9FWB" tvg-name="Windy City Bulls vs. San Diego Clippers" tvg-logo="https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.5d692df8-2c10-42d8-8c4a-f3f09e0858cd/7/BOXART-16X9/en-US/1920x1080._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMpng_.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", Windy City Bulls vs. San Diego Clippers [prime]
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
