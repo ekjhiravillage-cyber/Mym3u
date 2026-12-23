@@ -31,10 +31,8 @@ https://dishmt.slivcdn.com/hls/live/2020594/SONYSIXSD/master.m3u8?hdnea=exp=1798
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=728e8be7d3992774a0e9a750ebdc8d25:d9e0147519e69f5c2f6f2c95c9a692f8
 https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/auyra4hogh/out/v1/8a65ca4206e84347882b0c14e59e1448/cenc.mpd
-#EXTINF:-1 tvg-id="wrestling-1" tvg-logo="https://watchwrestling.re/wp-content/uploads/2022/12/Watch-WWE-NxT-Live-2022.webp" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",WWE NxT 12/22/26 – 22nd December 2026 [Stream 3 HD]
-https://less.fromthyheart.site/dailymotion/live/playlist/2.m3u8
-#EXTINF:-1 tvg-id="wrestling-2" tvg-logo="https://watchwrestling.re/wp-content/uploads/2022/12/Watch-WWE-NxT-Live-2022.webp" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",WWE NxT 12/22/26 – 22nd December 2026 [Stream 4 FHD]
-https://less.fromthyheart.site/dailymotion/live/playlist/1.m3u8
+#EXTINF:-1 tvg-id="wrestling-1" tvg-logo="https://watchwrestling.re/wp-content/uploads/2022/12/Watch-WWE-NxT-Live-2022.webp" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",WWE NxT 12/22/26 – 22nd December 2026 [Stream 1 HD]
+https://hugh-cdn.fromthyheart.site/dailymotion/live/playlist/4.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/cricket.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",New Zealand (W) – Bangladesh (W)
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?154g44p453tlr49sqjyd/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/nhl.jpeg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Rangers – New Jersey
