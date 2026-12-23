@@ -7,7 +7,7 @@ https://in-mc-vod.fancode.com/mumbai/4251276_english_hls_b7bb1a075c56134_7ta-di_
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=97b3570819c0fd915d77c7cb556d7643:52e960bc4f4b4fcd441aee1d08b9d57e
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ymh6wh6kzn/out/v1/266382c28bdd467f9f7c03b2402c0ebc/cenc.mpd
+https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ymh6wh6kzn/out/v1/266382c28bdd467f9f7c03b2402c0ebc/cenc.mpd
 #EXTINF:-1 tvg-id="B0HSWYYRVH" tvg-name="Big Bash League 2026-27 - 10th Match - Adelaide Strikers vs Sydney Thunder" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.a401dac8-dbda-4a14-a4bf-3326fc5d6b37/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", Big Bash League 2026-27 - 10th Match - Adelaide Strikers vs Sydney Thunder [prime]
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -556,10 +556,12 @@ https://pixeldrain.dev/api/file/AVy1ZEdM?download
 https://pixeldrain.dev/api/file/kWWxdGQj?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5890.png"  group-title="🎬 new 4k",Medusa S02 (2026) (Hindi + English) Dual Audio Completed Web Series HEVC ESub
 https://pixeldrain.dev/api/file/KVYwBmHu?download
-#EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5886.png"  group-title="🎬 new 4k",Dupahiya S02 (2026) Hindi Completed Web Series HEVC ESub [720p]
-https://pixeldrain.dev/api/file/8CPxcBiG?download
+#EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5886.png"  group-title="🎬 new 4k",Dupahiya S02 (2026) Hindi Completed Web Series HEVC ESub
+https://pixeldrain.dev/api/file/NRjtkBqY?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5891.png"  group-title="🎬 new 4k",Ip Man - Kung Fu Legend (2026) (Hindi + Chinese) Dual Audio Hollywood Movie HD ESub
 https://pixeldrain.dev/api/file/NMDbkc7M?download
+#EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5882.png"  group-title="🎬 new 4k",Hacksaw Ridge (2016) (Hindi HQ + English) Dual Audio Hollywood Movie BluRay HD ESub [720p]
+https://pixeldrain.dev/api/file/yg9g2GAH?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5896.png"  group-title="🎬 new 4k",Basant Kaur (2026) Panjabi Movie HD ESub
 https://pixeldrain.dev/api/file/U9PPNyf9?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6007.png"  group-title="🎬 new 4k",Pani (2024) (Hindi + Malayalam) Dual Audio UnCut South Movie HD ESub [720p]
@@ -654,6 +656,8 @@ https://pixeldrain.dev/api/file/g7wUypWZ?download
 https://pixeldrain.dev/api/file/TnFhoQbi?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5747.png"  group-title="🎬 new 4k",Srirastu Subhamastu (Jabardast Aashiq 3) (2016) (Hindi + Telugu) Dual Audio UnCut South Movie HD ESub [720p]
 https://pixeldrain.dev/api/file/wR3pBQU1?download
+#EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5883.png"  group-title="🎬 new 4k",Ballerina (2023) (Hindi + English) Dual Audio Hollywood Movie HD ESub
+https://pixeldrain.dev/api/file/EKZh2FKq?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5759.png"  group-title="🎬 new 4k",The Twilight Saga - Breaking Dawn - Part 2 (2012) (Hindi + English) Dual Audio Hollywood Movie HD ESub
 https://pixeldrain.dev/api/file/xvRRVKWB?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5758.png"  group-title="🎬 new 4k",The Twilight Saga - Breaking Dawn - Part 1 (2011) (Hindi + English) Dual Audio Hollywood Movie HD ESub
