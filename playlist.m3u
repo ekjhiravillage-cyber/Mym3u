@@ -9,7 +9,7 @@ https://in-mc-vod.fancode.com/mumbai/4251661_english_hls_39efcaf8e577373_1ta-di_
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=97b3570819c0fd915d77c7cb556d7643:52e960bc4f4b4fcd441aee1d08b9d57e
-https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ymh6wh6kzn/out/v1/266382c28bdd467f9f7c03b2402c0ebc/cenc.mpd
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ymh6wh6kzn/out/v1/266382c28bdd467f9f7c03b2402c0ebc/cenc.mpd
 #EXTINF:-1 tvg-id="B0HSWYYRVH" tvg-name="Big Bash League 2026-27 - 10th Match - Adelaide Strikers vs Sydney Thunder" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.a401dac8-dbda-4a14-a4bf-3326fc5d6b37/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", Big Bash League 2026-27 - 10th Match - Adelaide Strikers vs Sydney Thunder [prime]
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -30,12 +30,6 @@ https://dishmt.slivcdn.com/hls/live/2020592/TEN3SD/master.m3u8?hdnea=exp=1798062
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?kd84hj7165bdgh43fmg3/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Mes Shahr Babak – Esteghlal Khuzestan
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?6xdn4r53787zkqm64l09/index.m3u8
-#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://iili.io/nk7HiPI.jpg",Nagasaki Velca vs Taipei Fubon Braves | BEIN SPORTS 1 [LIVE]
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest.type=mpd
-https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd
 #EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://iili.io/nk7dOkg.jpg",Xac Broncos vs Alvark Tokyo | BEIN SPORTS 2 [LIVE]
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8
@@ -636,6 +630,8 @@ https://pixeldrain.dev/api/file/CoU139mq?download
 https://pixeldrain.dev/api/file/mwXC3271?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5961.png"  group-title="🎬 new 4k",Maaveeran (2023) (Hindi + Tamil) Dual Audio UnCut South Movie HD ESub [720p]
 https://pixeldrain.dev/api/file/1rgsA7yS?download
+#EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5845.png"  group-title="🎬 new 4k",Nowhere (2023) (Hindi + English) Dual Audio Hollywood Movie HD ESub
+https://pixeldrain.dev/api/file/odWs89At?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5951.png"  group-title="🎬 new 4k",Dum (Happy) (2006) (Hindi + Telugu) Dual Audio UnCut South Movie HD ESub [720p]
 https://pixeldrain.dev/api/file/wHcwWF4K?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5946.png"  group-title="🎬 new 4k",Raj Mahal 3 (Dhilluku Dhuddu) (2016) (Hindi + Tamil) Dual Audio UnCut South Movie HD ESub [720p]
