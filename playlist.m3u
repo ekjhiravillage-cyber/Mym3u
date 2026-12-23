@@ -1,7 +1,7 @@
 #EXTM3U
 #EXTM3U
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031218/1797495556818945_NZ-W_vs_BAN-W_3rd-ODI_live_landscape_thumb.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", 3rd ODI - 23 Dec 2026 [ENG] - Bangladesh Women's Tour of New Zealand 2026
-https://sonyeventsglobal.akamaized.net/hls/live/2120307/criclive2212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798030833~acl=/*~id=69803044858430078569439093026587~hmac=c3d0a7458e5c2713e9d2ae476fb2454f9fe7acb11148174528590f150a76263f
+https://sonyeventsglobal.akamaized.net/hls/live/2120307/criclive2212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798031439~acl=/*~id=08415701433249563363534529244919~hmac=5e54aa0068ce29b1a4543ab913692b6cf360816fa9e176495428ec6e7c1407fa
 #EXTINF:-1 tvg-id="4250624" tvg-name="Det Vs Ny" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/7_web.png" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Det Vs Ny
 https://in-mc-vod.fancode.com/mumbai/4250624_english_hls_f10b9aaed776809_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 tvg-id="B0HW4KT8KB" tvg-name="South Florida vs. Charleston" tvg-logo="https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.d5d255c7-e5a1-4237-9b80-521c8b78d66f/3/BOXART-16X9/en-US/1920x1080._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMpng_.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", South Florida vs. Charleston [prime]
@@ -31,11 +31,9 @@ https://dishmt.slivcdn.com/hls/live/2020594/SONYSIXSD/master.m3u8?hdnea=exp=1798
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=728e8be7d3992774a0e9a750ebdc8d25:d9e0147519e69f5c2f6f2c95c9a692f8
 https://dash-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/auyra4hogh/out/v1/8a65ca4206e84347882b0c14e59e1448/cenc.mpd
-#EXTINF:-1 tvg-id="wrestling-1" tvg-logo="https://watchwrestling.re/wp-content/uploads/2022/12/Watch-WWE-NxT-Live-2022.webp" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",WWE NxT 12/22/26 – 22nd December 2026 [Stream 1 HD]
-https://hugh-cdn.fromthyheart.site/dailymotion/live/playlist/4.m3u8
-#EXTINF:-1 tvg-id="wrestling-2" tvg-logo="https://watchwrestling.re/wp-content/uploads/2022/12/Watch-WWE-NxT-Live-2022.webp" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",WWE NxT 12/22/26 – 22nd December 2026 [Stream 3 HD]
+#EXTINF:-1 tvg-id="wrestling-1" tvg-logo="https://watchwrestling.re/wp-content/uploads/2022/12/Watch-WWE-NxT-Live-2022.webp" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",WWE NxT 12/22/26 – 22nd December 2026 [Stream 3 HD]
 https://less.fromthyheart.site/dailymotion/live/playlist/2.m3u8
-#EXTINF:-1 tvg-id="wrestling-3" tvg-logo="https://watchwrestling.re/wp-content/uploads/2022/12/Watch-WWE-NxT-Live-2022.webp" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",WWE NxT 12/22/26 – 22nd December 2026 [Stream 4 FHD]
+#EXTINF:-1 tvg-id="wrestling-2" tvg-logo="https://watchwrestling.re/wp-content/uploads/2022/12/Watch-WWE-NxT-Live-2022.webp" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",WWE NxT 12/22/26 – 22nd December 2026 [Stream 4 FHD]
 https://less.fromthyheart.site/dailymotion/live/playlist/1.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/cricket.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",New Zealand (W) – Bangladesh (W)
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?154g44p453tlr49sqjyd/index.m3u8
