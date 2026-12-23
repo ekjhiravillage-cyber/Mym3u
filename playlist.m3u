@@ -1,5 +1,13 @@
 #EXTM3U
 #EXTM3U
+#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/1176/1783001141176-h",Liverpool v Brighton &amp; Hove Albion-Premier League: Match Highlights
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=ae3b1efc6eee47fa90e0360b16ad0000:3c8be3ec7a4e4ab6994725420d95f971
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest.type=mpd
+#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)
+#EXTHTTP:{"Cookie":"hdntl=exp=1798027270~acl=%2f*~id=786ca3b6c3146b10c18aa9e48610ff86~data=hdntl~hmac=cf6f4f3fa6b210a722f18f1cce9f35e758b7cd8c0fcc9c1fb36763b7b1007f59","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
+https://livetv.hotstar.com/mp1/gec-india-1540068723/bf078703201f419b89e87fedda08b8f1/index.mpd
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/cricket.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",New Zealand (W) – Bangladesh (W)
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?154g44p453tlr49sqjyd/index.m3u8
 #EXTINF:-1 group-title="✨New Movies" tvg-logo="https://cdn.mos.cms.futurecdn.net/v2/t:0,l:240,cw:1440,ch:1080,q:80,w:1440/zMnisVnhSCtr7rVGXqGLqn.jpg",Avengers Doomsday (1080) dvd preview
@@ -476,6 +484,10 @@ https://pixeldrain.dev/api/file/MtENafZz?download
 https://pixeldrain.dev/api/file/DLJ55SUh?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5913.png"  group-title="🎬 new 4k",Main Ladega (2026) Bollywood Hindi Movie HD ESub
 https://pixeldrain.dev/api/file/UeGpeQ7t?download
+#EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5908.png"  group-title="🎬 new 4k",Vadam (2026) (Hindi + Tamil) Dual Audio UnCut South Movie HD ESub [720p]
+https://pixeldrain.dev/api/file/rLgryhrU?download
+#EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5898.png"  group-title="🎬 new 4k",I Would Rather Die S01 (2026) (Hindi + English) Dual Audio Completed Web Series HEVC ESub [720p]
+https://pixeldrain.dev/api/file/XzFdUMqU?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5888.png"  group-title="🎬 new 4k",Romanchakam (2026) (Hindi + Telugu) Dual Audio UnCut South Movie HD ESub [720p]
 https://pixeldrain.dev/api/file/j1Nf9YFL?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_2152.png?dl1"  group-title="🎬 new 4k",Monster (2022) (Hindi + Malayalam) Dual Audio UnCut South Movie HD ESub
