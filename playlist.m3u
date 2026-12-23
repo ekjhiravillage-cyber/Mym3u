@@ -29,7 +29,7 @@ https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd
 #KODIPROP:inputstream.adaptive.manifest.type=mpd
 https://wbd.skandha.tv/EuroSport/EuroSport.isml/.mpd
 #EXTINF:-1 tvg-name="Sony Sports 3 Hindi" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/24_274.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Live-Jharkhand Vanguard vs. Malwa Royals-Indian Softball Cricket
-https://dishmt.slivcdn.com/hls/live/2020592/TEN3SD/master.m3u8?hdnea=exp=1798026133~acl=/*~id=08885552411716503871796521342209~hmac=bbf5430ec3f05f5d4b2c6c6f6fc84f7cfb48b597d5e70cf546e2e98199088e13
+https://dishmt.slivcdn.com/hls/live/2020592/TEN3SD/master.m3u8?hdnea=exp=1798062266~acl=/*~id=38896371359449231131333604877128~hmac=03f058460ff4d2fce7ef1d140f4911b6275b303967e2075b5f9c35e41c7433a0
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/cricket.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Adelaide Strikers – Sydney Thunder
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?kd84hj7165bdgh43fmg3/index.m3u8
 #EXTINF:-1 group-title="✨New Movies" tvg-logo="https://cdn.mos.cms.futurecdn.net/v2/t:0,l:240,cw:1440,ch:1080,q:80,w:1440/zMnisVnhSCtr7rVGXqGLqn.jpg",Avengers Doomsday (1080) dvd preview
@@ -570,6 +570,12 @@ https://pixeldrain.dev/api/file/WTBAFjmi?download
 https://pixeldrain.dev/api/file/p2pvbZfA?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5899.png"  group-title="🎬 new 4k",Vishwaguru (2025) Bollywood Hindi Movie HD ESub
 https://pixeldrain.dev/api/file/bkytuMpE?download
+#EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5881.png"  group-title="🎬 new 4k",Nenu Local (Super Khiladi 4) (2017) South Hindi UnCut Movie HD ESub [720p]
+https://pixeldrain.dev/api/file/9Z3ZXPyM?download
+#EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5880.png"  group-title="🎬 new 4k",Hokum (2026) (Hindi + English) Dual Audio Hollywood Movie HD ESub [720p]
+https://pixeldrain.dev/api/file/cz93pTEF?download
+#EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5879.png"  group-title="🎬 new 4k",The Woman in the Yard (2025) (Hindi + English) Dual Audio Hollywood Movie HD ESub
+https://pixeldrain.dev/api/file/rTbS6YjB?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5837.png"  group-title="🎬 new 4k",The India Story (2026) Bollywood Hindi Movie HD ESub
 https://pixeldrain.dev/api/file/mwXC3271?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5961.png"  group-title="🎬 new 4k",Maaveeran (2023) (Hindi + Tamil) Dual Audio UnCut South Movie HD ESub [720p]
