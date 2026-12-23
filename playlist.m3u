@@ -2,6 +2,8 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="4251276" tvg-name="Sydney Thunder Vs Adelaide Strikers" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251276_53175_STR_THU_fc-app_1797426127097.jpg" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Sydney Thunder Vs Adelaide Strikers
 https://in-mc-vod.fancode.com/mumbai/4251276_english_hls_b7bb1a075c56134_7ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#EXTINF:-1 tvg-id="4251661" tvg-name="Ganga Warriors Vs Roorkee Striker" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/harimini.png" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Ganga Warriors Vs Roorkee Striker
+https://in-mc-vod.fancode.com/mumbai/4251661_english_hls_39efcaf8e577373_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 tvg-id="B0HSWYYRVH" tvg-name="Big Bash League 2026-27 - 10th Match - Adelaide Strikers vs Sydney Thunder" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.a401dac8-dbda-4a14-a4bf-3326fc5d6b37/2/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", Big Bash League 2026-27 - 10th Match - Adelaide Strikers vs Sydney Thunder [cricbuz]
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -873,8 +875,6 @@ https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_6
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030577/1796315713018837_AsiaCup27_promo_landscape_thumb.jpg" group-title="✨Upcoming Events✨", Upcoming - DP World Asia Cup 2027 | 23 Dec Upcoming
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000026531/1792220168107930_Indian_Super_League_Football_Landscape_Thumb_Dated.jpg" group-title="✨Upcoming Events✨", Upcoming - MG Indian Super League 2026-27 | 23 Dec Upcoming
-https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/harimini.png" group-title="✨Upcoming Events✨", Ganga Warriors vs Roorkee Striker (Haridwar T20 League 2026) | 04:00:00 PM 23-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251685_53196_ACM_SER_fc-Web.jpg" group-title="✨Upcoming Events✨", ACME vs Seven Rings (BCB D3 Trophy T20 2026-27) | 06:00:00 PM 23-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
