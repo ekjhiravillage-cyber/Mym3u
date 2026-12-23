@@ -1,5 +1,9 @@
 #EXTM3U
 #EXTM3U
+#EXTINF:-1 tvg-id="4251276" tvg-name="Sydney Thunder Vs Adelaide Strikers" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251276_53175_STR_THU_fc-app_1797426127097.jpg" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Sydney Thunder Vs Adelaide Strikers
+https://in-mc-vod.fancode.com/mumbai/4251276_english_hls_b7bb1a075c56134_7ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://tv.assets.pressassociation.io/bce8dbd4-86a3-569b-aea0-e8c7ddad8f5c.jpg",Live Big Bash League
+https://crimson-dew-93bb.prtstream.workers.dev/?url=https%3A%2F%2Fbl.rutube.ru%2Flivestream%2F7c13a51576b9ff2601f08f5d57dd5169%2Findex.m3u8%3Fs%3DESeK2qWTROnqUU-EqdtYBw%26e%3D2075227853%26scheme%3Dhttps
 #EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPmrDTFULS06Piyyf6jVUULReD8DPSFDL52Spf3yNH6RBmW__2rRv1lB0y&s=10",Live-Adelaide Strikers vs. Sydney Thunder-Big Bash League Cricket
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814
@@ -12,8 +16,6 @@ https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest.type=mpd
 https://wbd.skandha.tv/EuroSport/EuroSport.isml/.mpd
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/cricket.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",New Zealand (W) – Bangladesh (W)
-https://prtstream-sports-channel.poonamchouhan076.workers.dev/?154g44p453tlr49sqjyd/index.m3u8
 #EXTINF:-1 group-title="✨New Movies" tvg-logo="https://cdn.mos.cms.futurecdn.net/v2/t:0,l:240,cw:1440,ch:1080,q:80,w:1440/zMnisVnhSCtr7rVGXqGLqn.jpg",Avengers Doomsday (1080) dvd preview
 https://pixeldrain.dev/api/file/a67XrJWM?download
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HZ6NUAEXYAA0b6U.jpg" group-title="✨New Movies",The Great Indian Kapil Show (2026) Season 5 Episode 13 (Netflix)
@@ -514,6 +516,8 @@ https://pixeldrain.dev/api/file/Kc6g1Ma9?download
 https://pixeldrain.dev/api/file/AVy1ZEdM?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6007.png"  group-title="🎬 new 4k",Pani (2024) (Hindi + Malayalam) Dual Audio UnCut South Movie HD ESub [720p]
 https://pixeldrain.dev/api/file/WTBAFjmi?download
+#EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5899.png"  group-title="🎬 new 4k",Vishwaguru (2025) Bollywood Hindi Movie HD ESub [720p]
+https://pixeldrain.dev/api/file/kNYyGR2n?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5837.png"  group-title="🎬 new 4k",The India Story (2026) Bollywood Hindi Movie HD ESub
 https://pixeldrain.dev/api/file/mwXC3271?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5961.png"  group-title="🎬 new 4k",Maaveeran (2023) (Hindi + Tamil) Dual Audio UnCut South Movie HD ESub [720p]
