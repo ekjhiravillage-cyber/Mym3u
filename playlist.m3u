@@ -1,7 +1,7 @@
 #EXTM3U
 #EXTM3U
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031218/1797495556818945_NZ-W_vs_BAN-W_3rd-ODI_live_landscape_thumb.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", 3rd ODI - 23 Dec 2026 [ENG] - Bangladesh Women's Tour of New Zealand 2026
-https://sonyeventsglobal.akamaized.net/hls/live/2120307/criclive2212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798033862~acl=/*~id=31499059603984742970193636718579~hmac=9f71f2c3f206e52413b3e38d01742f59907424c27c80def8f749756175c1f0aa
+https://sonyeventsglobal.akamaized.net/hls/live/2120307/criclive2212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798034469~acl=/*~id=72410239403596606815206938416496~hmac=58157370d5d60c6463ce3b2ea0cf010b85ecb076e7886bd4de7372f55f8690bc
 #EXTINF:-1 tvg-id="4250624" tvg-name="Det Vs Ny" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/7_web.png" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Det Vs Ny
 https://in-mc-vod.fancode.com/mumbai/4250624_english_hls_f10b9aaed776809_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 tvg-id="B0HW4KT8KB" tvg-name="South Florida vs. Charleston" tvg-logo="https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.d5d255c7-e5a1-4237-9b80-521c8b78d66f/3/BOXART-16X9/en-US/1920x1080._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMpng_.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", South Florida vs. Charleston [prime]
@@ -23,6 +23,14 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/jblnx1yys1/
 #KODIPROP:inputstream.adaptive.manifest.type=mpd
 #EXTHTTP:{"Cookie":"hdntl=exp=1797745428~acl=%2f*~id=ab405d25cbb27ddc0cda6148b5f04321~data=hdntl~hmac=a5e0d1d5dcd189151f8e575fdafab7e268e6062e353396aa773a2d75cae720c9","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
+#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/1176/1783001141176-h",Liverpool vs. Manchester City-Premier League Highlights
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=ae3b1efc6eee47fa90e0360b16ad0000:3c8be3ec7a4e4ab6994725420d95f971
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest.type=mpd
+#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)
+#EXTHTTP:{"Cookie":"hdntl=exp=1798027270~acl=%2f*~id=786ca3b6c3146b10c18aa9e48610ff86~data=hdntl~hmac=cf6f4f3fa6b210a722f18f1cce9f35e758b7cd8c0fcc9c1fb36763b7b1007f59","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
+https://livetv.hotstar.com/mp1/gec-india-1540068723/bf078703201f419b89e87fedda08b8f1/index.mpd
 #EXTINF:-1 tvg-id="amzn1.dv.gti.4f31e30f-8b86-44dc-ae75-86c93d987f65" tvg-name="3rd ODI - 23 Dec 2026" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.4f31e30f-8b86-44dc-ae75-86c93d987f65/2/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",3rd ODI - 23 Dec 2026
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -85,6 +93,8 @@ https://speedostream1.com/embed-x5srpt8xjrsc.html
 https://speedostream1.com/embed-ixlsls3erbo7.html
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6137.png"  group-title="🎬 new 4k",Scene (2026) (Hindi + Tamil) Dual Audio UnCut South Movie HD ESub [720p]
 https://pixeldrain.dev/api/file/yRQ1Y5C7?download
+#EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6111.png"  group-title="🎬 new 4k",Aadarsha Kutumbam House No 47 - AK47 (2026) (Hindi + Telugu) Dual Audio UnCut South Movie HD ESub [720p]
+https://pixeldrain.dev/api/file/PPjNDVPz?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6175.png"  group-title="🎬 new 4k",Campus Beats S07 (2026) Hindi Completed Web Series HEVC ESub
 https://pixeldrain.dev/api/file/umqvZMcK?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6174.png"  group-title="🎬 new 4k",Fall 2 - Deadpoint (2026) (Hindi + English) Dual Audio Hollywood Movie BluRay HD ESub
@@ -209,6 +219,8 @@ https://pixeldrain.dev/api/file/gzxHamTq?download
 https://pixeldrain.dev/api/file/yrZw57sR?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6097.png"  group-title="🎬 new 4k",Mayookha (2026) (Hindi + Telugu) Dual Audio UnCut South Movie HD ESub
 https://pixeldrain.dev/api/file/hgs79WNX?download
+#EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6093.png"  group-title="🎬 new 4k",Son Of (2026) (Hindi + Telugu) Dual Audio UnCut South Movie HD ESub [720p]
+https://pixeldrain.dev/api/file/Ug5knAnw?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6081.png"  group-title="🎬 new 4k",Anbil Avan (2026) (Hindi + Tamil) Dual Audio UnCut South Movie HD ESub [720p]
 https://pixeldrain.dev/api/file/rBFfd8Em?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6086.png"  group-title="🎬 new 4k",Teen Tigada S01 (2026) Hindi Completed Web Series HEVC ESub
@@ -7350,7 +7362,7 @@ https://prod-linear-media.toffeelive.com/cdn/live/euro_sports_hd/playlist.m3u8?e
 #EXTINF:-1 tvg-id="-Xz3PJwBcqxnFHJBDAlE" tvg-name="Mohona TV" tvg-logo="https://assets-prod.services.toffeelive.com/-Xz3PJwBcqxnFHJBDAlE/posters/fecea361-8b60-4aeb-a530-6e27eee8178a.png" group-title="🇧🇩BD User",Mohona TV
 https://prod-linear-media.toffeelive.com/cdn/live/mohona_tv/playlist.m3u8?edge-cache-token=Expires=1797993023~Starts=1797989423~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=FThL-iBuyQDbHgxrU0adCzZBc-XDXlXl5gk0U8uYN_M9lZHKAQtYnuQIKMNEo2Jo5DkLMScaE-SEGsnZ2Q3pAA
 #EXTINF:-1 tvg-id="1090560452_ENG" tvg-name="3rd ODI - 23 Dec 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031218/1797495556818945_NZ-W_vs_BAN-W_3rd-ODI_live_landscape_thumb.jpg" group-title="🇧🇩BD User",3rd ODI - 23 Dec 2026 [ENG]
-https://sonyeventsglobal.akamaized.net/hls/live/2120307/criclive2212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798030227~acl=/*~id=54930619970512717600187246732137~hmac=5c54b84504748317e6a6a520637100c5772d91065f93425314f35768a3d71e99
+https://sonyeventsglobal.akamaized.net/hls/live/2120307/criclive2212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798033862~acl=/*~id=31499059603984742970193636718579~hmac=9f71f2c3f206e52413b3e38d01742f59907424c27c80def8f749756175c1f0aa
 #EXTINF:-1 tvg-id="019de785-3984-7c6c-b734-30d6bb22b3b8" tvg-name="Ananda TV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_fb867854a7203c153946b83ab4e972e6_playmist_ananda_tv_400x400.jpg" group-title="🇧🇩BD User",Ananda TV
 https://tvsen6.aynaott.com/LeUAsthsyhAsdfdBf/index.m3u8
 #EXTINF:-1 tvg-id="019de785-396e-7c75-b530-cb197f010279" tvg-name="Asian TV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_a5ac9561e182c07073e46bc30b3c8cab_playmist_asian_tv.png" group-title="🇧🇩BD User",Asian TV
