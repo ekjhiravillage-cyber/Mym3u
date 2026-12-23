@@ -1,7 +1,7 @@
 #EXTM3U
 #EXTM3U
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031218/1797495556818945_NZ-W_vs_BAN-W_3rd-ODI_live_landscape_thumb.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", 3rd ODI - 23 Dec 2026 [ENG] - Bangladesh Women's Tour of New Zealand 2026
-https://sonyeventsglobal.akamaized.net/hls/live/2120307/criclive2212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798040533~acl=/*~id=55332640277287906020452632201465~hmac=c3780606ea551046c0725662403aa34d0b20e913c4c193979e76d753cad4df26
+https://sonyeventsglobal.akamaized.net/hls/live/2120307/criclive2212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798041139~acl=/*~id=21583210852730737535207666519918~hmac=560ec0496e76f8cb7d91ad9c18d2c32f12320a2c90d5ae299e6f3e880f1f94b7
 #EXTINF:-1 tvg-id="B0HCCSDLHM" tvg-name="Unknown Match" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.3f789843-dd4b-4ca4-a7f8-715c7da30e7f/2/CAROUSEL-BACKGROUND-8X3/en-US/3840x1440._UR3840,1440_SX2160_FMpng_.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", Unknown Match [prime]
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -481,6 +481,10 @@ https://pixeldrain.dev/api/file/URrk5hQ7?download
 https://pixeldrain.dev/api/file/kZJf487s?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5931.png"  group-title="🎬 new 4k",Adbhut (2024) Bollywood Hindi Movie HD ESub
 https://pixeldrain.dev/api/file/5gELxibZ?download
+#EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5930.png"  group-title="🎬 new 4k",Reporting Live (2026) Bollywood Hindi Movie HD ESub [720p]
+https://pixeldrain.dev/api/file/9Ba4KUoU?download
+#EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5927.png"  group-title="🎬 new 4k",Eyes S01 (2026) South Hindi Completed Web Series HEVC ESub [720p]
+https://pixeldrain.dev/api/file/UiAkjt2n?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5935.png"  group-title="🎬 new 4k",You Me And Tuscany (2026) (Hindi + English) Dual Audio Hollywood Movie BluRay HD ESub
 https://pixeldrain.dev/api/file/cyWuReHK?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5925.png"  group-title="🎬 new 4k",Saale Aashiq (2025) Bollywood Hindi Movie HD ESub [720p]
@@ -769,9 +773,9 @@ https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_6
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Saudi-Super-cup-Final-Web.png" group-title="✨Upcoming Events✨", Al-Ahli Saudi FC vs Al-Nassr FC (Saudi Super Cup 2026) | 09:30:00 PM 23-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251686_53196_WAL_FRT_fc-Web.jpg" group-title="✨Upcoming Events✨", Walton vs Fortune (BCB D3 Trophy T20 2026-27) | 10:30:00 AM 24-12-
-https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251277_53175_REN_HUR_fc-web_1797426126349.jpg" group-title="✨Upcoming Events✨", Melbourne Renegades vs Hobart Hurricanes (Big Bash League, 2026-27) | 01:45:00 PM 24-12-
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251686_53196_WAL_FRT_fc-Web.jpg" group-title="✨Upcoming Events✨", Walton vs Fortune (BCB D3 Trophy T20 2026-27) | 10:30:00 AM 24-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/7_web.png" group-title="✨Upcoming Events✨", NY vs DET vs Palm Beach Gardens, FL (WTGL 2026) | 05:30:00 AM 24-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
@@ -7388,7 +7392,7 @@ https://prod-linear-media.toffeelive.com/cdn/live/euro_sports_hd/playlist.m3u8?e
 #EXTINF:-1 tvg-id="-Xz3PJwBcqxnFHJBDAlE" tvg-name="Mohona TV" tvg-logo="https://assets-prod.services.toffeelive.com/-Xz3PJwBcqxnFHJBDAlE/posters/fecea361-8b60-4aeb-a530-6e27eee8178a.png" group-title="🇧🇩BD User",Mohona TV
 https://prod-linear-media.toffeelive.com/cdn/live/mohona_tv/playlist.m3u8?edge-cache-token=Expires=1798000228~Starts=1797996628~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=QvOtiNKxk13qcnPjaIm-3l7u-vjyxpjUgiz_uTbmHIHptF-yQr5tflB78mKHpBd2GY0EPrYuRtA2SMuyhYrGCQ
 #EXTINF:-1 tvg-id="1090560452_ENG" tvg-name="3rd ODI - 23 Dec 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031218/1797495556818945_NZ-W_vs_BAN-W_3rd-ODI_live_landscape_thumb.jpg" group-title="🇧🇩BD User",3rd ODI - 23 Dec 2026 [ENG]
-https://sonyeventsglobal.akamaized.net/hls/live/2120307/criclive2212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798037503~acl=/*~id=32260595679363509046051002793867~hmac=981bca265e24265a73349108a30d2857f6f443cdbf750758b73614df9722056e
+https://sonyeventsglobal.akamaized.net/hls/live/2120307/criclive2212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798041139~acl=/*~id=21583210852730737535207666519918~hmac=560ec0496e76f8cb7d91ad9c18d2c32f12320a2c90d5ae299e6f3e880f1f94b7
 #EXTINF:-1 tvg-id="019de785-3984-7c6c-b734-30d6bb22b3b8" tvg-name="Ananda TV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_fb867854a7203c153946b83ab4e972e6_playmist_ananda_tv_400x400.jpg" group-title="🇧🇩BD User",Ananda TV
 https://tvsen6.aynaott.com/LeUAsthsyhAsdfdBf/index.m3u8
 #EXTINF:-1 tvg-id="019de785-396e-7c75-b530-cb197f010279" tvg-name="Asian TV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_a5ac9561e182c07073e46bc30b3c8cab_playmist_asian_tv.png" group-title="🇧🇩BD User",Asian TV
