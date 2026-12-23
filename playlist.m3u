@@ -1,9 +1,9 @@
 #EXTM3U
 #EXTM3U
-#EXTINF:-1 tvg-id="4251276" tvg-name="Sydney Thunder Vs Adelaide Strikers" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251276_53175_STR_THU_fc-app_1797426127097.jpg" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Sydney Thunder Vs Adelaide Strikers
-https://in-mc-vod.fancode.com/mumbai/4251276_english_hls_b7bb1a075c56134_7ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 tvg-id="4251661" tvg-name="Ganga Warriors Vs Roorkee Striker" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/harimini.png" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Ganga Warriors Vs Roorkee Striker
 https://in-mc-vod.fancode.com/mumbai/4251661_english_hls_39efcaf8e577373_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#EXTINF:-1 tvg-id="4251685" tvg-name="Acme Vs Seven Rings" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251685_53196_ACM_SER_fc-App.jpg" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Acme Vs Seven Rings
+https://in-mc-vod.fancode.com/mumbai/4251685_english_hls_92d468b59966895_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 tvg-id="B0HSWYYRVH" tvg-name="Big Bash League 2026-27 - 10th Match - Adelaide Strikers vs Sydney Thunder" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.a401dac8-dbda-4a14-a4bf-3326fc5d6b37/2/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", Big Bash League 2026-27 - 10th Match - Adelaide Strikers vs Sydney Thunder [cricbuz]
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -622,6 +622,8 @@ https://pixeldrain.dev/api/file/gSsoBDkk?download
 https://pixeldrain.dev/api/file/MWki1sLp?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5851.png"  group-title="🎬 new 4k",Toy Story 5 (2026) (Hindi + English) Dual Audio Animated Movie HD ESub
 https://pixeldrain.dev/api/file/uNMMojHr?download
+#EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5847.png"  group-title="🎬 new 4k",Gail Daughtry and the Celebrity Sex Pass (2026) (Hindi + English) Dual Audio Hollywood Movie HD ESub [720p]
+https://pixeldrain.dev/api/file/pRfPEcKC?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5855.png"  group-title="🎬 new 4k",Bebe Main Badmash Banuga (2026) Punjabi Movie HD ESub
 https://pixeldrain.dev/api/file/HWhBrMyP?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5853.png?dl6"  group-title="🎬 new 4k",Beej (2026) Punjabi Movie HD ESub
@@ -788,6 +790,8 @@ https://pixeldrain.dev/api/file/oXfzLpjE?download
 https://pixeldrain.dev/api/file/w5N1u61Q?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5689.png"  group-title="🎬 new 4k",Samara (2023) (Hindi + Malayalam) Dual Audio UnCut South Movie HD ESub [720p]
 https://pixeldrain.dev/api/file/sH7Unqq5?download
+#EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5846.png"  group-title="🎬 new 4k",I Spit on Your Grave 2 (2013) (Hindi + English) Dual Audio Hollywood Movie BluRay HD ESub [720p]
+https://pixeldrain.dev/api/file/17Vvz1R8?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5694.png"  group-title="🎬 new 4k",Kudiyan Shehar Diyan (2026) Panjabi Movie HD ESub [720p]
 https://pixeldrain.dev/api/file/N8xwH266?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5672.png"  group-title="🎬 new 4k",Welcome to the Jungle (2026) Bollywood Hindi Movie HD ESub
@@ -915,8 +919,6 @@ https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_6
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030577/1796315713018837_AsiaCup27_promo_landscape_thumb.jpg" group-title="✨Upcoming Events✨", Upcoming - DP World Asia Cup 2027 | 23 Dec Upcoming
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000026531/1792220168107930_Indian_Super_League_Football_Landscape_Thumb_Dated.jpg" group-title="✨Upcoming Events✨", Upcoming - MG Indian Super League 2026-27 | 23 Dec Upcoming
-https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251685_53196_ACM_SER_fc-Web.jpg" group-title="✨Upcoming Events✨", ACME vs Seven Rings (BCB D3 Trophy T20 2026-27) | 06:00:00 PM 23-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251277_53175_REN_HUR_fc-web_1797426126349.jpg" group-title="✨Upcoming Events✨", Melbourne Renegades vs Hobart Hurricanes (Big Bash League, 2026-27) | 01:45:00 PM 24-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
