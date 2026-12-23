@@ -2,6 +2,8 @@
 #EXTM3U
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031218/1797495556818945_NZ-W_vs_BAN-W_3rd-ODI_live_landscape_thumb.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", 3rd ODI - 23 Dec 2026 [ENG] - Bangladesh Women's Tour of New Zealand 2026
 https://sonyeventsglobal.akamaized.net/hls/live/2120307/criclive2212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798030227~acl=/*~id=54930619970512717600187246732137~hmac=5c54b84504748317e6a6a520637100c5772d91065f93425314f35768a3d71e99
+#EXTINF:-1 tvg-id="4250624" tvg-name="Det Vs Ny" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/7_web.png" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Det Vs Ny
+https://in-mc-vod.fancode.com/mumbai/4250624_english_hls_f10b9aaed776809_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 tvg-id="B0HW4KT8KB" tvg-name="South Florida vs. Charleston" tvg-logo="https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.d5d255c7-e5a1-4237-9b80-521c8b78d66f/3/BOXART-16X9/en-US/1920x1080._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMpng_.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", South Florida vs. Charleston [prime]
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -718,8 +720,6 @@ https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_6
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251111_53163_YSG_MAT_fc-web.jpg" group-title="✨Upcoming Events✨", Yalla Shabab Giants vs Majees Titans (Oman D20 2026) | 08:30:00 PM 23-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Saudi-Super-cup-Final-Web.png" group-title="✨Upcoming Events✨", Al-Ahli Saudi FC vs Al-Nassr FC (Saudi Super Cup 2026) | 09:30:00 PM 23-12-
-https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/7_web.png" group-title="✨Upcoming Events✨", DET vs NY vs Palm Beach Gardens, FL (WTGL 2026) | 06:30:00 AM 23-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251686_53196_WAL_FRT_fc-Web.jpg" group-title="✨Upcoming Events✨", Walton vs Fortune (BCB D3 Trophy T20 2026-27) | 10:30:00 AM 24-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
