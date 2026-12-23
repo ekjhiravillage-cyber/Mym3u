@@ -7,18 +7,8 @@
 #KODIPROP:inputstream.adaptive.manifest.type=mpd
 #EXTHTTP:{"Cookie":"hdntl=exp=1797745428~acl=%2f*~id=ab405d25cbb27ddc0cda6148b5f04321~data=hdntl~hmac=a5e0d1d5dcd189151f8e575fdafab7e268e6062e353396aa773a2d75cae720c9","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
-#EXTINF:-1 tvg-id="amzn1.dv.gti.4f31e30f-8b86-44dc-ae75-86c93d987f65" tvg-name="3rd ODI - 23 Dec 2026" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.4f31e30f-8b86-44dc-ae75-86c93d987f65/2/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",3rd ODI - 23 Dec 2026
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=728e8be7d3992774a0e9a750ebdc8d25:d9e0147519e69f5c2f6f2c95c9a692f8
-https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/auyra4hogh/out/v1/8a65ca4206e84347882b0c14e59e1448/cenc.mpd
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/cricket.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",New Zealand (W) – Bangladesh (W)
-https://prtstream-sports-channel.poonamchouhan076.workers.dev/?d8a38298674a349f2dcc/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/nhl.jpeg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Anaheim – Vegas
-https://prtstream-sports-channel.poonamchouhan076.workers.dev/?dxndda6o14w675yv28we/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/nhl.jpeg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Seattle Kraken – San Jose
-https://prtstream-sports-channel.poonamchouhan076.workers.dev/?d84uvq447yuas275abzn/index.m3u8
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?154g44p453tlr49sqjyd/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/nba.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Golden State – Dallas
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?kd84hj7165bdgh43fmg3/index.m3u8
 #EXTINF:-1 group-title="✨New Movies" tvg-logo="https://cdn.mos.cms.futurecdn.net/v2/t:0,l:240,cw:1440,ch:1080,q:80,w:1440/zMnisVnhSCtr7rVGXqGLqn.jpg",Avengers Doomsday (1080) dvd preview
@@ -499,8 +489,14 @@ https://pixeldrain.dev/api/file/xnYrLUj8?download
 https://pixeldrain.dev/api/file/DLJ55SUh?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5888.png"  group-title="🎬 new 4k",Romanchakam (2026) (Hindi + Telugu) Dual Audio UnCut South Movie HD ESub [720p]
 https://pixeldrain.dev/api/file/j1Nf9YFL?download
+#EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_2152.png?dl1"  group-title="🎬 new 4k",Monster (2022) (Hindi + Malayalam) Dual Audio UnCut South Movie HD ESub
+https://pixeldrain.dev/api/file/UQetKsX2?download
+#EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5887.png"  group-title="🎬 new 4k",Ohh My Dog (2026) Bollywood Hindi Movie HD ESub [720p]
+https://pixeldrain.dev/api/file/AVy1ZEdM?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6007.png"  group-title="🎬 new 4k",Pani (2024) (Hindi + Malayalam) Dual Audio UnCut South Movie HD ESub [720p]
 https://pixeldrain.dev/api/file/WTBAFjmi?download
+#EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5837.png"  group-title="🎬 new 4k",The India Story (2026) Bollywood Hindi Movie HD ESub
+https://pixeldrain.dev/api/file/mwXC3271?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5961.png"  group-title="🎬 new 4k",Maaveeran (2023) (Hindi + Tamil) Dual Audio UnCut South Movie HD ESub [720p]
 https://pixeldrain.dev/api/file/1rgsA7yS?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5946.png"  group-title="🎬 new 4k",Raj Mahal 3 (Dhilluku Dhuddu) (2016) (Hindi + Tamil) Dual Audio UnCut South Movie HD ESub [720p]
