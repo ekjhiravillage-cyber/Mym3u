@@ -2,6 +2,10 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="4250625" tvg-name="Ny Vs Det" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/7_web.png" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Ny Vs Det
 https://in-mc-vod.fancode.com/mumbai/4250625_english_hls_738cfed0a499097_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#EXTINF:-1 tvg-id="wrestling-1" tvg-logo="https://watchwrestling.re/wp-content/uploads/2022/12/AEW-Dynamite-Holiday-Bash-122326-–-23rd-December-2026.webp" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",AEW Dynamite Holiday Bash 12/23/26 – 23rd December 2026 [Stream 1 HD]
+https://hugh-cdn.fromthyheart.site/dailymotion/live/playlist/11.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Brasilia – Franca
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?e216oc7vy5r7lc68pfeh/index.m3u8
 #EXTINF:-1 group-title="✨New Movies" tvg-logo="https://cdn.mos.cms.futurecdn.net/v2/t:0,l:240,cw:1440,ch:1080,q:80,w:1440/zMnisVnhSCtr7rVGXqGLqn.jpg",Avengers Doomsday (1080) dvd preview
 https://pixeldrain.dev/api/file/a67XrJWM?download
 #EXTINF:-1 tvg-logo="https://img.airtel.tv/unsafe/fit-in/260x0/filters:format(webp)/https://xstreamcp-assets-msp.streamready.in/assets/MANORAMAMAX/MOVIE/69d8082c3bbaea4a755f5cbe/images/PORTRAIT/movie-1000x1500-thumbnail-flf83xljv2.jpeg" group-title="✨New Movies",Haal (2025) Hindi Dubbed
