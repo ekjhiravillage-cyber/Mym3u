@@ -42,18 +42,12 @@ https://livetv.hotstar.com/mp2/gec-india-1540068334/3468fd902b12418598cabe63585e
 #EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)
 #EXTHTTP:{"Cookie":"hdntl=exp=1798200071~acl=%2f*~id=b8c8869aae70a8b57df847498729f3a4~data=hdntl~hmac=c4e54b52af752114a679803fb162e73a9b2ea3df3aeb215006326c9db67754c7","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
 https://livetv.hotstar.com/mp1/gec-india-1540065782/fce958099ca84fc3b980e651a4a668a8/index.mpd
-#EXTINF:-1 tvg-id="B0HVPMM585" tvg-name="India vs. Sri Lanka" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.5b6982da-42e1-4ab0-9758-7fba682d9159/3/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", India vs. Sri Lanka [cricbuz]
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0715129714edf048e953ce89d53f53db:ebbd9f709f4748b8e21a947098f54e5f
-https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/1sdmi9lmmy/out/v1/079f8e0c6699442c9de4ad5c5bbd3f35/cenc.mpd
 #EXTINF:-1 tvg-id="B0HVPMM585" tvg-name="India vs. Sri Lanka" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.5b6982da-42e1-4ab0-9758-7fba682d9159/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", India vs. Sri Lanka [prime]
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=0715129714edf048e953ce89d53f53db:ebbd9f709f4748b8e21a947098f54e5f
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/1sdmi9lmmy/out/v1/079f8e0c6699442c9de4ad5c5bbd3f35/cenc.mpd
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/1sdmi9lmmy/out/v1/079f8e0c6699442c9de4ad5c5bbd3f35/cenc.mpd
 #EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/2523/1783001062523-h",Liverpool v Tottenham Hotspur-Premier League: Match Highlights
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=f718ac1c70414b7ead6ebffa05fa0000:7b3a3cb3eda946de88aa44bbaaa179bb
@@ -76,12 +70,12 @@ https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/fave
 https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/5rvhnrd7j9/out/v1/619ab93525ab44698e95c740306e9e04/cenc.mpd
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/cricket.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",India – Sri Lanka
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?154g44p453tlr49sqjyd/index.m3u8
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Lada Tl – Avtomobilist
-https://prtstream-sports-channel.poonamchouhan076.workers.dev/?4k2uvg30stndnj70d10h/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/tr.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Trabzonspor – Sebat Genclikspor
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?mggna9z8vu5tya4nr0wm/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Lokomotiv – CSKA
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?yq167vm2kac0fuv5bj93/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/tr.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Besiktas – Eskisehirspor
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?yr168x1669ki24l83nci/index.m3u8
 #EXTINF:-1 tvg-logo="https://img.airtel.tv/unsafe/fit-in/260x0/filters:format(webp)/https://xstreamcp-assets-msp.streamready.in/assets/MANORAMAMAX/MOVIE/69d8082c3bbaea4a755f5cbe/images/PORTRAIT/movie-1000x1500-thumbnail-flf83xljv2.jpeg" group-title="✨New Movies",Haal (2025) Hindi Dubbed
 https://speedostream1.com/embed-751i5jwa9spg.html
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BNmRhZmJhYjMtYTMwMi00Y2EyLWExMTktMTQ2MDI1YTZhODIzXkEyXkFqcGc@._V1_FMjpg_UY640_.jpg" group-title="✨New Movies",Pluto (2026) Hindi Dubbed
@@ -5541,7 +5535,7 @@ https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc0642156
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=0715129714edf048e953ce89d53f53db:ebbd9f709f4748b8e21a947098f54e5f
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/1sdmi9lmmy/out/v1/079f8e0c6699442c9de4ad5c5bbd3f35/cenc.mpd
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/1sdmi9lmmy/out/v1/079f8e0c6699442c9de4ad5c5bbd3f35/cenc.mpd
 #EXTINF:-1 tvg-id="ten_cricket_hd" tvg-name="Ten Cricket HD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_02acdeae59c623909174fee5049a47ae_goplay_ten_ckt_logo.png",Ten Cricket HD
 https://drk6xq0vhn.gpcdn.net/hls/ten_cricket_hd.m3u8
 #EXTINF:-1 tvg-id="sony_sports_ten_5_hd" tvg-name="Sony Sports Ten 5 HD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2025/11/09/images_35c210582ce0f2725636ea0b92623692_goplay_thumbnail_0008_sony_sports_ten_5_hd.jpg",Sony Sports Ten 5 HD
