@@ -63,7 +63,7 @@ https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/1sdmi9lmm
 #KODIPROP:inputstream.adaptive.manifest.type=mpd
 #EXTHTTP:{"Cookie":"hdntl=exp=1797745428~acl=%2f*~id=ab405d25cbb27ddc0cda6148b5f04321~data=hdntl~hmac=a5e0d1d5dcd189151f8e575fdafab7e268e6062e353396aa773a2d75cae720c9","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
-#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://img10.hotstar.com/image/upload/f_auto,q_90,w_1920/sources/r1/cms/prod/7430/567430-h",Live-T20 International: India vs. Sri Lanka-Cricket Mid Show
+#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://img10.hotstar.com/image/upload/f_auto,q_90,w_1920/sources/r1/cms/prod/7430/567430-h",Live-2nd T20: India vs. Sri Lanka-T20 Cricket
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=b7cdde012ce04e90a08b90622e020000:13603245acab444faef6cab5198de55f
 #KODIPROP:inputstream=inputstream.adaptive
@@ -71,7 +71,7 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1
 #EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)
 #EXTHTTP:{"Cookie":"hdntl=exp=1798156867~acl=%2f*~id=57a977b44bacbd081e437f5e41ccd9ed~data=hdntl~hmac=5350f2cd4fcc74228bdc53bbe124cdf7e4617d3891233be965aba9c535ea7925","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
 https://livetv.hotstar.com/mp1/gec-india-1540065782/fce958099ca84fc3b980e651a4a668a8/index.mpd
-#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://img10.hotstar.com/image/upload/f_auto,q_90,w_1920/sources/r1/cms/prod/7433/567433-h",Live-T20 International: India vs. Sri Lanka-Cricket Mid Show
+#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://img10.hotstar.com/image/upload/f_auto,q_90,w_1920/sources/r1/cms/prod/7433/567433-h",Live-2nd T20: India vs. Sri Lanka-T20 Cricket
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=81872faa1d6b45fa9045cdeb2e310000:9b88168e61274587a471962c46b94675
 #KODIPROP:inputstream=inputstream.adaptive
@@ -87,14 +87,6 @@ https://livetv.hotstar.com/mp1/gec-india-1540065788/fa6a4f0005ef4f90ab24484d165b
 #EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)
 #EXTHTTP:{"Cookie":"hdntl=exp=1798156867~acl=%2f*~id=57a977b44bacbd081e437f5e41ccd9ed~data=hdntl~hmac=5350f2cd4fcc74228bdc53bbe124cdf7e4617d3891233be965aba9c535ea7925","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
 https://livetv.hotstar.com/mp2/gec-india-1540073624/4a56d383d1074f3d908a7f9b7a3321f1/index.mpd
-#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/7266/1783001217266-h",Liverpool vs. Arsenal-Premier League Highlights
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=9bced3f4d794419e99012ad6c1090000:c4c7f22fc71445c28ea15cb3fdb1b3be
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest.type=mpd
-#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)
-#EXTHTTP:{"Cookie":"hdntl=exp=1798156867~acl=%2f*~id=57a977b44bacbd081e437f5e41ccd9ed~data=hdntl~hmac=5350f2cd4fcc74228bdc53bbe124cdf7e4617d3891233be965aba9c535ea7925","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
-https://livetv.hotstar.com/mp2/gec-india-1540068726/07582d46912e46cbb5f802923a0257d1/index.mpd
 #EXTINF:-1 tvg-name="Sony Sports 3 Hindi" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/24_274.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Live-Coral Strikers vs. Jharkhand Vanguard-Indian Softball Cricket
 https://dishmt.slivcdn.com/hls/live/2020592/TEN3SD/master.m3u8?hdnea=exp=1798135568~acl=/*~id=49972770444155431670785398146820~hmac=f8ed817d594a00fc6109ee3c9b3188973d220279e7f7843582f94c5bba3fe590
 #EXTINF:-1 tvg-id="amzn1.dv.gti.7724ae5d-43d9-4bf0-8a8d-8c74cc8a76d5" tvg-name="Kaun Banega Crorepati" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.7724ae5d-43d9-4bf0-8a8d-8c74cc8a76d5/1/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Kaun Banega Crorepati
@@ -1090,6 +1082,78 @@ https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_6
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030577/1796315713018837_AsiaCup27_promo_landscape_thumb.jpg" group-title="✨Upcoming Events✨", Upcoming - DP World Asia Cup 2027 | 24 Dec Upcoming
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000026531/1792220168107930_Indian_Super_League_Football_Landscape_Thumb_Dated.jpg" group-title="✨Upcoming Events✨", Upcoming - MG Indian Super League 2026-27 | 24 Dec Upcoming
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251688_53196_WAL_BLS_fc-Web.jpg" group-title="✨Upcoming Events✨", Walton vs Blue Star (BCB D3 Trophy T20 2026-27) | 05:30:00 PM 25-12-
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Australia-vs-New-Zealand-Test-Series-webl_1797415968505.png" group-title="✨Upcoming Events✨", Australia vs New Zealand (New Zealand tour of Australia, 2026-27) | 05:00:00 AM 26-12-
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251278_53175_SIX_HEA_fc-web_1797426127796.jpg" group-title="✨Upcoming Events✨", Sydney Sixers vs Brisbane Heat (Big Bash League, 2026-27) | 12:35:00 PM 26-12-
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/South-Africa-vs-England-Test-Series-web.png" group-title="✨Upcoming Events✨", South Africa vs England (England tour of South Africa, 2026-27) | 01:30:00 PM 26-12-
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251689_53196_SER_CIB_fc-Web.jpg" group-title="✨Upcoming Events✨", Seven Rings vs Citizens Bank (BCB D3 Trophy T20 2026-27) | 12:00:00 PM 26-12-
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251279_53175_SCO_STA_fc-web_1797426126316.jpg" group-title="✨Upcoming Events✨", Perth Scorchers vs Melbourne Stars (Big Bash League, 2026-27) | 03:45:00 PM 26-12-
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251690_53196_FRT_BLS_fc-Web.jpg" group-title="✨Upcoming Events✨", Fortune vs Blue Star (BCB D3 Trophy T20 2026-27) | 05:30:00 PM 26-12-
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250031_52993_SHF_MIDD_fc-web.jpg" group-title="✨Upcoming Events✨", Sheffield United F.C. vs Middlesbrough F.C. (EFL Championship 2026-27) | 06:00:00 PM 26-12-
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249880_53101_SYW_NJ_fc-Web_1792223294397.jpg" group-title="✨Upcoming Events✨", Western Sydney Wanderers vs Newcastle Jets (A-League 2026-27) | 02:10:00 PM 26-12-
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250032_52993_BLK_BIR_fc-web.jpg" group-title="✨Upcoming Events✨", Blackburn Rovers F.C. vs Birmingham City F.C. (EFL Championship 2026-27) | 08:30:00 PM 26-12-
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_Football-old-copy.jpg" group-title="✨Upcoming Events✨", Peterborough United vs Wycombe Wanderers (League One 2026-27) | 08:30:00 PM 26-12-
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251280_53175_THU_REN_fc-web_1797426126310.jpg" group-title="✨Upcoming Events✨", Sydney Thunder vs Melbourne Renegades (Big Bash League, 2026-27) | 01:45:00 PM 27-12-
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249881_53101_MLC_AFC_fc-Web_1792223292254.jpg" group-title="✨Upcoming Events✨", Melbourne City vs Auckland (A-League 2026-27) | 12:30:00 PM 27-12-
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249882_53101_ADL_CCM_fc-Web_1792223294390.jpg" group-title="✨Upcoming Events✨", Adelaide United vs Central Coast Mariners (A-League 2026-27) | 02:30:00 PM 27-12-
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4248716_53053_ANF_AWS_fc-Web.jpg" group-title="✨Upcoming Events✨", Al-Nassr FC vs Al Wasl F.C. (AFC Champions League Elite 2026-27) | 09:30:00 PM 27-12-
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Golf_FC-Web_1798035176255.png" group-title="✨Upcoming Events✨", BOS vs DET vs  SoFi Center, Florida (TGL Season 3) | 11:30:00 PM 27-12-
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Golf_FC-Web_1798035176255.png" group-title="✨Upcoming Events✨", JUP vs LA vs SoFi Center, Florida (TGL Season 3) | 01:30:00 AM 28-12-
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251281_53175_HEA_STR_fc-web_1797426126262.jpg" group-title="✨Upcoming Events✨", Brisbane Heat vs Adelaide Strikers (Big Bash League, 2026-27) | 01:45:00 PM 28-12-
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251691_53196_ACM_WAL_fc-Web.jpg" group-title="✨Upcoming Events✨", ACME vs Walton (BCB D3 Trophy T20 2026-27) | 12:00:00 PM 28-12-
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251692_53196_FRT_SER_fc-Web.jpg" group-title="✨Upcoming Events✨", Fortune vs Seven Rings (BCB D3 Trophy T20 2026-27) | 05:30:00 PM 28-12-
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249883_53101_SYD_MAC_fc-Web_1792223293132.jpg" group-title="✨Upcoming Events✨", Sydney FC vs Macarthur (A-League 2026-27) | 01:30:00 PM 28-12-
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251282_53175_HUR_STA_fc-web_1797426126438.jpg" group-title="✨Upcoming Events✨", Hobart Hurricanes vs Melbourne Stars (Big Bash League, 2026-27) | 01:45:00 PM 29-12-
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251693_53196_CIB_BLS_fc-Web.jpg" group-title="✨Upcoming Events✨", Blue Star vs Citizens Bank (BCB D3 Trophy T20 2026-27) | 12:00:00 PM 29-12-
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251694_53196_ACM_FRT_fc-Web.jpg" group-title="✨Upcoming Events✨", ACME vs Fortune (BCB D3 Trophy T20 2026-27) | 05:30:00 PM 29-12-
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249884_53101_MLV_WEL_fc-Web_1792223293273.jpg" group-title="✨Upcoming Events✨", Melbourne Victory vs Wellington Phoenix (A-League 2026-27) | 02:15:00 PM 29-12-
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250033_52993_WRX_BLK_fc-web.jpg" group-title="✨Upcoming Events✨", Wrexham A.F.C. vs Blackburn Rovers F.C. (EFL Championship 2026-27) | 11:30:00 PM 29-12-
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250034_52993_SOU_WHU_fc-web.jpg" group-title="✨Upcoming Events✨", Southampton F.C. vs West Ham United (EFL Championship 2026-27) | 01:45:00 AM 30-12-
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251283_53175_SCO_THU_fc-web_1797426126336.jpg" group-title="✨Upcoming Events✨", Perth Scorchers vs Sydney Thunder (Big Bash League, 2026-27) | 01:45:00 PM 30-12-
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251695_53196_SER_WAL_fc-Web.jpg" group-title="✨Upcoming Events✨", Seven Rings vs Walton (BCB D3 Trophy T20 2026-27) | 05:30:00 PM 30-12-
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249885_53101_BRB_PG_fc-Web_1792223292512.jpg" group-title="✨Upcoming Events✨", Brisbane Roar vs Perth Glory (A-League 2026-27) | 02:10:00 PM 30-12-
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251284_53175_STR_STA_fc-web_1797426126390.jpg" group-title="✨Upcoming Events✨", Adelaide Strikers vs Melbourne Stars (Big Bash League, 2026-27) | 01:45:00 PM 31-12-
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251696_53196_CIB_FRT_fc-Web.jpg" group-title="✨Upcoming Events✨", Citizens Bank vs Fortune (BCB D3 Trophy T20 2026-27) | 12:00:00 PM 31-12-
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251697_53196_ACM_BLS_fc-Web.jpg" group-title="✨Upcoming Events✨", Blue Star vs ACME (BCB D3 Trophy T20 2026-27) | 05:30:00 PM 31-12-
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249886_53101_CCM_MLC_fc-Web_1792223294793.jpg" group-title="✨Upcoming Events✨", Central Coast Mariners vs Melbourne City (A-League 2026-27) | 01:30:00 PM 31-12-
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Golf_FC-Web_1798035176255.png" group-title="✨Upcoming Events✨", BAY vs NY vs SoFi Center, Florida (TGL Season 3) | 11:30:00 PM 03-01-2027
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/FC_Default_Tennis-old.jpg" group-title="✨Upcoming Events✨", ATP 250 - Brisbane International Presented by ANZ 2027 vs Brisbane (ATP 250 - Brisbane 2027) | 03:00:00 PM 04-01-2027
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 group-title="Sports" tvg-logo="https://play-lh.googleusercontent.com/er4ksK8s_fxjt_TM-mtCKsxi6PU7JZ7JA3jR5z0t0XvL2nBcI5aqQYkrjw8IAklO_Nip1CnXDd6gd92GeoJwdg",PGA Tour
 https://dbrb49pjoymg4.cloudfront.net/10001/99991281/hls/playlist.m3u8?ads.xumo_channelId=99991281
