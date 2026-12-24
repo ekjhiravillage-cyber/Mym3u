@@ -2,6 +2,8 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="4250625" tvg-name="Ny Vs Det" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/7_web.png" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Ny Vs Det
 https://in-mc-vod.fancode.com/mumbai/4250625_english_hls_738cfed0a499097_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#EXTINF:-1 tvg-id="4250626" tvg-name="Ny Vs Det" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/7_web.png" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Ny Vs Det
+https://in-mc-vod.fancode.com/mumbai/4250626_english_hls_24cec7fc4628049_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPmrDTFULS06Piyyf6jVUULReD8DPSFDL52Spf3yNH6RBmW__2rRv1lB0y&s=10",Live-AEW Dynamite-AEW Dynamite
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814
@@ -1009,8 +1011,6 @@ https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_6
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251686_53196_WAL_FRT_fc-Web.jpg" group-title="✨Upcoming Events✨", Walton vs Fortune (BCB D3 Trophy T20 2026-27) | 12:30:00 PM 24-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251687_53196_ACM_CIB_fc-Web.jpg" group-title="✨Upcoming Events✨", Citizens Bank vs ACME (BCB D3 Trophy T20 2026-27) | 06:00:00 PM 24-12-
-https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/7_web.png" group-title="✨Upcoming Events✨", NY vs DET vs Palm Beach Gardens, FL (WTGL 2026) | 07:30:00 AM 24-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251688_53196_WAL_BLS_fc-Web.jpg" group-title="✨Upcoming Events✨", Walton vs Blue Star (BCB D3 Trophy T20 2026-27) | 06:00:00 PM 25-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
