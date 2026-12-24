@@ -2,8 +2,14 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="4250625" tvg-name="Ny Vs Det" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/7_web.png" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Ny Vs Det
 https://in-mc-vod.fancode.com/mumbai/4250625_english_hls_738cfed0a499097_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-#EXTINF:-1 tvg-id="wrestling-1" tvg-logo="https://watchwrestling.re/wp-content/uploads/2022/12/AEW-Dynamite-Holiday-Bash-122326-–-23rd-December-2026.webp" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",AEW Dynamite Holiday Bash 12/23/26 – 23rd December 2026 [Stream 1 HD]
-https://hugh-cdn.fromthyheart.site/dailymotion/live/playlist/11.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/nba.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Boston – Portland
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?l6be99nbwjmnd94uix5e/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/nba.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Philadelphia – Houston
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?6xyas3s4vyzdzwhq8yiz/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/nba.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Brooklyn Nets – San Antonio
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?l6be99nbwjmnd94uix5e/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/nba.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Miami – Chicago
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?m96tk1sld6z067qadnsa/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Brasilia – Franca
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?e216oc7vy5r7lc68pfeh/index.m3u8
 #EXTINF:-1 group-title="✨New Movies" tvg-logo="https://cdn.mos.cms.futurecdn.net/v2/t:0,l:240,cw:1440,ch:1080,q:80,w:1440/zMnisVnhSCtr7rVGXqGLqn.jpg",Avengers Doomsday (1080) dvd preview
@@ -668,8 +674,8 @@ https://pixeldrain.dev/api/file/dCKoV8eg?download
 https://pixeldrain.dev/api/file/Q4o9JCis?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5810.png"  group-title="🎬 new 4k",Main Actor Nahin Hoon (2025) Bollywood Hindi Movie HD ESub [720p]
 https://pixeldrain.dev/api/file/jwPoqsoe?download
-#EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5800.png"  group-title="🎬 new 4k",Ghamasaan (2026) Bollywood Hindi Movie HD ESub [720p]
-https://pixeldrain.dev/api/file/h7HsoLva?download
+#EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5800.png"  group-title="🎬 new 4k",Ghamasaan (2026) Bollywood Hindi Movie HD ESub
+https://pixeldrain.dev/api/file/crdqjknM?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5940.png"  group-title="🎬 new 4k",Aaj Ka Mujrim (Student No 1) (2001) (Hindi + Telugu) Dual Audio UnCut South Movie HD ESub [720p]
 https://pixeldrain.dev/api/file/73bvajoH?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5939.png"  group-title="🎬 new 4k",Sharmaji Namkeen (2022) Bollywood Hindi Movie HD ESub [720p]
@@ -714,6 +720,8 @@ https://pixeldrain.dev/api/file/xUvfofwr?download
 https://pixeldrain.dev/api/file/vqoJWoS8?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5788.png"  group-title="🎬 new 4k",Last Days (2025) (Hindi + English) Dual Audio Hollywood Movie HD ESub [720p]
 https://pixeldrain.dev/api/file/ezDSMxUE?download
+#EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5787.png"  group-title="🎬 new 4k",Tula Pahata (2026) (Hindi + Marathi) Dual Audio UnCut South Movie HD ESub [720p]
+https://pixeldrain.dev/api/file/2uVeKvTY?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5783.png"  group-title="🎬 new 4k",Midsommar (2019) (Hindi + English) Dual Audio Hollywood Movie BluRay HD ESub
 https://pixeldrain.dev/api/file/fQ134dvD?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5782.png"  group-title="🎬 new 4k",SR Kalyanamandapam (2021) (Hindi + Telugu) Dual Audio UnCut South Movie HD ESub
@@ -796,6 +804,8 @@ https://pixeldrain.dev/api/file/PAABGHCT?download
 https://pixeldrain.dev/api/file/QVJCgPQ1?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5734.png"  group-title="🎬 new 4k",Anbe Diana (2026) (Hindi + Tamil) Dual Audio UnCut South Movie HD ESub
 https://pixeldrain.dev/api/file/p3xwK1d8?download
+#EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5479.png"  group-title="🎬 new 4k",Nagabandham -  The Secret Treasure (2026) (Hindi + Telugu) Dual Audio UnCut South Movie HD ESub [720p]
+https://pixeldrain.dev/api/file/YL4HJpXh?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5740.png"  group-title="🎬 new 4k",Babita Singh Reporting (2026) Bollywood Hindi Movie HD ESub [720p]
 https://pixeldrain.dev/api/file/ZSdXLbVy?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5739.png"  group-title="🎬 new 4k",Mousetrap S01 (2026) (Hindi + English) Dual Audio Completed Web Series HEVC ESub
@@ -844,6 +854,8 @@ https://pixeldrain.dev/api/file/w5N1u61Q?download
 https://pixeldrain.dev/api/file/sH7Unqq5?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5846.png"  group-title="🎬 new 4k",I Spit on Your Grave 2 (2013) (Hindi + English) Dual Audio Hollywood Movie BluRay HD ESub [720p]
 https://pixeldrain.dev/api/file/17Vvz1R8?download
+#EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5714.png"  group-title="🎬 new 4k",Sarpanch (2026) Punjabi Movie HD [720p]
+https://pixeldrain.dev/api/file/NUUJowfV?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5843.png"  group-title="🎬 new 4k",I Spit on Your Grave (2010) (Hindi + English) Dual Audio Hollywood Movie BluRay HD ESub
 https://pixeldrain.dev/api/file/GxcdiyN7?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5694.png"  group-title="🎬 new 4k",Kudiyan Shehar Diyan (2026) Panjabi Movie HD ESub [720p]
