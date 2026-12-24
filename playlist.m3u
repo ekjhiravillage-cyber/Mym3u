@@ -674,8 +674,8 @@ https://pixeldrain.dev/api/file/vMD2LYbG?download
 https://pixeldrain.dev/api/file/FDoPM1vu?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5808.png"  group-title="🎬 new 4k",Pinocchio Unstrung (2026) (Hindi + English) Dual Audio Hollywood Movie BluRay HD ESub [720p]
 https://pixeldrain.dev/api/file/UetdEs1q?download
-#EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5805.png"  group-title="🎬 new 4k",Heartbeats - Pyaar aur Armaan S02 (2026) Hindi Completed Web Series HEVC ESub [720p]
-https://pixeldrain.dev/api/file/ttQKByWK?download
+#EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5805.png"  group-title="🎬 new 4k",Heartbeats - Pyaar aur Armaan S02 (2026) Hindi Completed Web Series HEVC ESub
+https://pixeldrain.dev/api/file/9ZeV7MGi?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5807.png?dl1"  group-title="🎬 new 4k",Go Team (2026) (Hindi + English) Dual Audio Hollywood Movie HD ESub
 https://pixeldrain.dev/api/file/bG65AbLQ?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5806.png"  group-title="🎬 new 4k",Salmokji - Whispering Water (2026) (Hindi + Korean) Dual Audio Hollywood Movie HD ESub [720p]
@@ -690,6 +690,8 @@ https://pixeldrain.dev/api/file/NW5UcSm8?download
 https://pixeldrain.dev/api/file/7km21ss7?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5991.png"  group-title="🎬 new 4k",Thunivu (2023) (Hindi + Tamil) Dual Audio UnCut South Movie HD ESub [720p]
 https://pixeldrain.dev/api/file/xT1nHPgn?download
+#EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5796.png"  group-title="🎬 new 4k",Crew Girl S01 (2026) (Hindi + English) Dual Audio Completed Web Series HEVC ESub [720p]
+https://pixeldrain.dev/api/file/b8v6oEpk?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5803.png"  group-title="🎬 new 4k",Hungry (2026) (Hindi + English) Dual Audio Hollywood Movie BluRay HD ESub [720p]
 https://pixeldrain.dev/api/file/wQpY64V7?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5793.png"  group-title="🎬 new 4k",Pitt Siyapa (2026) (Hindi + Panjabi) Dual Audio UnCut Panjabi Movie HD ESub
@@ -2792,7 +2794,7 @@ https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Cinemalu_HD/dash/Zee_Cinema
 https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Talkies_HD/dash/Zee_Talkies_HD.mpd
 #EXTINF:-1 tvg-id="9649000" tvg-name="Zee Thirai" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/cef53bf4b0cd4d79913452f6f645c13f/version/0" group-title="Movies",Zee Thirai
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=766ab36cf7f44d5da7d83498302dd926:fe6029f179a8a7c0cf96e3094640f256
+#KODIPROP:inputstream.adaptive.license_key=766ab36cf7f44d5da7d83498302dd926:b413c1803567e00562d6bfa7cc827121
 httpS://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Thirai_SD/dash/Zee_Thirai_SD.mpd
 #EXTINF:-1 tvg-id="AlankarTV.in@SD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ALANKAR/images/LOGO_HD/image.png" group-title="🌎Worldwide - Movies",Alankar TV (720p)
 https://livetv.tarangplus.in/alankar-origin/live/playlist.m3u8
