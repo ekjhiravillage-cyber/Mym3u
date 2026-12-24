@@ -1,11 +1,21 @@
 #EXTM3U
 #EXTM3U
-#EXTINF:-1 tvg-id="wrestling-1" tvg-logo="https://watchwrestling.re/wp-content/uploads/2022/12/AEW-Dynamite-Holiday-Bash-122326-–-23rd-December-2026.webp" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",AEW Dynamite Holiday Bash 12/23/26 – 23rd December 2026 [Stream 1 HD]
-https://hugh-cdn.fromthyheart.site/dailymotion/live/playlist/11.m3u8
-#EXTINF:-1 tvg-id="wrestling-2" tvg-logo="https://watchwrestling.re/wp-content/uploads/2022/12/AEW-Dynamite-Holiday-Bash-122326-–-23rd-December-2026.webp" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",AEW Dynamite Holiday Bash 12/23/26 – 23rd December 2026 [Stream 4 FHD]
-https://hugh-cdn.fromthyheart.site/dailymotion/live/playlist/12.m3u8
-#EXTINF:-1 tvg-id="wrestling-3" tvg-logo="https://watchwrestling.re/wp-content/uploads/2022/12/AEW-Dynamite-Holiday-Bash-122326-–-23rd-December-2026.webp" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",AEW Dynamite Holiday Bash 12/23/26 – 23rd December 2026 [Stream 3 HD]
-https://hugh-cdn.fromthyheart.site/dailymotion/live/playlist/14.m3u8
+#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/270/1782998020270-h",Live-Tripura vs. Odisha-Vijay Hazare Trophy
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=c57bd6cb156c47c1bf86a6c4171d0000:e75d26242c9944aeb91e055d0f29ee4b
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest.type=mpd
+#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)
+#EXTHTTP:{"Cookie":"hdntl=exp=1798113672~acl=%2f*~id=6f1d87f2e5d25df09fe8eef097ea69e2~data=hdntl~hmac=071388f6de85b56166a656229ea0fc06be5a6a78aa07d595c47a5b2893bdd8a6","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
+https://livetv.hotstar.com/mp2/gec-india-1540073624/4a56d383d1074f3d908a7f9b7a3321f1/index.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/nba.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Boston – Portland
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?l6be99nbwjmnd94uix5e/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/nba.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Philadelphia – Houston
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?6xyas3s4vyzdzwhq8yiz/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/nba.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Brooklyn Nets – San Antonio
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?l6be99nbwjmnd94uix5e/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/nba.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Miami – Chicago
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?m96tk1sld6z067qadnsa/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/nba.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Memphis – Toronto
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?1831x8qgz241c2ljgpp7/index.m3u8
 #EXTINF:-1 group-title="✨New Movies" tvg-logo="https://cdn.mos.cms.futurecdn.net/v2/t:0,l:240,cw:1440,ch:1080,q:80,w:1440/zMnisVnhSCtr7rVGXqGLqn.jpg",Avengers Doomsday (1080) dvd preview
@@ -2386,7 +2396,7 @@ https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Marathi_HD/dash/Zee_Marathi
 https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_MP_Chattisgarh/dash/Zee_MP_Chattisgarh.mpd
 #EXTINF:-1 tvg-id="9649339" tvg-name="Zee Power" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/c3166a46bb1945638c6c62bd2aa8bff5/version/0" group-title="Entertainment",Zee Power
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=93221282614e430f8ea72fbe517e1ac6:5b1288250caac03abce759969fabf51b
+#KODIPROP:inputstream.adaptive.license_key=a7e3fb7049ad4f0cba488ccfba4e2b41:c60b632932f18dfdaba2e480052097b9
 https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Power/dash/Zee_Power.mpd
 #EXTINF:-1 tvg-id="9825965" tvg-name="Zee Punjab Haryana Himachal" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/6f2eafd18aa04eb8a8e9e712d7f68929/version/0" group-title="Entertainment",Zee Punjab Haryana Himachal
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
@@ -2784,11 +2794,11 @@ https://delta45tatasky.akamaized.net/out/i/1633.mpd|drmScheme=clearkey&drmLicens
 https://d1iwj24qiokrul.cloudfront.net/live/media/And_Pictures_HD/dash/And_Pictures_HD.mpd
 #EXTINF:-1 tvg-id="9624885" tvg-name="Anmol Cinema 2" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/74146d693d6640009a5ed2db2e0c9643/version/0" group-title="Movies",Anmol Cinema 2
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=71bdd93543604a8683be1390eddb0f1a:7e08f94a441387878ac3744e725aedf6
+#KODIPROP:inputstream.adaptive.license_key=5520aef7e39040ee841be83e6fb3075a:4f6ef18396cd1df5b647f9d1506b7726
 https://d1iwj24qiokrul.cloudfront.net/live/media/Anmol_Cinema_2/dash/Anmol_Cinema_2.mpd
 #EXTINF:-1 tvg-id="9487052" tvg-name="Zee Action" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/34108078d7874122b00072cb48a6968a/version/0" group-title="Movies",Zee Action
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=9db5873ea47c46cf8e949574f9fed434:06466a43d65b9e2b8424d9c2628764e0
+#KODIPROP:inputstream.adaptive.license_key=554a73647ada4bbc8b3da6d5ff1fa333:30f2c29247ba465de5f788f6f083b0ae
 https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Action/dash/Zee_Action.mpd
 #EXTINF:-1 tvg-id="9487057" tvg-name="Zee Anmol Cinema" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/b9a50d8fab3541af81681eb6bd385eaf/version/0" group-title="Movies",Zee Anmol Cinema
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
@@ -2812,7 +2822,7 @@ https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Cinemalu_HD/dash/Zee_Cinema
 https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Talkies_HD/dash/Zee_Talkies_HD.mpd
 #EXTINF:-1 tvg-id="9649000" tvg-name="Zee Thirai" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/cef53bf4b0cd4d79913452f6f645c13f/version/0" group-title="Movies",Zee Thirai
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=766ab36cf7f44d5da7d83498302dd926:b413c1803567e00562d6bfa7cc827121
+#KODIPROP:inputstream.adaptive.license_key=766ab36cf7f44d5da7d83498302dd926:fe6029f179a8a7c0cf96e3094640f256
 httpS://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Thirai_SD/dash/Zee_Thirai_SD.mpd
 #EXTINF:-1 tvg-id="AlankarTV.in@SD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ALANKAR/images/LOGO_HD/image.png" group-title="🌎Worldwide - Movies",Alankar TV (720p)
 https://livetv.tarangplus.in/alankar-origin/live/playlist.m3u8
