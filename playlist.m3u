@@ -47,7 +47,7 @@ https://livetv.hotstar.com/mp1/gec-india-1540065782/fce958099ca84fc3b980e651a4a6
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=0715129714edf048e953ce89d53f53db:ebbd9f709f4748b8e21a947098f54e5f
-https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/1sdmi9lmmy/out/v1/079f8e0c6699442c9de4ad5c5bbd3f35/cenc.mpd
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/1sdmi9lmmy/out/v1/079f8e0c6699442c9de4ad5c5bbd3f35/cenc.mpd
 #EXTINF:-1 tvg-id="B0HVPMM585" tvg-name="India vs. Sri Lanka" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.5b6982da-42e1-4ab0-9758-7fba682d9159/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", India vs. Sri Lanka [prime]
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -91,8 +91,6 @@ https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/fave330wie
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=e26f37c332c3dbf4c1709494ec27f3b8:1c597165a3793e523ab684d761be139b
 https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/5rvhnrd7j9/out/v1/619ab93525ab44698e95c740306e9e04/cenc.mpd
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/cricket.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Melbourne Renegades – Hobart Hurricanes
-https://prtstream-sports-channel.poonamchouhan076.workers.dev/?kd84hj7165bdgh43fmg3/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/cricket.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",India – Sri Lanka
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?154g44p453tlr49sqjyd/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/tr.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Goztepe – Corum
