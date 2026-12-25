@@ -42,6 +42,8 @@ https://livetv.hotstar.com/mp2/gec-india-1540068334/3468fd902b12418598cabe63585e
 #EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)
 #EXTHTTP:{"Cookie":"hdntl=exp=1798222220~acl=%2f*~id=56696f3f26980fc08b7105d790538970~data=hdntl~hmac=ae7d577c7583d801f56e5122169e425092ada3c87fac03331ef529e45266b702","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
 https://livetv.hotstar.com/mp1/gec-india-1540065782/fce958099ca84fc3b980e651a4a668a8/index.mpd
+#EXTINF:-1 tvg-id="wrestling-1" tvg-logo="https://watchwrestling.re/wp-content/uploads/2024/01/Watch-TNA-Wrestling-11124-–-11-January-2024.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",TNA Impact Wrestling 12/24/26 – 24th December 2026 [Stream 1 HD]
+https://word.onnext.site/dailymotion/live/playlist/51.m3u8
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMDgxMDdiNGItY2FhNy00YWI1LTgwNWMtNGJmM2JiMDFhOTI0XkEyXkFqcGc@._V1_FMjpg_UY675_.jpg" group-title="✨New Movies",Hail Mary (2026) Hindi Dubbed
 https://speedostream1.com/embed-izy8mpj5img4.html
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BOWU0Yjg1ODgtYTU1Ni00NTRkLTkxZWQtZDU2MDg4MjMyOWE1XkEyXkFqcGc@._V1_FMjpg_UY711_.jpg" group-title="✨New Movies",Unaccustomed Earth (2026) Season 1 Hindi Dubbed (Netflix)
@@ -2438,7 +2440,7 @@ https://d1iwj24qiokrul.cloudfront.net/live/media/ZEE_PUNJABI/dash/ZEE_PUNJABI.mp
 https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Sarthak/dash/Zee_Sarthak.mpd
 #EXTINF:-1 tvg-id="9624892" tvg-name="Zee Tamil HD" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/5c9c11bbbda849479e58f8759e1fc4d5/version/0" group-title="Entertainment",Zee Tamil HD
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=45497ee70240411e9927812dff6a5408:4b561b39a0bdd9ec7e260c9b42f1f462
+#KODIPROP:inputstream.adaptive.license_key=45497ee70240411e9927812dff6a5408:55fe29da88d1042b1f469c1615e6abd3
 https://d1iwj24qiokrul.cloudfront.net/live/media/ZEE_Tamil_HD/dash/ZEE_Tamil_HD.mpd
 #EXTINF:-1 tvg-id="9624891" tvg-name="Zee Telugu HD" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/3e8e7c08dedc48ee9ed67fc0bc4ecf76/version/0" group-title="Entertainment",Zee Telugu HD
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
