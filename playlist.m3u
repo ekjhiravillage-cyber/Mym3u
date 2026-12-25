@@ -1,31 +1,5 @@
 #EXTM3U
 #EXTM3U
-#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://iili.io/LwD9EPoJ.png",Ind vs SL [Hindi]
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=b9f1cb8a1361457bbd8097f8c2590000:1960274b7ba344cb899eba2e80916774
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest.type=mpd
-#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)
-#EXTHTTP:{"Cookie":"hdntl=exp=1798222220~acl=%2f*~id=56696f3f26980fc08b7105d790538970~data=hdntl~hmac=ae7d577c7583d801f56e5122169e425092ada3c87fac03331ef529e45266b702","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
-https://livetv.hotstar.com/mp1/gec-india-1540068295/5a4eb3ac6e424eef8a30962d2232f80f/index.mpd
-#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://iili.io/LwD9EPoJ.png",Hotstar  [Hindi]
-https://live-jiol.cdn.hotstar.com/hls/live/2024725/inallow-indvssl-2026/hin/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_ap.m3u8?a=ns&hdnea=exp=1798198988~acl=/hls/live/2024725/inallow-indvssl-2026/hin/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026~ttl=86400~type=free~data=ip=XaNF2EjDqbeE0GBLIH2lyH-userid=8W4KWRqOhibYtWscoDJbGC2iz5ialLi35dIXGQqbFbfw-did=bYm7mpPZh1EPNLq8IreK7L-cc=in-bl=jhs-ctype=sport_live-de=1-ut=guest-~hmac=a8a64b1b8c71409951272c42a5da023b2d92b162f8312a23a0d0bd194cbeb1a7|Cookie=hdntl=exp=1798198988~acl=/hls/live/2024725/inallow-indvssl-2026/hin/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026~ttl=86400~type=free~data=ip=XaNF2EjDqbeE0GBLIH2lyH-userid=8W4KWRqOhibYtWscoDJbGC2iz5ialLi35dIXGQqbFbfw-did=bYm7mpPZh1EPNLq8IreK7L-cc=in-bl=jhs-ctype=sport_live-de=1-ut=guest-~hmac=a8a64b1b8c71409951272c42a5da023b2d92b162f8312a23a0d0bd194cbeb1a7&Referer=https://www.hotstar.com/&Origin=https://www.hotstar.com
-#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://iili.io/LwD9EPoJ.png",Ind vs SL [Telugu]
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=4634b32328f242e3be51c3e06cde0000:42e90ab215bf4a438b55851b5e0f50dc
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest.type=mpd
-#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)
-#EXTHTTP:{"Cookie":"hdntl=exp=1798222220~acl=%2f*~id=56696f3f26980fc08b7105d790538970~data=hdntl~hmac=ae7d577c7583d801f56e5122169e425092ada3c87fac03331ef529e45266b702","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
-https://livetv.hotstar.com/mp2/gec-india-1540068280/e8c0ed405e544793a1f827c477839581/index.mpd
-#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://iili.io/LwD9EPoJ.png",Ind vs SL [Kan]
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=eb2f9710abf44bb1bcf51400ccc00000:5f29f372823346e78934431f2a924065
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest.type=mpd
-#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)
-#EXTHTTP:{"Cookie":"hdntl=exp=1798222220~acl=%2f*~id=56696f3f26980fc08b7105d790538970~data=hdntl~hmac=ae7d577c7583d801f56e5122169e425092ada3c87fac03331ef529e45266b702","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
-https://livetv.hotstar.com/mp1/gec-india-1540068322/6409ab04235d4a0886656913f360c0a7/index.mpd
 #EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://iili.io/LwD9EPoJ.png",Ind vs SL [Tamil]
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=01cc63d414394296bb3e6cfaffee0000:c1fba587fc8b4218ade5ace1e62e5aaf
@@ -4288,6 +4262,30 @@ https://vglivessai.akamaized.net/ptnr-lgtv/title-Pitaara_Comedy_LG/sg/v1/master/
 https://vglivessai.akamaized.net/ptnr-lg/title-COMEDY_TADKA-LGIndia/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/79a85c7e-a12a-4739-a575-66b4684f91fa/master.m3u8
 #EXTINF:-1 group-title="Comedy" tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/zeelg/LG%20logo%20artwork/400x200/zcomedynation.png",Zee Comedy Nation
 https://amg00862-amg00862c5-amgplt0173.playout.now3.amagi.tv/playlist/amg00862-amg00862c5-amgplt0173/playlist.m3u8
+#EXTINF:-1 group-title="Srilanka tour of India" tvg-logo="https://iili.io/LwD9EPoJ.png",Ind vs SL [Hindi]
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=b9f1cb8a1361457bbd8097f8c2590000:1960274b7ba344cb899eba2e80916774
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest.type=mpd
+#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)
+#EXTHTTP:{"Cookie":"hdntl=exp=1798222220~acl=%2f*~id=56696f3f26980fc08b7105d790538970~data=hdntl~hmac=ae7d577c7583d801f56e5122169e425092ada3c87fac03331ef529e45266b702","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
+https://livetv.hotstar.com/mp1/gec-india-1540068295/5a4eb3ac6e424eef8a30962d2232f80f/index.mpd
+#EXTINF:-1 group-title="Srilanka tour of India" tvg-logo="https://iili.io/LwD9EPoJ.png",Ind vs SL [Telugu]
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=4634b32328f242e3be51c3e06cde0000:42e90ab215bf4a438b55851b5e0f50dc
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest.type=mpd
+#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)
+#EXTHTTP:{"Cookie":"hdntl=exp=1798222220~acl=%2f*~id=56696f3f26980fc08b7105d790538970~data=hdntl~hmac=ae7d577c7583d801f56e5122169e425092ada3c87fac03331ef529e45266b702","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
+https://livetv.hotstar.com/mp2/gec-india-1540068280/e8c0ed405e544793a1f827c477839581/index.mpd
+#EXTINF:-1 group-title="Srilanka tour of India" tvg-logo="https://iili.io/LwD9EPoJ.png",Ind vs SL [Kan]
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=eb2f9710abf44bb1bcf51400ccc00000:5f29f372823346e78934431f2a924065
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest.type=mpd
+#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)
+#EXTHTTP:{"Cookie":"hdntl=exp=1798222220~acl=%2f*~id=56696f3f26980fc08b7105d790538970~data=hdntl~hmac=ae7d577c7583d801f56e5122169e425092ada3c87fac03331ef529e45266b702","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
+https://livetv.hotstar.com/mp1/gec-india-1540068322/6409ab04235d4a0886656913f360c0a7/index.mpd
 #EXTINF:-1 tvg-id="CNBCAwaaz.in@SD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/CNBCAwaaz.png" group-title="🌎Worldwide - Business",CNBC Awaaz (1080p)
 https://n18syndication.akamaized.net/bpk-tv/CNBC_Awaaz_NW18_MOB/output01/master.m3u8
 #EXTINF:-1 tvg-id="CNBCBajar.in@SD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/CNBCBajar.png" group-title="🌎Worldwide - Business",CNBC Bajar (1080p)
