@@ -42,6 +42,8 @@ https://livetv.hotstar.com/mp2/gec-india-1540068334/3468fd902b12418598cabe63585e
 #EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)
 #EXTHTTP:{"Cookie":"hdntl=exp=1798222220~acl=%2f*~id=56696f3f26980fc08b7105d790538970~data=hdntl~hmac=ae7d577c7583d801f56e5122169e425092ada3c87fac03331ef529e45266b702","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
 https://livetv.hotstar.com/mp1/gec-india-1540065782/fce958099ca84fc3b980e651a4a668a8/index.mpd
+#EXTINF:-1 tvg-id="wrestling-1" tvg-logo="https://watchwrestling.re/wp-content/uploads/2022/12/Watch-ROH-Ring-of-Honor-Wrestling-3223-–-2-March-2023.webp" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",ROH Wrestling 12/24/26 – 24th December 2026 [Stream 3 HD]
+https://hugh-cdn.fromthyheart.site/dailymotion/live/playlist/11.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/nfl.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Philadelphia Eagles – Houston Texans
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?kd84hj7165bdgh43fmg3/index.m3u8
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMDgxMDdiNGItY2FhNy00YWI1LTgwNWMtNGJmM2JiMDFhOTI0XkEyXkFqcGc@._V1_FMjpg_UY675_.jpg" group-title="✨New Movies",Hail Mary (2026) Hindi Dubbed
