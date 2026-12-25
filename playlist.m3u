@@ -8,8 +8,10 @@
 #EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)
 #EXTHTTP:{"Cookie":"hdntl=exp=1798243264~acl=%2f*~id=1f9e14bcf4f8a21c1a2f69bbe18acf1c~data=hdntl~hmac=45aa82254855bedbc2e21156550a6bfba75c8e449c4bbea92971769d328a6ee6","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
 https://livetv.hotstar.com/mp1/gec-india-1540068723/bf078703201f419b89e87fedda08b8f1/index.mpd
-#EXTINF:-1 tvg-id="wrestling-1" tvg-logo="https://watchwrestling.re/wp-content/uploads/2022/12/Watch-ROH-Ring-of-Honor-Wrestling-3223-–-2-March-2023.webp" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",ROH Wrestling 12/24/26 – 24th December 2026 [Stream 3 HD]
-https://hugh-cdn.fromthyheart.site/dailymotion/live/playlist/11.m3u8
+#EXTINF:-1 tvg-id="wrestling-1" tvg-logo="https://watchwrestling.re/wp-content/uploads/2024/01/Watch-TNA-Wrestling-11124-–-11-January-2024.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",TNA Impact Wrestling 12/24/26 – 24th December 2026 [Stream 4 HD]
+https://hugh-cdn.fromthyheart.site/dailymotion/live/playlist/53.m3u8
+#EXTINF:-1 tvg-id="wrestling-2" tvg-logo="https://watchwrestling.re/wp-content/uploads/2024/01/Watch-TNA-Wrestling-11124-–-11-January-2024.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",TNA Impact Wrestling 12/24/26 – 24th December 2026 [Stream 3 HD]
+https://hugh-cdn.fromthyheart.site/dailymotion/live/playlist/51.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/nfl.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Philadelphia Eagles – Houston Texans
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?kd84hj7165bdgh43fmg3/index.m3u8
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMDgxMDdiNGItY2FhNy00YWI1LTgwNWMtNGJmM2JiMDFhOTI0XkEyXkFqcGc@._V1_FMjpg_UY675_.jpg" group-title="✨New Movies",Hail Mary (2026) Hindi Dubbed
