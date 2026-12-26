@@ -13,12 +13,6 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest.type=mpd
 https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd
-#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://tv.assets.pressassociation.io/3427d41a-2d46-5f3f-8103-03c405ab6a2f.jpg",Live United Rugby Championship
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest.type=mpd
-https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd
 #EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://img10.hotstar.com/image/upload/f_auto,q_90,w_1920/sources/r1/cms/prod/7430/567430-h",Live-Women&#039;s T20: South Africa vs. India-Cricket Post Show
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=b7cdde012ce04e90a08b90622e020000:13603245acab444faef6cab5198de55f
@@ -43,6 +37,8 @@ https://livetv.hotstar.com/mp1/gec-india-1540065788/fa6a4f0005ef4f90ab24484d165b
 #EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)
 #EXTHTTP:{"Cookie":"hdntl=exp=1798329660~acl=%2f*~id=b64ccfe57e7015f93e632058e7c83b06~data=hdntl~hmac=ee8b291ca00c928098c468f0a2a1b092abbc0338f66f3dd73902ff253d8546e1","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
 https://livetv.hotstar.com/mp1/gec-india-1540068723/bf078703201f419b89e87fedda08b8f1/index.mpd
+#EXTINF:-1 tvg-id="wrestling-1" tvg-logo="https://watchwrestling.re/wp-content/uploads/2023/06/Watch-AEW-Collision-Live-7123-E2-80-93-1-July-2023.webp" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",AEW Collision Holiday Bash 12/26/26 – 26th December 2026 [Stream 1 HD]
+https://hugh-cdn.fromthyheart.site/dailymotion/live/playlist/11.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/bbl.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Ludwigsburg – Skyliners
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?c4tttxzry8ihonzirya7/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/cricket.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",South Africa (W) – India (W)
@@ -65,8 +61,6 @@ https://prtstream-sports-channel.poonamchouhan076.workers.dev/?6c75439462vtyqn2o
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?1831x8qgz241c2ljgpp7/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Virtus Bologna – Derthona
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?gnyfg0q640uig34chltj/index.m3u8
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Oerebro – Vaxjoe
-https://prtstream-sports-channel.poonamchouhan076.workers.dev/?rvf5b2xb6r4334hg85vm/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",HV71 – Rogle
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?bbu3qp5d5799imo2gzrc/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Farjestad – Bjorkloven
@@ -81,12 +75,6 @@ https://prtstream-sports-channel.poonamchouhan076.workers.dev/?oekgipcvhdb63fka4
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?03dxb1p7li9rqhiiv10l/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Presov – Spisska Nova Ves
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?811407a4m2wc2l6dc3kk/index.m3u8
-#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://iili.io/nk73fHX.jpg",Kilmarnock vs Rangers | BEIN SPORTS 3 [LIVE]
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest.type=mpd
-https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMWQzOWZmNDMtM2QxYS00MzhiLTlhNzYtMDI3Y2FkZTEyMDUzXkEyXkFqcGc@._V1_FMjpg_UY720_.jpg" group-title="✨New Movies",Harry Potter (2026) Season 1 Episode 1 Hindi Dubbed
 https://speedostream1.com/embed-hgu33fjyfetj.html
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMDQwZmFkZTYtMjg2Ni00MDMxLWE0ZDUtMmU4ZDYwY2YyZjhlXkEyXkFqcGc@._V1_FMjpg_UY599_.jpg" group-title="✨New Movies",Aakasamlo Oka Tara (2026) Hindi Dubbed
