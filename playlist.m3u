@@ -9,6 +9,14 @@ https://in-mc-vod.fancode.com/mumbai/4251689_english_hls_7fd3c2e96863079_1ta-di_
 #KODIPROP:inputstream.adaptive.manifest.type=mpd
 #EXTHTTP:{"Cookie":"hdntl=exp=1797745428~acl=%2f*~id=ab405d25cbb27ddc0cda6148b5f04321~data=hdntl~hmac=a5e0d1d5dcd189151f8e575fdafab7e268e6062e353396aa773a2d75cae720c9","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
+#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/7266/1783001217266-h",Brentford vs. Liverpool-Premier League Highlights
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=9bced3f4d794419e99012ad6c1090000:c4c7f22fc71445c28ea15cb3fdb1b3be
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest.type=mpd
+#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)
+#EXTHTTP:{"Cookie":"hdntl=exp=1798286460~acl=%2f*~id=39661376a12454fc82aef9413b6fc86d~data=hdntl~hmac=683dbfdce233ce8547b6379ad99c78f3a1745ea4b279260e7fdc68a53e66bd3c","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
+https://livetv.hotstar.com/mp2/gec-india-1540068726/07582d46912e46cbb5f802923a0257d1/index.mpd
 #EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRr7htbkMSQ4fEigu0K6UYsnwozP75YspLe2_hP9www7MmYUtJ2B0oytHU&s=10",Live-3rd Test, Day 2: Australia vs. New Zealand-Test Cricket
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=12ed56d780abcfebcd23aa27e4ac5014:6784567890abcfebcd23aa27e4ac2813
@@ -17,8 +25,6 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1
 https://wbd.skandha.tv/EuroSport/EuroSport.isml/.mpd
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/cricket.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Australia – New Zealand
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?154g44p453tlr49sqjyd/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/nba.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Golden State – Denver
-https://prtstream-sports-channel.poonamchouhan076.workers.dev/?kd84hj7165bdgh43fmg3/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/tennis.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Elena Rybakina – Aryna Sabalenka
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?ax33saj7fen4huxov06v/index.m3u8
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BM2U4ZWQwMDEtMTcwOC00ZTZlLThhY2MtMTE1YzMzOWZkMzc1XkEyXkFqcGc@._V1_FMjpg_UY600_.jpg" group-title="✨New Movies",King (2026)
@@ -1005,6 +1011,78 @@ https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_6
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000026531/1792220168107930_Indian_Super_League_Football_Landscape_Thumb_Dated.jpg" group-title="✨Upcoming Events✨", Upcoming - MG Indian Super League 2026-27 | 26 Dec Upcoming
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251278_53175_SIX_HEA_fc-web_1797426127796.jpg" group-title="✨Upcoming Events✨", Sydney Sixers vs Brisbane Heat (Big Bash League, 2026-27) | 12:35:00 PM 26-12-
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/South-Africa-vs-England-Test-Series-web.png" group-title="✨Upcoming Events✨", South Africa vs England (England tour of South Africa, 2026-27) | 01:30:00 PM 26-12-
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251279_53175_SCO_STA_fc-web_1797426126316.jpg" group-title="✨Upcoming Events✨", Perth Scorchers vs Melbourne Stars (Big Bash League, 2026-27) | 03:45:00 PM 26-12-
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251690_53196_FRT_BLS_fc-Web.jpg" group-title="✨Upcoming Events✨", Fortune vs Blue Star (BCB D3 Trophy T20 2026-27) | 05:30:00 PM 26-12-
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250031_52993_SHF_MIDD_fc-web.jpg" group-title="✨Upcoming Events✨", Sheffield United F.C. vs Middlesbrough F.C. (EFL Championship 2026-27) | 06:00:00 PM 26-12-
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250032_52993_BLK_BIR_fc-web.jpg" group-title="✨Upcoming Events✨", Blackburn Rovers F.C. vs Birmingham City F.C. (EFL Championship 2026-27) | 08:30:00 PM 26-12-
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_Football-old-copy.jpg" group-title="✨Upcoming Events✨", Peterborough United vs Wycombe Wanderers (League One 2026-27) | 08:30:00 PM 26-12-
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251280_53175_THU_REN_fc-web_1797426126310.jpg" group-title="✨Upcoming Events✨", Sydney Thunder vs Melbourne Renegades (Big Bash League, 2026-27) | 01:45:00 PM 27-12-
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249880_53101_SYW_NJ_fc-Web_1792223294397.jpg" group-title="✨Upcoming Events✨", Western Sydney Wanderers vs Newcastle Jets (A-League 2026-27) | 02:10:00 PM 26-12-
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249881_53101_MLC_AFC_fc-Web_1792223292254.jpg" group-title="✨Upcoming Events✨", Melbourne City vs Auckland (A-League 2026-27) | 12:30:00 PM 27-12-
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249882_53101_ADL_CCM_fc-Web_1792223294390.jpg" group-title="✨Upcoming Events✨", Adelaide United vs Central Coast Mariners (A-League 2026-27) | 02:30:00 PM 27-12-
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4248716_53053_ANF_AWS_fc-Web.jpg" group-title="✨Upcoming Events✨", Al-Nassr FC vs Al Wasl F.C. (AFC Champions League Elite 2026-27) | 09:30:00 PM 27-12-
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251246_53173_TGL_LOC_FC-Web.png" group-title="✨Upcoming Events✨", BOS vs DET vs  SoFi Center, Florida (TGL Season 3) | 11:30:00 PM 27-12-
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251247_53173_TGL_LOC_FC-Web.png" group-title="✨Upcoming Events✨", JUP vs LA vs SoFi Center, Florida (TGL Season 3) | 01:30:00 AM 28-12-
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251281_53175_HEA_STR_fc-web_1797426126262.jpg" group-title="✨Upcoming Events✨", Brisbane Heat vs Adelaide Strikers (Big Bash League, 2026-27) | 01:45:00 PM 28-12-
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251691_53196_ACM_WAL_fc-Web.jpg" group-title="✨Upcoming Events✨", ACME vs Walton (BCB D3 Trophy T20 2026-27) | 12:00:00 PM 28-12-
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251692_53196_FRT_SER_fc-Web.jpg" group-title="✨Upcoming Events✨", Fortune vs Seven Rings (BCB D3 Trophy T20 2026-27) | 05:30:00 PM 28-12-
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249883_53101_SYD_MAC_fc-Web_1792223293132.jpg" group-title="✨Upcoming Events✨", Sydney FC vs Macarthur (A-League 2026-27) | 01:30:00 PM 28-12-
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251282_53175_HUR_STA_fc-web_1797426126438.jpg" group-title="✨Upcoming Events✨", Hobart Hurricanes vs Melbourne Stars (Big Bash League, 2026-27) | 01:45:00 PM 29-12-
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251693_53196_CIB_BLS_fc-Web.jpg" group-title="✨Upcoming Events✨", Blue Star vs Citizens Bank (BCB D3 Trophy T20 2026-27) | 12:00:00 PM 29-12-
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251694_53196_ACM_FRT_fc-Web.jpg" group-title="✨Upcoming Events✨", ACME vs Fortune (BCB D3 Trophy T20 2026-27) | 05:30:00 PM 29-12-
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249884_53101_MLV_WEL_fc-Web_1792223293273.jpg" group-title="✨Upcoming Events✨", Melbourne Victory vs Wellington Phoenix (A-League 2026-27) | 02:15:00 PM 29-12-
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250033_52993_WRX_BLK_fc-web.jpg" group-title="✨Upcoming Events✨", Wrexham A.F.C. vs Blackburn Rovers F.C. (EFL Championship 2026-27) | 11:30:00 PM 29-12-
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250034_52993_SOU_WHU_fc-web.jpg" group-title="✨Upcoming Events✨", Southampton F.C. vs West Ham United (EFL Championship 2026-27) | 01:45:00 AM 30-12-
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251283_53175_SCO_THU_fc-web_1797426126336.jpg" group-title="✨Upcoming Events✨", Perth Scorchers vs Sydney Thunder (Big Bash League, 2026-27) | 01:45:00 PM 30-12-
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251695_53196_SER_WAL_fc-Web.jpg" group-title="✨Upcoming Events✨", Seven Rings vs Walton (BCB D3 Trophy T20 2026-27) | 05:30:00 PM 30-12-
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249885_53101_BRB_PG_fc-Web_1792223292512.jpg" group-title="✨Upcoming Events✨", Brisbane Roar vs Perth Glory (A-League 2026-27) | 02:10:00 PM 30-12-
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251284_53175_STR_STA_fc-web_1797426126390.jpg" group-title="✨Upcoming Events✨", Adelaide Strikers vs Melbourne Stars (Big Bash League, 2026-27) | 01:45:00 PM 31-12-
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251696_53196_CIB_FRT_fc-Web.jpg" group-title="✨Upcoming Events✨", Citizens Bank vs Fortune (BCB D3 Trophy T20 2026-27) | 12:00:00 PM 31-12-
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251697_53196_ACM_BLS_fc-Web.jpg" group-title="✨Upcoming Events✨", Blue Star vs ACME (BCB D3 Trophy T20 2026-27) | 05:30:00 PM 31-12-
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249886_53101_CCM_MLC_fc-Web_1792223294793.jpg" group-title="✨Upcoming Events✨", Central Coast Mariners vs Melbourne City (A-League 2026-27) | 01:30:00 PM 31-12-
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251006_53025_ITT_ALTW_FC-Web_1795077037021.png" group-title="✨Upcoming Events✨", Al-Ittihad vs Al-Taawoun FC (Roshn Saudi League 2026-2027) | 10:30:00 PM 31-12-
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251285_53175_REN_SIX_fc-web_1797426126522.jpg" group-title="✨Upcoming Events✨", Melbourne Renegades vs Sydney Sixers (Big Bash League, 2026-27) | 10:30:00 AM 01-01-2027
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251286_53175_HEA_HUR_fc-web_1797426126413.jpg" group-title="✨Upcoming Events✨", Brisbane Heat vs Hobart Hurricanes (Big Bash League, 2026-27) | 01:45:00 PM 01-01-2027
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251698_53196_CIB_WAL_fc-Web.jpg" group-title="✨Upcoming Events✨", Citizens Bank vs Walton (BCB D3 Trophy T20 2026-27) | 01:15:00 PM 01-01-2027
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249887_53101_AFC_ADL_fc-Web_1792223294713.jpg" group-title="✨Upcoming Events✨", Auckland vs Adelaide United (A-League 2026-27) | 09:30:00 AM 01-01-2027
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 group-title="Sports" tvg-logo="https://play-lh.googleusercontent.com/er4ksK8s_fxjt_TM-mtCKsxi6PU7JZ7JA3jR5z0t0XvL2nBcI5aqQYkrjw8IAklO_Nip1CnXDd6gd92GeoJwdg",PGA Tour
 https://dbrb49pjoymg4.cloudfront.net/10001/99991281/hls/playlist.m3u8?ads.xumo_channelId=99991281
 #EXTINF:-1 group-title="Sports" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIxenZwzzb33l6To1wjvwunec-YE-XVEi8WfD4K5ZwFWvN8d14T4_3Eho&s=10",Claro Sports
@@ -1807,6 +1885,22 @@ https://prtstream-sports-channel.poonamchouhan076.workers.dev/?5x53kx8wv1su18xpx
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?uh4ezx8f627b02dh80d6/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRAgUlBnGdo7bkenosv2S9rRpVs1Hgkq-8c3xNaplWxA&s=10" group-title="Sports",Viju plus Sports
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?v61dqa17g72mtdbc9y8c/index.m3u8
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BYzRiOWU3ZjYtMWUzNC00OTk4LWI2NDEtM2UzMjBhNzNmYTk0XkEyXkFqcGc@._V1_FMjpg_UY600_.jpg" group-title="✨ South Special ✨",Bougainvillea (2024) Hindi Dubbed
+https://speedostream1.com/embed-pltz0qy6gs3y.html
+#EXTINF:-1 tvg-logo="https://d2gb25gcqep0v6.cloudfront.net/tentkotta-images/videos/thumbnails/VOU7yln6.webp" group-title="✨ South Special ✨",Pogumidam Vegu Thooramillai (2024) Hindi Dubbed
+https://speedostream1.com/embed-l3tb7tjccv4v.html
+#EXTINF:-1 tvg-logo="https://www.musicaloud.com/wp-content/uploads/2011/08/teja-bhai-and-family-poster.jpg" group-title="✨ South Special ✨",Teja Bhai and Family (2011) Hindi Dubbed
+https://speedostream1.com/embed-t6t515ktxth8.html
+#EXTINF:-1 tvg-logo="https://a.ltrbxd.com/resized/film-poster/1/3/5/7/8/4/1/1357841-anaganaga-0-230-0-345-crop.jpg" group-title="✨ South Special ✨",Anaganaga (2025) Hindi Dubbed
+https://speedostream1.com/embed-e16i1b0wbl7c.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMDgxMDdiNGItY2FhNy00YWI1LTgwNWMtNGJmM2JiMDFhOTI0XkEyXkFqcGc@._V1_FMjpg_UY675_.jpg" group-title="✨ South Special ✨",Hail Mary (2026) Hindi Dubbed
+https://speedostream1.com/embed-izy8mpj5img4.html
+#EXTINF:-1 tvg-logo="https://img.airtel.tv/unsafe/fit-in/260x0/filters:format(webp)/https://xstreamcp-assets-msp.streamready.in/assets/MANORAMAMAX/MOVIE/69d8082c3bbaea4a755f5cbe/images/PORTRAIT/movie-1000x1500-thumbnail-flf83xljv2.jpeg" group-title="✨ South Special ✨",Haal (2025) Hindi Dubbed
+https://speedostream1.com/embed-751i5jwa9spg.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BNmRhZmJhYjMtYTMwMi00Y2EyLWExMTktMTQ2MDI1YTZhODIzXkEyXkFqcGc@._V1_FMjpg_UY640_.jpg" group-title="✨ South Special ✨",Pluto (2026) Hindi Dubbed
+https://speedostream1.com/embed-qlfjk33cbsxw.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BNGNiNGM0OTYtYmRjZC00MDhmLTg3Y2QtZmIxOGUxNjIzY2I5XkEyXkFqcGc@._V1_FMjpg_UY720_.jpg" group-title="✨ South Special ✨",ENE Repeat (2026) Hindi Dubbed
+https://speedostream1.com/embed-st9j5hlbcyqz.html
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMjQwYTcwNGMtNGZlYS00NmUxLWE1NjItNjBkMmI3ZDcyZTNhXkEyXkFqcGc@._V1_FMjpg_UY640_.jpg" group-title="✨ South Special ✨",Melcow Pondicherry (2026) Hindi Dubbed
 https://speedostream1.com/embed-7vkvgkxxgd4t.html
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BZTgyZTI1ZTctMDlkMi00OTc0LTk3ZGYtN2ZiOTE4ZGVmODgyXkEyXkFqcGc@._V1_FMjpg_UY599_.jpg" group-title="✨ South Special ✨",Sehari (2022) Hindi Dubbed
@@ -1821,52 +1915,36 @@ https://speedostream1.com/embed-vuvd7cg2ozpe.html
 https://speedostream1.com/embed-tkcczdxbj0uj.html
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BODQzOTViOTYtMjU2MS00NDk3LWFjOGMtNGJlMDk2YzI3MDQ0XkEyXkFqcGc@._V1_FMjpg_UY693_.jpg" group-title="✨ South Special ✨",K.G.F: Chapter 2 (2022) Hindi Dubbed
 https://speedostream1.com/embed-kh4f7dr1fhln.html
-#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMjEzN2ZjYjUtZTI3NC00MzMyLWJiNDAtMDBiZGEzNTBiY2RkXkEyXkFqcGc@._V1_FMjpg_UY749_.jpg" group-title="✨ South Special ✨",Lucky Baskhar (2024) Hindi Dubbed
-https://speedostream1.com/embed-yhey95ahtq4i.html
-#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BZDkxNGZhMGItZjI4Yy00M2MwLWJjZjMtMjg1YzQ1ZjIwYTg3XkEyXkFqcGc@._V1_FMjpg_UY716_.jpg" group-title="✨ South Special ✨",Vikram (2022) Hindi Dubbed
-https://speedostream1.com/embed-860yycw5uqba.html
-#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BYjcxOGE2MDctNjhhZi00YzMxLThiZmMtYTA3Y2MzOTU1MDNkXkEyXkFqcGc@._V1_FMjpg_UY680_.jpg" group-title="✨ South Special ✨",Ruler (2019) Hindi Dubbed
-https://speedostream1.com/embed-j2ln60m4vimd.html
-#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BZDI5N2VjMzctMWZlNC00MDUwLWFlZjMtNjgzNTE5OGU4YTFiXkEyXkFqcGc@._V1_FMjpg_UY720_.jpg" group-title="✨ South Special ✨",29 (2026) Hindi Dubbed
-https://speedostream1.com/embed-40de9ddyktem.html
-#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BYzc4NWFlZTUtYTBjOS00NWFjLThhNTctZGViOTNjZGI3OWE0XkEyXkFqcGc@._V1_FMjpg_UY599_.jpg" group-title="✨ South Special ✨",Ugly Story (2026) Hindi Dubbed
-https://speedostream1.com/embed-f8cmcusa21o7.html
-#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BYzU5M2VjOTYtYjAwZS00ZjlhLThiMmQtM2ExM2Y5NTkyMjRmXkEyXkFqcGc@._V1_FMjpg_UY600_.jpg" group-title="✨ South Special ✨",Minnal Murali (2021) Hindi Dubbed
-https://speedostream1.com/embed-rgvbqjb3tw3b.html
-#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BOTRlY2YzZDgtMjNmOS00NzI2LTgyOTctNGU0N2NkMmFjN2M5XkEyXkFqcGc@._V1_FMjpg_UY749_.jpg" group-title="✨ South Special ✨",Election (2024) Hindi Dubbed
-https://speedostream1.com/embed-qexnev0qrugb.html
-#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BN2Q5ODI3MDItYTFiNC00OTlmLTk2NDktNWIwYjNiODk2NDI0XkEyXkFqcGc@._V1_FMjpg_UY600_.jpg" group-title="✨ South Special ✨",Hey Sinamika (2022) Hindi Dubbed
-https://speedostream1.com/embed-l96zeb7a81v3.html
-#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BNmViMzUxMmYtNjkwNi00OWIyLWJkYjMtOTFjMWI0YWIxZTUyXkEyXkFqcGc@._V1_FMjpg_UY600_.jpg" group-title="✨ Bollywood movies ✨",Gursheed Mohamad Singh (2026) Hindi Dubbed
-https://speedostream1.com/embed-ohgfiwsi10hm.html
-#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BOGJlMWViYzMtOTRhZS00MDc5LTliMzYtY2YxNTA5MWMyMTI2XkEyXkFqcGc@._V1_FMjpg_UY621_.jpg" group-title="✨ Bollywood movies ✨",Myakut (2020)
-https://speedostream1.com/embed-739fokchhuj7.html
-#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BYzJhZTU3MTAtNWY1Yi00NTkyLWEwZmYtNzA3OTQ1NWU0Njc5XkEyXkFqcGc@._V1_FMjpg_UY637_.jpg" group-title="✨ Bollywood movies ✨",Maitreyaa (2026) Hindi Dubbed
-https://speedostream1.com/embed-hcguli0n8qkg.html
-#EXTINF:-1 tvg-logo="https://mena-img-cdn-lb.aws.playco.com/promotionalassets/AVODBIGGBOSSS20CSY2026MHI/AVODBIGGBOSSS20CSY2026MHI-portrait-poster-v2.jpg" group-title="✨ Bollywood movies ✨",Bigg Boss (2026) Season 20 Episode 105
-https://speedostream1.com/embed-qvkeng7gml48.html
-#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BNzEzOGVmNGMtZWI4NC00ZDMxLTg1N2EtMDRhOTI1NmZhNmZlXkEyXkFqcGc@._V1_FMjpg_UY720_.jpg" group-title="✨ Bollywood movies ✨",Atithi Tum Kab Jaoge? (2010)
-https://speedostream1.com/embed-j3z28nnoa0j7.html
-#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BYjY5NmIzZmItMjRhMC00ZDljLWI5YjMtZDM0NGJhMTBjNzc0XkEyXkFqcGc@._V1_FMjpg_UY694_.jpg" group-title="✨ Bollywood movies ✨",Doordarshan (2020)
-https://speedostream1.com/embed-5jivatkuix3p.html
-#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BYWMwMzY4YzgtOWE1Zi00MTg4LWFmYjItN2MyNDI3MjcwYmE1XkEyXkFqcGc@._V1_FMjpg_UY645_.jpg" group-title="✨ Bollywood movies ✨",Mardaani 2 (2019)
-https://speedostream1.com/embed-wbg23ronrtia.html
-#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMTAxMjUwOTY2NjheQTJeQWpwZ15BbWU4MDQ4Njk3MTMx._V1_FMjpg_UX345_.jpg" group-title="✨ Bollywood movies ✨",Haal-e-Dil (2008)
-https://speedostream1.com/embed-gtieuma0bk17.html
-#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BYjM1YzU3MTItYzk3My00Yzg1LWIyZjMtYWRmOTNlMTc1NDk4XkEyXkFqcGc@._V1_FMjpg_UY600_.jpg" group-title="✨ Bollywood movies ✨",Devi Vigyanam (2026)
-https://speedostream1.com/embed-gu7z47n04aq1.html
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HZ6NUAEXYAA0b6U.jpg" group-title="✨ Bollywood movies ✨",The Great Indian Kapil Show (2026) Season 5 Episode 13 (Netflix)
-https://speedostream1.com/embed-39m8yxetdyzb.html
-#EXTINF:-1 tvg-logo="https://mena-img-cdn-lb.aws.playco.com/promotionalassets/AVODBIGGBOSSS20CSY2026MHI/AVODBIGGBOSSS20CSY2026MHI-portrait-poster-v2.jpg" group-title="✨ Bollywood movies ✨",Bigg Boss (2026) Season 20 Episode 103
-https://speedostream1.com/embed-tf044creoyhn.html
-#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BYThhM2VmNmItMDI3YS00YzU2LWEyOTEtYjUwNTFlNmQ0MDdhXkEyXkFqcGc@._V1_FMjpg_UY600_.jpg" group-title="✨ Bollywood movies ✨",Chor Nikal Ke Bhaga 2 (2026)
-https://speedostream1.com/embed-x5srpt8xjrsc.html
-#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BOGZhYjQzYTQtMTMwMS00ODFjLWFmOTItNTk0MDkxMDBkOTljXkEyXkFqcGc@._V1_FMjpg_UY720_.jpg" group-title="✨ Bollywood movies ✨",Doomsday Avengers (2026) Hindi Dubbed
-https://speedostream1.com/embed-wfovjdcc6ys9.html
-#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BOWFjMDU1ZTEtMzU5Ni00NzM0LTgzMjEtOTA1ZTY3N2E3YzZmXkEyXkFqcGc@._V1_FMjpg_UY600_.jpg" group-title="✨ Bollywood movies ✨",Bandaa Singh Chaudhary (2024)
-https://speedostream1.com/embed-kssitu26wumo.html
-#EXTINF:-1 tvg-logo="https://images.justwatch.com/poster/340391290/s718/season-4.jpg" group-title="✨ Bollywood movies ✨",The Great Indian Kapil Show (2026) Season 5 Episode 12 (Netflix)
-https://speedostream1.com/embed-z7yxlfgonfui.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMjI2ODk2MDUxMV5BMl5BanBnXkFtZTgwMTgzNjQxMTE@._V1_FMjpg_UY657_.jpg" group-title="✨ Bollywood movies ✨",Bewakoofiyaan (2014)
+https://speedostream1.com/embed-92fsv4bd5tsn.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BZTgzOTNlMmYtODYwMi00NWNhLWI4MGMtNTkxOTM2NWEyZTIwXkEyXkFqcGc@._V1_FMjpg_UX479_.jpg" group-title="✨ Bollywood movies ✨",Qaidi Band (2017)
+https://speedostream1.com/embed-gz5w7odryy5t.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMGY5NmQyM2UtMjFjMC00MmJiLWJiY2EtYTE4YzgzMTkwNDVjXkEyXkFqcGc@._V1_FMjpg_UY691_.jpg" group-title="✨ Bollywood movies ✨",Lootera (2013)
+https://speedostream1.com/embed-rhu4k7k8png6.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BNjIwMzZkZWUtZmVkMi00MjA2LWI1MGQtZTFmM2MyODliYjU0XkEyXkFqcGc@._V1_FMjpg_UY480_.jpg" group-title="✨ Bollywood movies ✨",Tum Se Achcha Kaun Hai (2002)
+https://speedostream1.com/embed-zb69taqv4pfa.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMDY1OGM4YzItMzJhMC00ZGNkLWI2YTgtMmVkOGIyOWY1OTVlXkEyXkFqcGc@._V1_FMjpg_UY693_.jpg" group-title="✨ Bollywood movies ✨",Shakuntala Devi (2020)
+https://speedostream1.com/embed-q9dtc3rc0non.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMjE4MTM4ODg0OV5BMl5BanBnXkFtZTcwOTc1MDEyNw@@._V1_FMjpg_UY695_.jpg" group-title="✨ Bollywood movies ✨",Sadda Adda (2012)
+https://speedostream1.com/embed-vfr1tuh64min.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BZGZkOGUzNjctNjNlZS00OWZkLTk0MmItODgxMGQ5MjczOTdiXkEyXkFqcGc@._V1_FMjpg_UY640_.jpg" group-title="✨ Bollywood movies ✨",The Big Bull (2021)
+https://speedostream1.com/embed-is7zihgsedpa.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BZDg3NTg0YTYtMjE3OS00NzExLThmNTUtODZmNDA2YWUxOGZkXkEyXkFqcGc@._V1_FMjpg_UY720_.jpg" group-title="✨ Bollywood movies ✨",Vijeyta (2025)
+https://speedostream1.com/embed-zd0lujppssil.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMmYwMmM4ZjYtZjY5MS00ZjQwLThkNzItY2Q5MGQ3MzljYmVhXkEyXkFqcGc@._V1_FMjpg_UY640_.jpg" group-title="✨ Bollywood movies ✨",Halfpace (2021)
+https://speedostream1.com/embed-bnvym1isgapr.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMzQ0NjI3NTUtMjZhMC00OWFkLWFlNTYtOWE5MzZhNjU1NTYxXkEyXkFqcGc@._V1_FMjpg_UX415_.jpg" group-title="✨ Bollywood movies ✨",Hulla (2008)
+https://speedostream1.com/embed-exr3lxz7vtg6.html
+#EXTINF:-1 tvg-logo="https://images.bhaskarassets.com/thumb/360x0/web2images/521/2026/12/17/whatsapp_image_2026-12-16_at_19_10_41_1797508960142.jpeg" group-title="✨ Bollywood movies ✨",Pyaar Ka Pressure Cooker (2026) Season 1 Epidode 1
+https://speedostream1.com/embed-od3nsavr88m1.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BYmM1N2FjNWYtZjJkMy00MGI4LWI1ZmEtNzA1MjhkOTE1MDYzXkEyXkFqcGc@._V1_FMjpg_UY480_.jpg" group-title="✨ Bollywood movies ✨",Daag: The Fire (1999)
+https://speedostream1.com/embed-oovsyqhkzi3y.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BOTEwMjU2NjEtMjYzMS00MDNmLWIzNDYtZDU3ZGRjMDRmZjAxXkEyXkFqcGc@._V1_FMjpg_UX465_.jpg" group-title="✨ Bollywood movies ✨",Raju Chacha (2000)
+https://speedostream1.com/embed-alupjfu0elnn.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BNThkYTgzYmItNTdmYy00NzMwLWEzMDctNDU4MTNhYzM5MzIwXkEyXkFqcGc@._V1_FMjpg_UY720_.jpg" group-title="✨ Bollywood movies ✨",Pinky Beauty Parlour (2023)
+https://speedostream1.com/embed-44v26rggf20c.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BZjc5OWIzOTgtMmM2ZS00ZjZhLTkyZWItMTFjYTc0NWQ4NzhkXkEyXkFqcGc@._V1_FMjpg_UY693_.jpg" group-title="✨ Bollywood movies ✨",Andhadhun (2018)
+https://speedostream1.com/embed-2imnu59bikg2.html
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BZmQwODM5NTctYzRkMi00MmIwLWFjODAtMTFiMWY2OWE3MGQyXkEyXkFqcGc@._V1_FMjpg_UY720_.jpg" group-title="✨ Hollywood movies ✨",Nowhere (2023) Hindi Dubbed
 https://speedostream1.com/embed-hseyyfji0hfw.html
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BYTM3MjczMmItOWNkMC00NWMwLThhY2QtNDc0YWY3NmY2MTNjXkEyXkFqcGc@._V1_FMjpg_UY695_.jpg" group-title="✨ Hollywood movies ✨",Population 436 (2006) Hindi Dubbed
@@ -4944,7 +5022,7 @@ https://prod-linear-media.toffeelive.com/cdn/live/euro_sports_hd/playlist.m3u8?e
 #EXTINF:-1 tvg-id="-Xz3PJwBcqxnFHJBDAlE" tvg-name="Mohona TV" tvg-logo="https://assets-prod.services.toffeelive.com/-Xz3PJwBcqxnFHJBDAlE/posters/fecea361-8b60-4aeb-a530-6e27eee8178a.png" group-title="🇧🇩BD User",Mohona TV
 https://prod-linear-media.toffeelive.com/cdn/live/mohona_tv/playlist.m3u8?edge-cache-token=Expires=1798268430~Starts=1798264830~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=GnUwkdY0K_MCfsfwWjIF1yAHV9apQNW4skROLF_sJ2KyWW7oVpXbjo-y6edASrF4Et7c1Kz33g0on1roPTGwAw
 #EXTINF:-1 tvg-id="tapmad-20713" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797932012540x302.jpg" group-title="🇧🇩BD User",Australia vs New Zealand - 3rd Test - New Zealand Tour of Australia 2026/27
-https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
+https://vodnewv2.in-maa-1.linodeobjects.com/promos/Tapmadpromo/master.m3u8
 #EXTINF:-1 tvg-id="019de785-3984-7c6c-b734-30d6bb22b3b8" tvg-name="Ananda TV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_fb867854a7203c153946b83ab4e972e6_playmist_ananda_tv_400x400.jpg" group-title="🇧🇩BD User",Ananda TV
 https://tvsen6.aynaott.com/LeUAsthsyhAsdfdBf/index.m3u8
 #EXTINF:-1 tvg-id="019de785-396e-7c75-b530-cb197f010279" tvg-name="Asian TV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_a5ac9561e182c07073e46bc30b3c8cab_playmist_asian_tv.png" group-title="🇧🇩BD User",Asian TV
