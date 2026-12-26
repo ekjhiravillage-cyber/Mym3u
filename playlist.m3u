@@ -8,6 +8,13 @@ https://in-mc-vod.fancode.com/mumbai/4251129_english_hls_cef01bc3172189_1ta-di_h
 https://in-mc-vod.fancode.com/mumbai/4251279_english_hls_ff4e677bf359904_7ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 tvg-id="4249880" tvg-name="Western Sydney Wanderers Vs Newcastle Jets" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249880_53101_SYW_NJ_fc-Web_1792223294397.jpg" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Western Sydney Wanderers Vs Newcastle Jets
 https://in-mc-vod.fancode.com/mumbai/4249880_english_hls_1e1bf61aa051731_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://tv.assets.pressassociation.io/38b75a3f-04c9-5d30-9777-7ec5c68de3a6.jpg",Live Premier League
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest.type=mpd
+#EXTHTTP:{"Cookie":"hdntl=exp=1797745428~acl=%2f*~id=ab405d25cbb27ddc0cda6148b5f04321~data=hdntl~hmac=a5e0d1d5dcd189151f8e575fdafab7e268e6062e353396aa773a2d75cae720c9","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
 #EXTINF:-1 tvg-logo="https://tv.assets.pressassociation.io/8d898921-fb67-54ba-9db1-9a31b50d0ef3.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Live Big Bash League
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?0xkrzvr4l59mi1tcl89z/index.m3u8
 #EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://tv.assets.pressassociation.io/a62e342b-a1af-556b-899c-3d9f88c66447.jpg",Live Test Cricket
@@ -40,8 +47,6 @@ https://prtstream-sports-channel.poonamchouhan076.workers.dev/?kd84hj7165bdgh43f
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?0xkrzvr4l59mi1tcl89z/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Denizli – Fenerbahce
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?yr168x1669ki24l83nci/index.m3u8
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Sinara – Surgut
-https://prtstream-sports-channel.poonamchouhan076.workers.dev/?46635wlzv5862myat6zu/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/vtb.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Dynamo Vladivostok – Yenisey
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?qhb8w7e1kmqn8fw9453f/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/tennis.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Mirra Andreeva – Iga Swiatek
@@ -1036,9 +1041,9 @@ https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_6
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251690_53196_FRT_BLS_fc-Web.jpg" group-title="✨Upcoming Events✨", Fortune vs Blue Star (BCB D3 Trophy T20 2026-27) | 05:30:00 PM 26-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250031_52993_SHF_MIDD_fc-web.jpg" group-title="✨Upcoming Events✨", Sheffield United F.C. vs Middlesbrough F.C. (EFL Championship 2026-27) | 06:00:00 PM 26-12-
-https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251280_53175_THU_REN_fc-web_1797426126310.jpg" group-title="✨Upcoming Events✨", Sydney Thunder vs Melbourne Renegades (Big Bash League, 2026-27) | 01:45:00 PM 27-12-
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250031_52993_SHF_MIDD_fc-web.jpg" group-title="✨Upcoming Events✨", Sheffield United F.C. vs Middlesbrough F.C. (EFL Championship 2026-27) | 06:00:00 PM 26-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250032_52993_BLK_BIR_fc-web.jpg" group-title="✨Upcoming Events✨", Blackburn Rovers F.C. vs Birmingham City F.C. (EFL Championship 2026-27) | 08:30:00 PM 26-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
@@ -1097,6 +1102,8 @@ https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_6
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251698_53196_CIB_WAL_fc-Web.jpg" group-title="✨Upcoming Events✨", Citizens Bank vs Walton (BCB D3 Trophy T20 2026-27) | 01:15:00 PM 01-01-2027
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249887_53101_AFC_ADL_fc-Web_1792223294713.jpg" group-title="✨Upcoming Events✨", Auckland vs Adelaide United (A-League 2026-27) | 09:30:00 AM 01-01-2027
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249888_53101_SYW_MAC_fc-Web_1792223292310.jpg" group-title="✨Upcoming Events✨", Western Sydney Wanderers vs Macarthur (A-League 2026-27) | 01:30:00 PM 01-01-2027
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 group-title="Sports" tvg-logo="https://play-lh.googleusercontent.com/er4ksK8s_fxjt_TM-mtCKsxi6PU7JZ7JA3jR5z0t0XvL2nBcI5aqQYkrjw8IAklO_Nip1CnXDd6gd92GeoJwdg",PGA Tour
 https://dbrb49pjoymg4.cloudfront.net/10001/99991281/hls/playlist.m3u8?ads.xumo_channelId=99991281
