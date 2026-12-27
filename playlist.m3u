@@ -1,7 +1,5 @@
 #EXTM3U
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031469/1798206878860934_super_smash_AucklandAces_v_NorthernBrave_landscape_thumb.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", Auckland Aces vs Northern Brave - 27 Dec 2026  [ENG] - Men's Super Smash 2026/27
-https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive2712/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798397732~acl=/*~id=52093839277156668726035498463232~hmac=aa4151288ccbb2e91d000e1aff15fc64fe6b08a0cf6ff1cb51aef3e217f6666a
 #EXTINF:-1 tvg-id="4250961" tvg-name="Australia Vs New Zealand" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Australia-vs-New-Zealand-Test-Series-webl_1797415968505.png" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Australia Vs New Zealand
 https://in-mc-vod.fancode.com/mumbai/4250961_english_hls_97d299f1d072153_2ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 tvg-id="4249881" tvg-name="Melbourne City Vs Auckland" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249881_53101_MLC_AFC_fc-Web_1792223292254.jpg" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Melbourne City Vs Auckland
@@ -13,6 +11,12 @@ https://in-mc-vod.fancode.com/mumbai/4249881_english_hls_e64675073576642_1ta-di_
 #KODIPROP:inputstream.adaptive.manifest.type=mpd
 #EXTHTTP:{"Cookie":"hdntl=exp=1797745428~acl=%2f*~id=ab405d25cbb27ddc0cda6148b5f04321~data=hdntl~hmac=a5e0d1d5dcd189151f8e575fdafab7e268e6062e353396aa773a2d75cae720c9","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
+#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://tv.assets.pressassociation.io/1d594b9c-7255-5171-b17e-279ebe5381e8.jpg",Live A-League
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest.type=mpd
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd
 #EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://tv.assets.pressassociation.io/e4b12ba6-af74-585e-b3c1-83817c89ba73.jpg",Live: A-League Women
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca
@@ -5711,10 +5715,6 @@ https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF9
 https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/voadoc.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Voice of America | VOA TV" tvg-logo="https://www.jagobd.com/wp-content/uploads/2019/10/vooa-150x150.jpg?x89217" group-title="🇧🇩BD User",Voice of America | VOA TV
 https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/voa.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="tapmad-20713" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17979320121020x576.jpg" group-title="🇧🇩BD User", Australia vs New Zealand - 3rd Test - New Zealand Tour of Australia 2026/27
-https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
-#EXTINF:-1 tvg-id="tapmad-20958" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17977971291020x576.jpg" group-title="🇧🇩BD User", MSL - Finals - Final - Melbourne Super League Premiers 2026
-https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8
 #EXTINF:-1 tvg-id="ten_cricket_hd" tvg-name="Ten Cricket HD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_02acdeae59c623909174fee5049a47ae_goplay_ten_ckt_logo.png",Ten Cricket HD
 https://drk6xq0vhn.gpcdn.net/hls/ten_cricket_hd.m3u8
 #EXTINF:-1 tvg-id="sony_sports_ten_5_hd" tvg-name="Sony Sports Ten 5 HD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2025/11/09/images_35c210582ce0f2725636ea0b92623692_goplay_thumbnail_0008_sony_sports_ten_5_hd.jpg",Sony Sports Ten 5 HD
