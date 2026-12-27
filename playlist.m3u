@@ -37,6 +37,8 @@ https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest.type=mpd
 https://wbd.skandha.tv/EuroSport/EuroSport.isml/.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/au.webp" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Adelaide United – Central Coast Mariners
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?d8a38298674a349f2dcc/index.m3u8
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMGRiZWU1YzQtODBkMi00NDZhLWE0YWMtMjk5OTZjYzVmNjE3XkEyXkFqcGc@._V1_FMjpg_UY600_.jpg" group-title="✨New Movies",Jumanji: Open World (2026) Hindi Dubbed
 https://speedostream1.com/embed-13m1bidz4n38.html
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BYWRlNDM0MjMtZWVlYy00MmZhLWI0NDgtYTgxZjdiOTQxMjNlXkEyXkFqcGc@._V1_FMjpg_UY600_.jpg" group-title="✨New Movies",Harry Potter (2026) Season 1 Episode 2 Hindi Dubbed
