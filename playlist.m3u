@@ -40,6 +40,8 @@ https://livetv.hotstar.com/mp2/gec-india-1540068334/3468fd902b12418598cabe63585e
 #EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)
 #EXTHTTP:{"Cookie":"hdntl=exp=1798416061~acl=%2f*~id=8a3ca6fb1e0946ed374f19a43284a4a3~data=hdntl~hmac=99125436990033c37ee20b10f2c10680aab338426a39b5997c5f03bd2e5c7a9a","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
 https://livetv.hotstar.com/mp1/gec-india-1540065782/fce958099ca84fc3b980e651a4a668a8/index.mpd
+#EXTINF:-1 tvg-id="4248716" tvg-name="Al Nassr Fc Vs Al Wasl F.c." tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4248716_53053_ANF_AWS_fc-Web.jpg" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Al Nassr Fc Vs Al Wasl F.c.
+https://in-mc-vod.fancode.com/mumbai/4248716_english_hls_0f8df4353b76458_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://tv.assets.pressassociation.io/49357243-e088-54ca-9ec7-3aa88a17edb0.jpg",Live: The Gallagher PREM
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
