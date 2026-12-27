@@ -25,6 +25,14 @@ https://crimson-dew-93bb.prtstream.workers.dev/?url=https%3A%2F%2Fbl.rutube.ru%2
 #EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)
 #EXTHTTP:{"Cookie":"hdntl=exp=1798416061~acl=%2f*~id=8a3ca6fb1e0946ed374f19a43284a4a3~data=hdntl~hmac=99125436990033c37ee20b10f2c10680aab338426a39b5997c5f03bd2e5c7a9a","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
 https://livetv.hotstar.com/mp2/gec-india-1540073624/4a56d383d1074f3d908a7f9b7a3321f1/index.mpd
+#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/1176/1783001141176-h",Hull City vs. Liverpool-Premier League Highlights
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=ae3b1efc6eee47fa90e0360b16ad0000:3c8be3ec7a4e4ab6994725420d95f971
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest.type=mpd
+#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)
+#EXTHTTP:{"Cookie":"hdntl=exp=1798416061~acl=%2f*~id=8a3ca6fb1e0946ed374f19a43284a4a3~data=hdntl~hmac=99125436990033c37ee20b10f2c10680aab338426a39b5997c5f03bd2e5c7a9a","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
+https://livetv.hotstar.com/mp1/gec-india-1540068723/bf078703201f419b89e87fedda08b8f1/index.mpd
 #EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPmrDTFULS06Piyyf6jVUULReD8DPSFDL52Spf3yNH6RBmW__2rRv1lB0y&s=10",Live-Sydney Thunder vs. Melbourne Renegades-Big Bash League Cricket
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814
@@ -37,8 +45,6 @@ https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest.type=mpd
 https://wbd.skandha.tv/EuroSport/EuroSport.isml/.mpd
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/cricket.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",South Africa – England
-https://prtstream-sports-channel.poonamchouhan076.workers.dev/?n3af625p2we29ef9ysa0/index.m3u8
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMWQzOWZmNDMtM2QxYS00MzhiLTlhNzYtMDI3Y2FkZTEyMDUzXkEyXkFqcGc@._V1_FMjpg_UY720_.jpg" group-title="✨New Movies",Harry Potter (2026) Season 1 Episode 1 Hindi Dubbed
 https://speedostream1.com/embed-hgu33fjyfetj.html
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMDQwZmFkZTYtMjg2Ni00MDMxLWE0ZDUtMmU4ZDYwY2YyZjhlXkEyXkFqcGc@._V1_FMjpg_UY599_.jpg" group-title="✨New Movies",Aakasamlo Oka Tara (2026) Hindi Dubbed
