@@ -1,5 +1,21 @@
 #EXTM3U
 #EXTM3U
+#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://iili.io/LwD9EPoJ.png",Ind vs SL [Hindi]
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=b9f1cb8a1361457bbd8097f8c2590000:1960274b7ba344cb899eba2e80916774
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest.type=mpd
+#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)
+#EXTHTTP:{"Cookie":"hdntl=exp=1798416061~acl=%2f*~id=8a3ca6fb1e0946ed374f19a43284a4a3~data=hdntl~hmac=99125436990033c37ee20b10f2c10680aab338426a39b5997c5f03bd2e5c7a9a","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
+https://livetv.hotstar.com/mp1/gec-india-1540068295/5a4eb3ac6e424eef8a30962d2232f80f/index.mpd
+#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://iili.io/LwD9EPoJ.png",Ind vs SL [Telugu]
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=4634b32328f242e3be51c3e06cde0000:42e90ab215bf4a438b55851b5e0f50dc
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest.type=mpd
+#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)
+#EXTHTTP:{"Cookie":"hdntl=exp=1798416061~acl=%2f*~id=8a3ca6fb1e0946ed374f19a43284a4a3~data=hdntl~hmac=99125436990033c37ee20b10f2c10680aab338426a39b5997c5f03bd2e5c7a9a","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
+https://livetv.hotstar.com/mp2/gec-india-1540068280/e8c0ed405e544793a1f827c477839581/index.mpd
 #EXTINF:-1 tvg-id="4251129" tvg-name="South Africa Vs England" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/South-Africa-vs-England-Test-Series-web.png" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",South Africa Vs England
 https://in-mc-vod.fancode.com/mumbai/4251129_english_hls_cef01bc31755798_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 tvg-id="4251280" tvg-name="Sydney Thunder Vs Melbourne Renegades" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251280_53175_THU_REN_fc-app_1797426127329.jpg" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Sydney Thunder Vs Melbourne Renegades
@@ -44,6 +60,36 @@ https://prtstream-sports-channel.poonamchouhan076.workers.dev/?e7ju4jee2r3z1iz8s
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest.type=mpd
 https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMGRiZWU1YzQtODBkMi00NDZhLWE0YWMtMjk5OTZjYzVmNjE3XkEyXkFqcGc@._V1_FMjpg_UY600_.jpg" group-title="✨New Movies",Jumanji: Open World (2026) Hindi Dubbed
+https://speedostream1.com/embed-13m1bidz4n38.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BYWRlNDM0MjMtZWVlYy00MmZhLWI0NDgtYTgxZjdiOTQxMjNlXkEyXkFqcGc@._V1_FMjpg_UY600_.jpg" group-title="✨New Movies",Harry Potter (2026) Season 1 Episode 2 Hindi Dubbed
+https://speedostream1.com/embed-2vflc442k3q7.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMTVlZWE1NWQtYjZiNy00NWZjLTgzZjgtYzJmZGEzZWMyZmVmXkEyXkFqcGc@._V1_FMjpg_UY600_.jpg" group-title="✨New Movies",Ghost Soldier (2026) Hindi Dubbed
+https://speedostream1.com/embed-f66ri5rwf08g.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMzU1NmM5NTItOGJiYi00OWU3LTg1OTUtYzAzYjRlZmEyNzdjXkEyXkFqcGc@._V1_FMjpg_UY720_.jpg" group-title="✨New Movies",Dhai Chaal (2026) Season 1 Episode 13-16
+https://speedostream1.com/embed-6zjdwjz9nge7.html
+#EXTINF:-1 tvg-logo="https://ingfree.website/ib/amNhgBRwER.jpg" group-title="✨New Movies",Lalach (2026) Season 1 Episode 1 (Mastiplay Originals)
+https://speedostream1.com/embed-e1i80ynj7qnw.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BYzg4ZTU3ZTQtY2ZjMy00ZTRlLTlkMTQtYzI5ZDlmZmJlYzMzXkEyXkFqcGc@._V1_FMjpg_UY480_.jpg" group-title="✨New Movies",Khoda Hostel Nikla Ladka (2023) Season 1 Episode 8 (Hunters Originals)
+https://speedostream1.com/embed-40xw8m7wo4sa.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMWQzOWZmNDMtM2QxYS00MzhiLTlhNzYtMDI3Y2FkZTEyMDUzXkEyXkFqcGc@._V1_FMjpg_UY720_.jpg" group-title="✨New Movies",Harry Potter (2026) Season 1 Episode 1 Hindi Dubbed
+https://speedostream1.com/embed-hgu33fjyfetj.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMDQwZmFkZTYtMjg2Ni00MDMxLWE0ZDUtMmU4ZDYwY2YyZjhlXkEyXkFqcGc@._V1_FMjpg_UY599_.jpg" group-title="✨New Movies",Aakasamlo Oka Tara (2026) Hindi Dubbed
+https://speedostream1.com/embed-p52mdyxjd9e6.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMWMxYTI2ZjQtOTMxNS00N2I2LTlmNWYtMmZmNmY3OGMyNTM5XkEyXkFqcGc@._V1_FMjpg_UX480_.jpg" group-title="✨New Movies",Shaadi Mubarak Ho (2026) Season 1 Episode 4 (Chill Originals)
+https://speedostream1.com/embed-gzqkq51ycxgr.html
+#EXTINF:-1 tvg-logo="https://ingfree.website/ib/ezGZHmdyCF.jpg" group-title="✨New Movies",Hawas (2024) Season 1 Episode 4 (Hunters Originals)
+https://speedostream1.com/embed-2bg7njavx0sx.html
+#EXTINF:-1 tvg-logo="https://ingfree.website/ib/IJg8H3kUQa.jpg" group-title="✨New Movies",Hawas (2024) Season 1 Episode 3 (Hunters Originals)
+https://speedostream1.com/embed-pfulj6s0br3m.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BM2U4ZWQwMDEtMTcwOC00ZTZlLThhY2MtMTE1YzMzOWZkMzc1XkEyXkFqcGc@._V1_FMjpg_UY600_.jpg" group-title="✨New Movies",King (2026)
+https://speedostream1.com/embed-xrraxufpdcos.html
+#EXTINF:-1 tvg-logo="https://ingfree.website/ib/vJupGNw1tX.jpg" group-title="✨New Movies",Kaalchakra Paap Ka Bandhan (2026) Season 1 Part 1 (Ullu Originals)
+https://speedostream1.com/embed-2htnn5jo4wuq.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMTkxNTFlMzktMmE4MS00MzE1LWIzYTEtYTY1OWVjZDRiZDdkXkEyXkFqcGc@._V1_FMjpg_UY600_.jpg" group-title="✨New Movies",Jumanji: Open World (2026)
+https://speedostream1.com/embed-hfpjw14u94ss.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BOGI5MTc5M2EtYTQ3Yi00NDFkLTg1NTgtMGI5NzJkZGY2MzA3XkEyXkFqcGc@._V1_FMjpg_UY594_.jpg" group-title="✨New Movies",Adhure Hum Adhure Tum (2026)
+https://speedostream1.com/embed-kvlvp7o00f2v.html
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6137.png"  group-title="🎬 new 4k",Scene (2026) (Hindi + Tamil) Dual Audio UnCut South Movie HD ESub [720p]
 https://pixeldrain.dev/api/file/yRQ1Y5C7?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6111.png"  group-title="🎬 new 4k",Aadarsha Kutumbam House No 47 - AK47 (2026) (Hindi + Telugu) Dual Audio UnCut South Movie HD ESub [720p]
@@ -2932,6 +2978,66 @@ http://edge02.cdn.omxx.net/live/in/in/zee/zee_bollywood/index.m3u8
 https://j6nfugukcl.gpcdn.net/tile_5/master.m3u8
 #EXTINF:-1 tvg-id="ZeeTalkies.in@SD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_TALKIES/images/LOGO_HD/LOGO_HD_image.png" group-title="🌎Worldwide - Movies",Zee Talkies (1080p)
 http://edge02.cdn.omxx.net/live/in/in/zee/zee_talkies/index.m3u8
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMTU0MzI3MzMzOF5BMl5BanBnXkFtZTcwNjMzMjU1MQ@@._V1_FMjpg_UY688_.jpg" group-title="✨ Action movies✨",In the Name of the King: A Dungeon Siege Tale (2007) Hindi Dubbed
+https://speedostream1.com/embed-4pqh39du4l88.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BZDMyYWU4NzItZDY0MC00ODE2LTkyYTMtMzNkNDdmYmFhZDg0XkEyXkFqcGc@._V1_FMjpg_UY719_.jpg" group-title="✨ Action movies✨",Venom: The Last Dance (2024) Hindi Dubbed
+https://speedostream1.com/embed-t9dl2moagwdy.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BNGE2MWQwODUtN2VhZC00NzkzLTgzMTMtOTU4Mjk1NWFhYTAzXkEyXkFqcGc@._V1_FMjpg_UY720_.jpg" group-title="✨ Action movies✨",Shattered (2025) Hindi Dubbed
+https://speedostream1.com/embed-0vkbsf9519ip.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMGRiZWU1YzQtODBkMi00NDZhLWE0YWMtMjk5OTZjYzVmNjE3XkEyXkFqcGc@._V1_FMjpg_UY600_.jpg" group-title="✨ Action movies✨",Jumanji: Open World (2026) Hindi Dubbed
+https://speedostream1.com/embed-13m1bidz4n38.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMTVlZWE1NWQtYjZiNy00NWZjLTgzZjgtYzJmZGEzZWMyZmVmXkEyXkFqcGc@._V1_FMjpg_UY600_.jpg" group-title="✨ Action movies✨",Ghost Soldier (2026) Hindi Dubbed
+https://speedostream1.com/embed-f66ri5rwf08g.html
+#EXTINF:-1 tvg-logo="https://i.discogs.com/vueTuh58nbA66REdeCZtsJuZRB5CXn9WF_SldMYlzbM/rs:fit/g:sm/q:90/h:600/w:373/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2OTUy/NjI1LTE2MTA3OTY5/MzQtMTEwNS5qcGVn.jpeg" group-title="✨ Action movies✨",Deewaanapan (2001)
+https://speedostream1.com/embed-mcucsqv97t0t.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BYzRiOWU3ZjYtMWUzNC00OTk4LWI2NDEtM2UzMjBhNzNmYTk0XkEyXkFqcGc@._V1_FMjpg_UY600_.jpg" group-title="✨ Action movies✨",Bougainvillea (2024) Hindi Dubbed
+https://speedostream1.com/embed-pltz0qy6gs3y.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BNzgwMzUzNGUtMWRkNS00MGQ5LWE3YmItMGIwNWQ3YTg3YTU4XkEyXkFqcGc@._V1_FMjpg_UY693_.jpg" group-title="✨ Action movies✨",Bang Bang! (2014)
+https://speedostream1.com/embed-duv7g9j8hzp0.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMTM3NTg2NDQzOF5BMl5BanBnXkFtZTcwNjc2NzQzOQ@@._V1_FMjpg_UY711_.jpg" group-title="✨ Action movies✨",Fast & Furious 6 (2013) Hindi Dubbed
+https://speedostream1.com/embed-twl2v8r27f4i.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BYjVmZWZkMTktODNiYS00YTYzLWE4NDAtYTgwOGFhYjc4ZGQ4XkEyXkFqcGc@._V1_FMjpg_UY600_.jpg" group-title="✨ Action movies✨",The Night Agent (2025) Season 2 Hindi Dubbed (Netflix)
+https://speedostream1.com/embed-o31i8z7mgir5.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BOTgyOGQ3ZTEtMGQ0Ni00YjI1LTgxYjItOTJjMjhiZWE1YWZkXkEyXkFqcGc@._V1_FMjpg_UY710_.jpg" group-title="✨ Action movies✨",The Recruit (2025) Season 2 Hindi Dubbed (Netflix)
+https://speedostream1.com/embed-hp940nuzqsw8.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BM2U4ZWQwMDEtMTcwOC00ZTZlLThhY2MtMTE1YzMzOWZkMzc1XkEyXkFqcGc@._V1_FMjpg_UY600_.jpg" group-title="✨ Action movies✨",King (2026)
+https://speedostream1.com/embed-xrraxufpdcos.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMTk4NjQwYTAtMmZlOC00NTU5LWEwNmMtN2JiMGIxMjhiZDBiXkEyXkFqcGc@._V1_FMjpg_UY600_.jpg" group-title="✨ Action movies✨",Squid Game (2025) Season 3 Hindi Dubbed (Netflix)
+https://speedostream1.com/embed-35bhm9n4oo8y.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMjExYTlmMjctY2RhZS00MDIwLWEwOTItZmEwMjFjOWI4YzU0XkEyXkFqcGc@._V1_FMjpg_UY695_.jpg" group-title="✨ Action movies✨",Marshals (2026) Season 1 Hindi Dubbed (Netflix)
+https://speedostream1.com/embed-8llhtsxph754.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BYjQ1ZTUzMWMtY2VkNS00ZDRjLWEwODYtYmFkMWJiNTQxMDUzXkEyXkFqcGc@._V1_FMjpg_UY711_.jpg" group-title="✨ Action movies✨",Aquaman and the Lost Kingdom (2023) Hindi Dubbed
+https://speedostream1.com/embed-xf3e02iv73x5.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMTU0MzI3MzMzOF5BMl5BanBnXkFtZTcwNjMzMjU1MQ@@._V1_FMjpg_UY688_.jpg" group-title="✨ Adventure movies ✨",In the Name of the King: A Dungeon Siege Tale (2007) Hindi Dubbed
+https://speedostream1.com/embed-4pqh39du4l88.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BZDMyYWU4NzItZDY0MC00ODE2LTkyYTMtMzNkNDdmYmFhZDg0XkEyXkFqcGc@._V1_FMjpg_UY719_.jpg" group-title="✨ Adventure movies ✨",Venom: The Last Dance (2024) Hindi Dubbed
+https://speedostream1.com/embed-t9dl2moagwdy.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BZWM1ZjdjODUtNGIzNC00NWY3LTkzMjctMjEyMTU2N2NhYmVkXkEyXkFqcGc@._V1_FMjpg_UY700_.jpg" group-title="✨ Adventure movies ✨",Mufasa: The Lion King (2024) Hindi Dubbed
+https://speedostream1.com/embed-2558do38aw72.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BOGJlYjliMGMtYTAxOC00YWU4LWE1NTktM2NhMDdmZTcxOTk2XkEyXkFqcGc@._V1_FMjpg_UY600_.jpg" group-title="✨ Adventure movies ✨",The Ba***ds of Bollywood (2025) Season 1 (Netflix)
+https://speedostream1.com/embed-5o6ow7rce9xs.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMGRiZWU1YzQtODBkMi00NDZhLWE0YWMtMjk5OTZjYzVmNjE3XkEyXkFqcGc@._V1_FMjpg_UY600_.jpg" group-title="✨ Adventure movies ✨",Jumanji: Open World (2026) Hindi Dubbed
+https://speedostream1.com/embed-13m1bidz4n38.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BYWRlNDM0MjMtZWVlYy00MmZhLWI0NDgtYTgxZjdiOTQxMjNlXkEyXkFqcGc@._V1_FMjpg_UY600_.jpg" group-title="✨ Adventure movies ✨",Harry Potter (2026) Season 1 Episode 2 Hindi Dubbed
+https://speedostream1.com/embed-2vflc442k3q7.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BNzgwMzUzNGUtMWRkNS00MGQ5LWE3YmItMGIwNWQ3YTg3YTU4XkEyXkFqcGc@._V1_FMjpg_UY693_.jpg" group-title="✨ Adventure movies ✨",Bang Bang! (2014)
+https://speedostream1.com/embed-duv7g9j8hzp0.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BZmJhNzk4OGMtOTlmNC00ODAxLWFkYjYtY2RhYWVmNDg5YmViXkEyXkFqcGc@._V1_FMjpg_UY711_.jpg" group-title="✨ Adventure movies ✨",The Cat in the Hat (2026) Hindi Dubbed
+https://speedostream1.com/embed-8hswk7mdi3eg.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BYjQ1ZTUzMWMtY2VkNS00ZDRjLWEwODYtYmFkMWJiNTQxMDUzXkEyXkFqcGc@._V1_FMjpg_UY711_.jpg" group-title="✨ Adventure movies ✨",Aquaman and the Lost Kingdom (2023) Hindi Dubbed
+https://speedostream1.com/embed-xf3e02iv73x5.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMTM3NTg2NDQzOF5BMl5BanBnXkFtZTcwNjc2NzQzOQ@@._V1_FMjpg_UY711_.jpg" group-title="✨ Adventure movies ✨",Fast & Furious 6 (2013) Hindi Dubbed
+https://speedostream1.com/embed-twl2v8r27f4i.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMmVhMmMxNmYtYTRkOS00NWQzLTk5ZDEtM2JhNjNjYjg0YmYxXkEyXkFqcGc@._V1_FMjpg_UY480_.jpg" group-title="✨ Adventure movies ✨",Kurukshetra (2025) Season 1 Part 1 (Netflix)
+https://speedostream1.com/embed-mdoxm4rwldja.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BOTgyOGQ3ZTEtMGQ0Ni00YjI1LTgxYjItOTJjMjhiZWE1YWZkXkEyXkFqcGc@._V1_FMjpg_UY710_.jpg" group-title="✨ Adventure movies ✨",The Recruit (2025) Season 2 Hindi Dubbed (Netflix)
+https://speedostream1.com/embed-hp940nuzqsw8.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BOWRjZTZkMjQtNjhjYS00YThjLWI3OWUtYzRhZjE3NWQxYzE5XkEyXkFqcGc@._V1_FMjpg_UY642_.jpg" group-title="✨ Adventure movies ✨",Rise of the Conqueror (2026) Hindi Dubbed
+https://speedostream1.com/embed-5przm68r8a5t.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMWQzOWZmNDMtM2QxYS00MzhiLTlhNzYtMDI3Y2FkZTEyMDUzXkEyXkFqcGc@._V1_FMjpg_UY720_.jpg" group-title="✨ Adventure movies ✨",Harry Potter (2026) Season 1 Episode 1 Hindi Dubbed
+https://speedostream1.com/embed-hgu33fjyfetj.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMTkxNTFlMzktMmE4MS00MzE1LWIzYTEtYTY1OWVjZDRiZDdkXkEyXkFqcGc@._V1_FMjpg_UY600_.jpg" group-title="✨ Adventure movies ✨",Jumanji: Open World (2026)
+https://speedostream1.com/embed-hfpjw14u94ss.html
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BZWM1ZjdjODUtNGIzNC00NWY3LTkzMjctMjEyMTU2N2NhYmVkXkEyXkFqcGc@._V1_FMjpg_UY700_.jpg" group-title="✨ Anime movies ✨",Mufasa: The Lion King (2024) Hindi Dubbed
 https://speedostream1.com/embed-2558do38aw72.html
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BNTc5YzJiNzYtYjNjNC00MTQzLTlmNzktOWRjMzkxZTNkZjQ4XkEyXkFqcGc@._V1_FMjpg_UY711_.jpg" group-title="✨ Anime movies ✨",The Canterville Ghost (2023) Hindi Dubbed
@@ -3052,6 +3158,36 @@ https://speedostream1.com/embed-frlooeg0oo4p.html
 https://speedostream1.com/embed-nr7oo5oge9dh.html
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMDdiNzY2YTEtMzEwYS00MWM3LWEwODYtNzljZTFhMmY1ODY0XkEyXkFqcGc@._V1_FMjpg_UY600_.jpg" group-title="✨ Drama movies ✨",Doosra (2026)
 https://speedostream1.com/embed-1vnrqzgpot6p.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMTQ5MTUzMTAzMl5BMl5BanBnXkFtZTcwNTE0NTcyMw@@._V1_FMjpg_UY713_.jpg" group-title="✨ Family movies ✨",Charlotte’s Web (2006) Hindi Dubbed
+https://speedostream1.com/embed-xzwkv4yjd2p9.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BOTg4NTYzODE1Ml5BMl5BanBnXkFtZTcwNDUyMjA0Mg@@._V1_FMjpg_UX353_.jpg" group-title="✨ Family movies ✨",Hotel for Dogs (2009) Hindi Dubbed
+https://speedostream1.com/embed-thg08gxvvpl9.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMjEzODg1ODY5NV5BMl5BanBnXkFtZTgwNTMyMzgwMzE@._V1_FMjpg_UX475_.jpg" group-title="✨ Family movies ✨",Gordy (1994) Hindi Dubbed
+https://speedostream1.com/embed-ltdhaibj1l2p.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMDY1OGM4YzItMzJhMC00ZGNkLWI2YTgtMmVkOGIyOWY1OTVlXkEyXkFqcGc@._V1_FMjpg_UY693_.jpg" group-title="✨ Family movies ✨",Shakuntala Devi (2020)
+https://speedostream1.com/embed-q9dtc3rc0non.html
+#EXTINF:-1 tvg-logo="https://d2gb25gcqep0v6.cloudfront.net/tentkotta-images/videos/thumbnails/VOU7yln6.webp" group-title="✨ Family movies ✨",Pogumidam Vegu Thooramillai (2024) Hindi Dubbed
+https://speedostream1.com/embed-l3tb7tjccv4v.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BZDg3NTg0YTYtMjE3OS00NzExLThmNTUtODZmNDA2YWUxOGZkXkEyXkFqcGc@._V1_FMjpg_UY720_.jpg" group-title="✨ Family movies ✨",Vijeyta (2025)
+https://speedostream1.com/embed-zd0lujppssil.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BNTc5YzJiNzYtYjNjNC00MTQzLTlmNzktOWRjMzkxZTNkZjQ4XkEyXkFqcGc@._V1_FMjpg_UY711_.jpg" group-title="✨ Family movies ✨",The Canterville Ghost (2023) Hindi Dubbed
+https://speedostream1.com/embed-gk50xtdlikm6.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BYWZkOTczZWEtYWQzNy00YWM4LWE5MTItNGI5YTYxZWU5NDZlXkEyXkFqcGc@._V1_FMjpg_UY600_.jpg" group-title="✨ Family movies ✨",13: The Musical (2022) Hindi Dubbed
+https://speedostream1.com/embed-2g4tvno970g3.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BZmJhNzk4OGMtOTlmNC00ODAxLWFkYjYtY2RhYWVmNDg5YmViXkEyXkFqcGc@._V1_FMjpg_UY711_.jpg" group-title="✨ Family movies ✨",The Cat in the Hat (2026) Hindi Dubbed
+https://speedostream1.com/embed-8hswk7mdi3eg.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMTQ4MzQzMzM2Nl5BMl5BanBnXkFtZTgwMTQ1NzU3MDI@._V1_FMjpg_UY672_.jpg" group-title="✨ Family movies ✨",Dangal (2016)
+https://speedostream1.com/embed-lighbramwowk.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BOTEwMjU2NjEtMjYzMS00MDNmLWIzNDYtZDU3ZGRjMDRmZjAxXkEyXkFqcGc@._V1_FMjpg_UX465_.jpg" group-title="✨ Family movies ✨",Raju Chacha (2000)
+https://speedostream1.com/embed-alupjfu0elnn.html
+#EXTINF:-1 tvg-logo="https://a.ltrbxd.com/resized/film-poster/1/3/5/7/8/4/1/1357841-anaganaga-0-230-0-345-crop.jpg" group-title="✨ Family movies ✨",Anaganaga (2025) Hindi Dubbed
+https://speedostream1.com/embed-e16i1b0wbl7c.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BODQyNzI4Y2EtODE4ZC00MjFjLTg1ZjMtYzJkNDYwZjUxZjQ1XkEyXkFqcGc@._V1_FMjpg_UY711_.jpg" group-title="✨ Family movies ✨",Little House on the Prairie (2026) Season 1 Hindi Dubbed
+https://speedostream1.com/embed-ztucrwffha8g.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMWQzOWZmNDMtM2QxYS00MzhiLTlhNzYtMDI3Y2FkZTEyMDUzXkEyXkFqcGc@._V1_FMjpg_UY720_.jpg" group-title="✨ Family movies ✨",Harry Potter (2026) Season 1 Episode 1 Hindi Dubbed
+https://speedostream1.com/embed-hgu33fjyfetj.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BZWMwNWQzNWUtMTQ3MS00ZDUxLTg4NzctOWZhZWUxNGM0ZTgzXkEyXkFqcGc@._V1_FMjpg_UY757_.jpg" group-title="✨ Family movies ✨",Short Circuit 2 (1988) Hindi Dubbed
+https://speedostream1.com/embed-h5rdiq3yj7r0.html
 #EXTINF:-1 tvg-logo="https://www.crew-united.com/Media/Images/990/990559/990559.entity.jpg" group-title="✨ Fantasy movies ✨",Dark (2019) Season 2 Episode 4 Hindi Dubbed (Netflix)
 https://speedostream1.com/embed-l75jsqo0my4v.html
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMTQ5MTUzMTAzMl5BMl5BanBnXkFtZTcwNTE0NTcyMw@@._V1_FMjpg_UY713_.jpg" group-title="✨ Fantasy movies ✨",Charlotte’s Web (2006) Hindi Dubbed
@@ -3082,6 +3218,216 @@ https://speedostream1.com/embed-wg5gh9dz2b34.html
 https://speedostream1.com/embed-hgu33fjyfetj.html
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BZTUxOTA4YWEtOGFjMC00ZmRjLWE0NTUtMWU3MWE5ZTM3MmQ5XkEyXkFqcGc@._V1_FMjpg_UY337_.jpg" group-title="✨ Fantasy movies ✨",Bedazzled (1967)
 https://speedostream1.com/embed-dq123djyrt8r.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMTAyMWQyOTQtZjdlZi00NzU4LThmNTQtNTM0NWVhMWVhNThiXkEyXkFqcGc@._V1_FMjpg_UY706_.jpg" group-title="✨ History movies ✨",Argentina  1985 (2022) Hindi Dubbed
+https://speedostream1.com/embed-blcyu3g7li18.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BOWRjZTZkMjQtNjhjYS00YThjLWI3OWUtYzRhZjE3NWQxYzE5XkEyXkFqcGc@._V1_FMjpg_UY642_.jpg" group-title="✨ History movies ✨",Rise of the Conqueror (2026) Hindi Dubbed
+https://speedostream1.com/embed-5przm68r8a5t.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BZDI2NjUxN2MtZDFkNy00NmI4LWEzODgtNDI3ZmM3ODQ3NjM5XkEyXkFqcGc@._V1_FMjpg_UY710_.jpg" group-title="✨ History movies ✨",My Happy Marriage (2025) Season 1 Hindi Dubbed (Netflix)
+https://speedostream1.com/embed-35fymywfldw9.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BNmViMzUxMmYtNjkwNi00OWIyLWJkYjMtOTFjMWI0YWIxZTUyXkEyXkFqcGc@._V1_FMjpg_UY600_.jpg" group-title="✨ History movies ✨",Gursheed Mohamad Singh (2026) Hindi Dubbed
+https://speedostream1.com/embed-ohgfiwsi10hm.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BZWExMTJiMGQtYTA3OC00ZGM0LTg5MGQtZjMwM2VlNTU3YjRhXkEyXkFqcGc@._V1_FMjpg_UY853_.jpg" group-title="✨ History movies ✨",House of David (2025) Season 1 (Amazon Prime)
+https://speedostream1.com/embed-60wstx5jtmav.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BNTdlYTMwNmQtYzZmNS00ZDFmLTgyYmItODViYmJkNzA2YTEyXkEyXkFqcGc@._V1_FMjpg_UY602_.jpg" group-title="✨ History movies ✨",Akaal: The Unconquered (2025)
+https://speedostream1.com/embed-mkqa2z2slrbi.html
+#EXTINF:-1 tvg-logo="https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p7893548_b_v8_aa.jpg" group-title="✨ History movies ✨",The Tudors (2010) Season 4 Hindi Dubbed Netflix
+https://speedostream1.com/embed-lq4mv0vmudvk.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BNmU0YTliNzItZmM0MS00YTg4LTg3NzMtN2U3OTAwZGIwNGM1XkEyXkFqcGc@._V1_FMjpg_UY711_.jpg" group-title="✨ History movies ✨",Rustin (2023) Hindi Dubbed
+https://speedostream1.com/embed-anxi4rvlq5re.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BYmMyNDkzNDAtYmQyMi00MzJmLWEwYjAtOTkzY2Y4MTMzYjFhXkEyXkFqcGc@._V1_FMjpg_UY600_.jpg" group-title="✨ History movies ✨",The Kashmir Files (2022)
+https://speedostream1.com/embed-nufxwwk4m025.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BOGRhYTg1MTgtODRiMS00YjJlLWIxOTQtZmFjOGNlM2Y0YmUxXkEyXkFqcGc@._V1_FMjpg_UY709_.jpg" group-title="✨ History movies ✨",The Chosen (2026) Season 6 Hindi Dubbed (Netflix)
+https://speedostream1.com/embed-s7js7b4v3ikk.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BNDhhZDIwMTEtNTBlNi00M2I5LTk2ZGMtYzg4M2IzNDNhYjhjXkEyXkFqcGc@._V1_FMjpg_UY711_.jpg" group-title="✨ History movies ✨",Air (2023) Hindi Dubbed
+https://speedostream1.com/embed-0qe67t77wwx5.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BYzMyY2QwODEtOTkwMC00OWYwLWI4NWMtYzRhMWQ5NGIwODFmXkEyXkFqcGc@._V1_FMjpg_UY711_.jpg" group-title="✨ History movies ✨",The Attacks of 26/11 (2013)
+https://speedostream1.com/embed-sxb6ch75u4sl.html
+#EXTINF:-1 tvg-logo="https://www.themoviedb.org/t/p/w600_and_h900_bestv2/8KGvYHQNOamON6ufQGjyhkiVn1V.jpg" group-title="✨ History movies ✨",1899 (2022) Season 1 Hindi Dubbed (Netflix)
+https://speedostream1.com/embed-mur2fqbl7mjg.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMGQwYjY1YWUtN2FjMS00MzYxLWEyNDYtYzdlZWJhZTI5M2NhXkEyXkFqcGdeQXVyMTQ4NjQyMzE@._V1_FMjpg_UY711_.jpg" group-title="✨ History movies ✨",Lady Chatterley’s Lover (2022) Hindi Dubbed
+https://speedostream1.com/embed-qg3xd1dyowjl.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BNzA3NjQ4YmMtMmNlOS00NzJjLTk1YzgtMjYzMDRkMzRhYjNlXkEyXkFqcGc@._V1_FMjpg_UY688_.jpg" group-title="✨ History movies ✨",Operation Kabul (2025) Hindi Dubbed
+https://speedostream1.com/embed-c4608ryqa2bk.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BOTM1NDJkODAtMjE1NC00M2RlLWI1YjgtNDEyZDU2MTg4NDUxXkEyXkFqcGc@._V1_FMjpg_UY711_.jpg" group-title="✨ Horror movies ✨",Lockbox (2026) Hindi Dubbed
+https://speedostream1.com/embed-dhz1otpmy9mr.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BNmZhZmY0MTgtMGRlYy00MWRhLThkNWEtOWYyNzA3Zjg1M2FhXkEyXkFqcGc@._V1_FMjpg_UY708_.jpg" group-title="✨ Horror movies ✨",Man Finds Tape (2025) Hindi Dubbed
+https://speedostream1.com/embed-x31hvejuaw2k.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BZTE1NjNhM2ItOThiMy00YmQzLWI0MWUtOTk0Y2QyY2U3YWNjXkEyXkFqcGc@._V1_FMjpg_UY640_.jpg" group-title="✨ Horror movies ✨",Bloody Ballet (2018) Hindi Dubbed
+https://speedostream1.com/embed-igsxi6sznic6.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BYzAxNzZhMWQtMDJkNy00Y2RjLTgyYTctZDI2NTUxOTZmNTc3XkEyXkFqcGc@._V1_FMjpg_UY600_.jpg" group-title="✨ Horror movies ✨",Night Swim (2024) Hindi Dubbed
+https://speedostream1.com/embed-sv3ficjgnw0s.html
+#EXTINF:-1 tvg-logo="https://www.studioflicks.com/movie/boo/i1rMX2HwlcyjTHExUxKGw0PkKLj.jpg" group-title="✨ Horror movies ✨",Boo (2023)
+https://speedostream1.com/embed-dedufyb3oydj.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BZTJiMjQ3MTYtZDQwMS00OTc1LThkNjMtYTVmMmE0NzNkODE5XkEyXkFqcGc@._V1_FMjpg_UY654_.jpg" group-title="✨ Horror movies ✨",Darkroom (2013) Hindi Dubbed
+https://speedostream1.com/embed-mrvwptibl5bf.html
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/z5CtmnbGyek9Yv40YecPlHXpy3z.jpg" group-title="✨ Horror movies ✨",P (2005) Hindi Dubbed
+https://speedostream1.com/embed-fr8js0ks5xkm.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BYWE3ZWE4MzgtODQ2ZS00OTM2LWEwNTMtZTVkNDliZjY2YjcxXkEyXkFqcGc@._V1_FMjpg_UX447_.jpg" group-title="✨ Horror movies ✨",Attack on Titan Part 1 (2015) Hindi Dubbed
+https://speedostream1.com/embed-gcjfapi8uhp6.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BYjJlYzg4M2QtYTNlYy00OTc3LWIyZjctM2E2YzRhODExNjliXkEyXkFqcGc@._V1_FMjpg_UY599_.jpg" group-title="✨ Horror movies ✨",Sengkolo: The Catastrophe of One Suro (2026) Hindi Dubbed
+https://speedostream1.com/embed-11ohxlh0kana.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BYTM3MjczMmItOWNkMC00NWMwLThhY2QtNDc0YWY3NmY2MTNjXkEyXkFqcGc@._V1_FMjpg_UY695_.jpg" group-title="✨ Horror movies ✨",Population 436 (2006) Hindi Dubbed
+https://speedostream1.com/embed-elzwg3rstm65.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BZjk4ZTkyNTktMzRmOC00MDMzLTk4N2YtN2VlZTYyMmJjNzVlXkEyXkFqcGc@._V1_FMjpg_UY704_.jpg" group-title="✨ Horror movies ✨",Ralph’s Perfekt Christmas (2026) Hindi Dubbed
+https://speedostream1.com/embed-fo3ipsizpm9g.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMGRkMzkyMTItOGUxMi00YjE1LTgwN2QtMGIzZjZhMmNmNTk5XkEyXkFqcGc@._V1_FMjpg_UX450_.jpg" group-title="✨ Horror movies ✨",Guilty of Romance (2011) Hindi Dubbed
+https://speedostream1.com/embed-puvroa9u5xbo.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMTk2Mzk2NDM3MF5BMl5BanBnXkFtZTcwNDg0MjIyMw@@._V1_FMjpg_UY638_.jpg" group-title="✨ Horror movies ✨",Giallo (2009) Hindi Dubbed
+https://speedostream1.com/embed-d36ggn6g8rku.html
+#EXTINF:-1 tvg-logo="https://a.ltrbxd.com/resized/film-poster/1/5/4/2/4/5/3/1542453-secret-of-kalinga-0-600-0-900-crop.jpg" group-title="✨ Horror movies ✨",Secret of Kalinga (2026) Hindi Dubbed
+https://speedostream1.com/embed-hrwzc1y1juyp.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMDM0YzRjY2EtYzhhNS00Yzg2LWIxMjYtYmU2ODVkNTRmMjczXkEyXkFqcGc@._V1_FMjpg_UY702_.jpg" group-title="✨ Horror movies ✨",Kill Me Again (2025) Hindi Dubbed
+https://speedostream1.com/embed-z54blammk20s.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMTk4NjQwYTAtMmZlOC00NTU5LWEwNmMtN2JiMGIxMjhiZDBiXkEyXkFqcGc@._V1_FMjpg_UY600_.jpg" group-title="✨ mystery movies ✨",Squid Game (2025) Season 3 Hindi Dubbed (Netflix)
+https://speedostream1.com/embed-35bhm9n4oo8y.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BOGVmODcyMmQtN2FlYy00ZjhlLWIyMDEtNzkyZmZiNDk1YzRjXkEyXkFqcGc@._V1_FMjpg_UY598_.jpg" group-title="✨ mystery movies ✨",Burning Betrayal (2023) Hindi Dubbed
+https://speedostream1.com/embed-ipfcw4uumwet.html
+#EXTINF:-1 tvg-logo="https://d2gb25gcqep0v6.cloudfront.net/tentkotta-images/videos/thumbnails/VOU7yln6.webp" group-title="✨ mystery movies ✨",Pogumidam Vegu Thooramillai (2024) Hindi Dubbed
+https://speedostream1.com/embed-l3tb7tjccv4v.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BZGE2MmU0ZjgtMjJkMi00MDA5LTljM2QtY2U3Zjk3NzUzYzJkXkEyXkFqcGc@._V1_FMjpg_UY721_.jpg" group-title="✨ mystery movies ✨",The Substitute (2026) Season 1 Episode 7-10 Hindi Dubbed (Netflix)
+https://speedostream1.com/embed-ii7f1uqaanwi.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BYzA4ZmExNTgtMzhjMC00ZWQyLThiOGEtY2ExMzI0OWFhOGIzXkEyXkFqcGc@._V1_FMjpg_UY619_.jpg" group-title="✨ mystery movies ✨",Kabul (2025) Season 1 Hindi Dubbed (Netflix)
+https://speedostream1.com/embed-cfjb8fffnxwv.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BNmZhZmY0MTgtMGRlYy00MWRhLThkNWEtOWYyNzA3Zjg1M2FhXkEyXkFqcGc@._V1_FMjpg_UY708_.jpg" group-title="✨ mystery movies ✨",Man Finds Tape (2025) Hindi Dubbed
+https://speedostream1.com/embed-x31hvejuaw2k.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMmVhMmMxNmYtYTRkOS00NWQzLTk5ZDEtM2JhNjNjYjg0YmYxXkEyXkFqcGc@._V1_FMjpg_UY480_.jpg" group-title="✨ mystery movies ✨",Kurukshetra (2025) Season 1 Part 1 (Netflix)
+https://speedostream1.com/embed-mdoxm4rwldja.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMWVhNjQ2N2UtNTU4Zi00OTAwLWJlZGEtMmUxZDczYWY0MWU4XkEyXkFqcGc@._V1_FMjpg_UY599_.jpg " group-title="✨ mystery movies ✨",Search: The Naina Murder Case (2025) Season 1
+https://speedostream1.com/embed-s3gyzbj3n801.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BM2VjMzZiODQtNmI2OC00OThiLWI1MmMtMTI4ZDRlZTBhMjUwXkEyXkFqcGc@._V1_FMjpg_UY600_.jpg" group-title="✨ mystery movies ✨",The Trial (2025) Season 2 (Hotstar Specials)
+https://speedostream1.com/embed-yvizh029l3yc.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMDgxMDdiNGItY2FhNy00YWI1LTgwNWMtNGJmM2JiMDFhOTI0XkEyXkFqcGc@._V1_FMjpg_UY675_.jpg" group-title="✨ mystery movies ✨",Hail Mary (2026) Hindi Dubbed
+https://speedostream1.com/embed-izy8mpj5img4.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BYjY0MWI4NzctYjUxZS00MDM3LTkwZGMtZWY0N2IzYjc5NzA0XkEyXkFqcGc@._V1_FMjpg_UY599_.jpg" group-title="✨ mystery movies ✨",Tu Hai Meri Kiran (2026)
+https://speedostream1.com/embed-miq112lnvdgt.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BYTQ1NDRlOTgtZTFlMS00YWQyLWJiOTYtNzE4ZmVkYTU5OWJkXkEyXkFqcGc@._V1_FMjpg_UY600_.jpg" group-title="✨ mystery movies ✨",Kerala Crime Files (2025) Season 2 (Hotstar Specials)
+https://speedostream1.com/embed-ffviv10gqm0b.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMTczNTA1Njg5Ml5BMl5BanBnXkFtZTcwMzgwOTc2NA@@._V1_FMjpg_UX682_.jpg" group-title="✨ mystery movies ✨",Save Me (1994)
+https://speedostream1.com/embed-all9sng66ntd.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BNDRmZTFiYjYtNTE1NS00ZWY2LThhM2YtZjRmM2ZhZTcxZjEyXkEyXkFqcGc@._V1_FMjpg_UY685_.jpg" group-title="✨ mystery movies ✨",As Ghost (2026) Hindi Dubbed
+https://speedostream1.com/embed-57e9a0kh5qkr.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMGRkMzkyMTItOGUxMi00YjE1LTgwN2QtMGIzZjZhMmNmNTk5XkEyXkFqcGc@._V1_FMjpg_UX450_.jpg" group-title="✨ mystery movies ✨",Guilty of Romance (2011) Hindi Dubbed
+https://speedostream1.com/embed-puvroa9u5xbo.html
+#EXTINF:-1 tvg-logo="https://i.discogs.com/vueTuh58nbA66REdeCZtsJuZRB5CXn9WF_SldMYlzbM/rs:fit/g:sm/q:90/h:600/w:373/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2OTUy/NjI1LTE2MTA3OTY5/MzQtMTEwNS5qcGVn.jpeg" group-title="✨ Romantic movies ✨",Deewaanapan (2001)
+https://speedostream1.com/embed-mcucsqv97t0t.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMmJiZjNjZjItZGEyNi00ZGE2LWI4ODktMDhjMjk4OTczMDlhXkEyXkFqcGc@._V1_FMjpg_UY677_.jpg" group-title="✨ Romantic movies ✨",Chaahat Ek Nasha… (2005)
+https://speedostream1.com/embed-23jvrzsjpf1d.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMjI2ODk2MDUxMV5BMl5BanBnXkFtZTgwMTgzNjQxMTE@._V1_FMjpg_UY657_.jpg" group-title="✨ Romantic movies ✨",Bewakoofiyaan (2014)
+https://speedostream1.com/embed-92fsv4bd5tsn.html
+#EXTINF:-1 tvg-logo="https://altbalaji-new.multitvsolution.com/obs/source/jpg/1061_67740d22be13a_360x540.jpg" group-title="✨ Romantic movies ✨",Dons & Darlings (2024) Season 1 Episode 4 (Altbalaji)
+https://speedostream1.com/embed-v7ivxzmtz3s2.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMjE4MTM4ODg0OV5BMl5BanBnXkFtZTcwOTc1MDEyNw@@._V1_FMjpg_UY695_.jpg" group-title="✨ Romantic movies ✨",Sadda Adda (2012)
+https://speedostream1.com/embed-vfr1tuh64min.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BZjc5YWE0MDUtMmQ1NS00NTg2LThhY2MtYmViNzhkOTg4MThmXkEyXkFqcGc@._V1_FMjpg_UY710_.jpg" group-title="✨ Romantic movies ✨",College Romance (2022) Season 3
+https://speedostream1.com/embed-aydp4idwtcet.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BOGVmODcyMmQtN2FlYy00ZjhlLWIyMDEtNzkyZmZiNDk1YzRjXkEyXkFqcGc@._V1_FMjpg_UY598_.jpg" group-title="✨ Romantic movies ✨",Burning Betrayal (2023) Hindi Dubbed
+https://speedostream1.com/embed-ipfcw4uumwet.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BNTIyOTI5MjEtOWNiMC00NWEyLTk4YzEtYzhiOGE1MGJhYjA5XkEyXkFqcGc@._V1_FMjpg_UY638_.jpg" group-title="✨ Romantic movies ✨",Thiruchitrambalam (2022) Hindi Dubbed
+https://speedostream1.com/embed-2pm1yuqpu4uc.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMGY5NmQyM2UtMjFjMC00MmJiLWJiY2EtYTE4YzgzMTkwNDVjXkEyXkFqcGc@._V1_FMjpg_UY691_.jpg" group-title="✨ Romantic movies ✨",Lootera (2013)
+https://speedostream1.com/embed-rhu4k7k8png6.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BNjIwMzZkZWUtZmVkMi00MjA2LWI1MGQtZTFmM2MyODliYjU0XkEyXkFqcGc@._V1_FMjpg_UY480_.jpg" group-title="✨ Romantic movies ✨",Tum Se Achcha Kaun Hai (2002)
+https://speedostream1.com/embed-zb69taqv4pfa.html
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w185/I0mlv1FahaLJqu2ByffMXEn4NN.jpg" group-title="✨ Romantic movies ✨",Intimacy (2001) Hindi Dubbed
+https://speedostream1.com/embed-3u0blyf9p37a.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BZDEyNWFjMDctY2ExZi00OTA4LTljMjAtMjFmYTQ1ZWJmZjdmXkEyXkFqcGc@._V1_FMjpg_UY720_.jpg" group-title="✨ Romantic movies ✨",Agra Affair (2025) Season 1 (Amazon Prime)
+https://speedostream1.com/embed-uavgdjt6h351.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BNTgzNTNiOGUtMWQzOC00YTBmLTkyYTMtZTMwNjhiZDY4ZmQ5XkEyXkFqcGc@._V1_FMjpg_UY720_.jpg" group-title="✨ Romantic movies ✨",College Romance (2021) Season 2
+https://speedostream1.com/embed-5574pz2qzvj0.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMzNkOTk5NWUtNmY1NC00OWZmLTllYTItZDY0ZDc1YzFkNGMxXkEyXkFqcGc@._V1_FMjpg_UY720_.jpg" group-title="✨ Romantic movies ✨",College Romance (2018) Season 1
+https://speedostream1.com/embed-glhpc1hdufp5.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BNzczYWM2OWYtMjc1OC00MWUyLWI2ZGMtMGE1ZWUyMzZjMTZiXkEyXkFqcGc@._V1_FMjpg_UY640_.jpg" group-title="✨ Romantic movies ✨",Little Fish (2020) Hindi Dubbed
+https://speedostream1.com/embed-juil6dqgth1v.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BYWE3ZWE4MzgtODQ2ZS00OTM2LWEwNTMtZTVkNDliZjY2YjcxXkEyXkFqcGc@._V1_FMjpg_UX447_.jpg" group-title="✨ Science fiction movies ✨",Attack on Titan Part 1 (2015) Hindi Dubbed
+https://speedostream1.com/embed-gcjfapi8uhp6.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMWViZmEzZWUtZDE4Yi00OWZkLWFiNmItNTYyYTc3Y2JiNTA1XkEyXkFqcGc@._V1_FMjpg_UY722_.jpg" group-title="✨ Science fiction movies ✨",Multiplicity (1996) Hindi Dubbed
+https://speedostream1.com/embed-4c0jc9d897pe.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BNzczYWM2OWYtMjc1OC00MWUyLWI2ZGMtMGE1ZWUyMzZjMTZiXkEyXkFqcGc@._V1_FMjpg_UY640_.jpg" group-title="✨ Science fiction movies ✨",Little Fish (2020) Hindi Dubbed
+https://speedostream1.com/embed-juil6dqgth1v.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMzFiYTc4OTUtY2NjYy00NjViLTgxNmQtN2ViNzI2MDE5ODU3XkEyXkFqcGc@._V1_FMjpg_UY711_.jpg" group-title="✨ Science fiction movies ✨",Blasted (2022) Hindi Dubbed
+https://speedostream1.com/embed-wdusogzyqu83.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BYjIwN2I0ZmQtYmYwYS00ZjVmLWIxYTQtZjVmMTNjZjQwZjc2XkEyXkFqcGc@._V1_FMjpg_UY720_.jpg" group-title="✨ Science fiction movies ✨",Only (2019) Hindi Dubbed
+https://speedostream1.com/embed-k1191q4t01r0.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BNmRhZmJhYjMtYTMwMi00Y2EyLWExMTktMTQ2MDI1YTZhODIzXkEyXkFqcGc@._V1_FMjpg_UY640_.jpg" group-title="✨ Science fiction movies ✨",Pluto (2026) Hindi Dubbed
+https://speedostream1.com/embed-qlfjk33cbsxw.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMTA0OGE4MjYtNzUyNS00OGYzLWE0YmMtNWRiZGQ2YmJmMDc2XkEyXkFqcGc@._V1_FMjpg_UY704_.jpg" group-title="✨ Science fiction movies ✨",April X (2025) Hindi Dubbed
+https://speedostream1.com/embed-h4hhjdomsaj3.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BYTk3MDljOWQtNGI2My00OTEzLTlhYjQtOTQ4ODM2MzUwY2IwXkEyXkFqcGdeQXVyNTIzOTk5ODM@._V1_QL50_SY1000_CR0,0,672,1000_AL_.jpg" group-title="✨ Science fiction movies ✨",Spider-Man 3 (2007) Hindi Dubbed
+https://speedostream1.com/embed-n4wejdke2yp7.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BNjEzYTE2ODEtNzY5Zi00ZmVmLWEyYzEtYjdlZWU2NjcyYzMzXkEyXkFqcGc@._V1_FMjpg_UY711_.jpg" group-title="✨ Science fiction movies ✨",The Hunger Games: Sunrise on the Reaping (2026) Hindi Dubbed
+https://speedostream1.com/embed-m0kmjyxh3342.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BN2ZmYWZmZmYtZGU3Yi00NzI4LWE4MzAtZDNiMDE3Yjg1ODhiXkEyXkFqcGc@._V1_FMjpg_UY600_.jpg" group-title="✨ Science fiction movies ✨",Dune: Part Three (2026) Hindi Dubbed
+https://speedostream1.com/embed-8jxaks0hmba6.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BOGZhYjQzYTQtMTMwMS00ODFjLWFmOTItNTk0MDkxMDBkOTljXkEyXkFqcGc@._V1_FMjpg_UY720_.jpg" group-title="✨ Science fiction movies ✨",Doomsday Avengers (2026) Hindi Dubbed
+https://speedostream1.com/embed-wfovjdcc6ys9.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMDRlNDA4MmYtYzU5YS00NDc4LTk0YTQtZGIyNGZjYmZlMWJmXkEyXkFqcGc@._V1_FMjpg_UY720_.jpg" group-title="✨ Science fiction movies ✨",Ray Gunn (2026) Hindi Dubbed
+https://speedostream1.com/embed-7p0a86qucbtr.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BODNmMDQwYTUtMDhjMC00NzAwLWE2ZjYtM2M2YTBjOTNmNmY2XkEyXkFqcGc@._V1_FMjpg_UY653_.jpg" group-title="✨ Science fiction movies ✨",Sanguine (2026) Hindi Dubbed
+https://speedostream1.com/embed-u85cxng86bdl.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BNTc0YmQxMjEtODI5MC00NjFiLTlkMWUtOGQ5NjFmYWUyZGJhXkEyXkFqcGc@._V1_FMjpg_UY711_.jpg" group-title="✨ Science fiction movies ✨",Dune: Part Two (2024) Hindi Dubbed
+https://speedostream1.com/embed-vzr12q8t66zv.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMDM0OTE5NTUtMGJlNi00ZDdhLWI3YTAtN2Y3OTcyOTg0YjI3XkEyXkFqcGc@._V1_FMjpg_UY685_.jpg" group-title="✨ Science fiction movies ✨",Avengers Endgame: Encore (2026) Hindi Dubbed
+https://speedostream1.com/embed-vs0kvnq4ikj2.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BZTE1NjNhM2ItOThiMy00YmQzLWI0MWUtOTk0Y2QyY2U3YWNjXkEyXkFqcGc@._V1_FMjpg_UY640_.jpg" group-title="✨ Thriller movies ✨",Bloody Ballet (2018) Hindi Dubbed
+https://speedostream1.com/embed-igsxi6sznic6.html
+#EXTINF:-1 tvg-logo="https://www.studioflicks.com/movie/boo/i1rMX2HwlcyjTHExUxKGw0PkKLj.jpg" group-title="✨ Thriller movies ✨",Boo (2023)
+https://speedostream1.com/embed-dedufyb3oydj.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BNzgwMzUzNGUtMWRkNS00MGQ5LWE3YmItMGIwNWQ3YTg3YTU4XkEyXkFqcGc@._V1_FMjpg_UY693_.jpg" group-title="✨ Thriller movies ✨",Bang Bang! (2014)
+https://speedostream1.com/embed-duv7g9j8hzp0.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMTYxOTAyOTI3Ml5BMl5BanBnXkFtZTgwOTg3MzQ3MTE@._V1_FMjpg_UY709_.jpg" group-title="✨ Thriller movies ✨",Road to Paloma (2014) Hindi Dubbed
+https://speedostream1.com/embed-xmiaigna9rlj.html
+#EXTINF:-1 tvg-logo="https://www.crew-united.com/Media/Images/990/990559/990559.entity.jpg" group-title="✨ Thriller movies ✨",Dark (2019) Season 2 Episode 4 Hindi Dubbed (Netflix)
+https://speedostream1.com/embed-l75jsqo0my4v.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMTM3NTg2NDQzOF5BMl5BanBnXkFtZTcwNjc2NzQzOQ@@._V1_FMjpg_UY711_.jpg" group-title="✨ Thriller movies ✨",Fast & Furious 6 (2013) Hindi Dubbed
+https://speedostream1.com/embed-twl2v8r27f4i.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BYzRiOWU3ZjYtMWUzNC00OTk4LWI2NDEtM2UzMjBhNzNmYTk0XkEyXkFqcGc@._V1_FMjpg_UY600_.jpg" group-title="✨ Thriller movies ✨",Bougainvillea (2024) Hindi Dubbed
+https://speedostream1.com/embed-pltz0qy6gs3y.html
+#EXTINF:-1 tvg-logo="https://d2gb25gcqep0v6.cloudfront.net/tentkotta-images/videos/thumbnails/VOU7yln6.webp" group-title="✨ Thriller movies ✨",Pogumidam Vegu Thooramillai (2024) Hindi Dubbed
+https://speedostream1.com/embed-l3tb7tjccv4v.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BZjRlMzZmYTItMDFhNS00YzlkLWFjODEtODM5YTM5YjkxMzJlXkEyXkFqcGc@._V1_FMjpg_UY710_.jpg" group-title="✨ Thriller movies ✨",Paatal Lok (2025) Season 2 (Amazon Prime)
+https://speedostream1.com/embed-yau5bo5pssd5.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BYjVmZWZkMTktODNiYS00YTYzLWE4NDAtYTgwOGFhYjc4ZGQ4XkEyXkFqcGc@._V1_FMjpg_UY600_.jpg" group-title="✨ Thriller movies ✨",The Night Agent (2025) Season 2 Hindi Dubbed (Netflix)
+https://speedostream1.com/embed-o31i8z7mgir5.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BNjk4YTdkYzgtZTFmNi00Nzc0LWJiOWItYWUzMTM4MmMzYmQ3XkEyXkFqcGc@._V1_FMjpg_UY711_.jpg" group-title="✨ Thriller movies ✨",True Detective (2015) Season 2 Hindi Dubbed (Netflix)
+https://speedostream1.com/embed-frlooeg0oo4p.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BOTgyOGQ3ZTEtMGQ0Ni00YjI1LTgxYjItOTJjMjhiZWE1YWZkXkEyXkFqcGc@._V1_FMjpg_UY710_.jpg" group-title="✨ Thriller movies ✨",The Recruit (2025) Season 2 Hindi Dubbed (Netflix)
+https://speedostream1.com/embed-hp940nuzqsw8.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BM2U4ZWQwMDEtMTcwOC00ZTZlLThhY2MtMTE1YzMzOWZkMzc1XkEyXkFqcGc@._V1_FMjpg_UY600_.jpg" group-title="✨ Thriller movies ✨",King (2026)
+https://speedostream1.com/embed-xrraxufpdcos.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMTk4NjQwYTAtMmZlOC00NTU5LWEwNmMtN2JiMGIxMjhiZDBiXkEyXkFqcGc@._V1_FMjpg_UY600_.jpg" group-title="✨ Thriller movies ✨",Squid Game (2025) Season 3 Hindi Dubbed (Netflix)
+https://speedostream1.com/embed-35bhm9n4oo8y.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BNjlhZTFkM2ItOTQ2NC00ZDQ2LWEzMmQtOTdkMzEyNWE2ZDk3XkEyXkFqcGc@._V1_FMjpg_UY710_.jpg" group-title="✨ Thriller movies ✨",True Detective (2014) Season 1 Hindi Dubbed (Netflix)
+https://speedostream1.com/embed-1qel7t5f7v8o.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BOWRjZTZkMjQtNjhjYS00YThjLWI3OWUtYzRhZjE3NWQxYzE5XkEyXkFqcGc@._V1_FMjpg_UY642_.jpg" group-title="✨ War movies ✨",Rise of the Conqueror (2026) Hindi Dubbed
+https://speedostream1.com/embed-5przm68r8a5t.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMmVhMmMxNmYtYTRkOS00NWQzLTk5ZDEtM2JhNjNjYjg0YmYxXkEyXkFqcGc@._V1_FMjpg_UY480_.jpg" group-title="✨ War movies ✨",Kurukshetra (2025) Season 1 Part 1 (Netflix)
+https://speedostream1.com/embed-mdoxm4rwldja.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BOTFiMmZjZmUtN2UzMy00MzE1LWFlYWEtMjk5NzFmOGQ3NWYxXkEyXkFqcGc@._V1_FMjpg_UY720_.jpg" group-title="✨ War movies ✨",Cosmic Sin (2021) Hindi Dubbed
+https://speedostream1.com/embed-g0jfagzb01mb.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BYTBkODU5YmEtZTgzYy00ZTc3LWI1OGYtNzVkZjNhZDYzMDMxXkEyXkFqcGc@._V1_FMjpg_UY750_.jpg" group-title="✨ War movies ✨",The Brink of War (2026) Hindi dubbed
+https://speedostream1.com/embed-hs2qmfugeh87.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BNzVlNThjYzMtZDA4OC00Y2U4LTk5MTktNzYwZjI2OThmNzY3XkEyXkFqcGc@._V1_FMjpg_UY679_.jpg" group-title="✨ War movies ✨",Mobile Suit Gundam Hathaway: The Sorcery of Nymph Circe (2026) Hindi Dubbed
+https://speedostream1.com/embed-k74ud8dxkleh.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BNjA0M2I5ODctZDk3NS00Y2NhLWFkMDctZjhlNmRlMGMwZTVmXkEyXkFqcGc@._V1_FMjpg_UY720_.jpg" group-title="✨ War movies ✨",Kingdom of Heaven (2005) Hindi Dubbed
+https://speedostream1.com/embed-3oxg3xk0hq68.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BZGI2NGJlZDEtZDc4MC00YjM1LThiMmEtNDRiMWM3NWI3NzNjXkEyXkFqcGc@._V1_FMjpg_UY679_.jpg" group-title="✨ War movies ✨",Sisu: Road to Revenge (2025) Hindi Dubbed
+https://speedostream1.com/embed-q2tamexnu8hh.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BZWEyMzg4ZWUtYmZhMC00Yjk2LWEyYjktODVmN2M3YTA2ZmNjXkEyXkFqcGdeQXVyNjQ2Mjg3OTI@._V1_FMjpg_UY748_.jpg" group-title="✨ War movies ✨",Allied (2016) Hindi Dubbed
+https://speedostream1.com/embed-rpni41g1s70v.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BODg0NjdiN2UtZWY3MS00M2JmLTg1MDAtY2ZiNzNiMzAzYWFmXkEyXkFqcGc@._V1_FMjpg_UY711_.jpg" group-title="✨ War movies ✨",The English Patient (1996)
+https://speedostream1.com/embed-l2wijz452xna.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BNzA3NjQ4YmMtMmNlOS00NzJjLTk1YzgtMjYzMDRkMzRhYjNlXkEyXkFqcGc@._V1_FMjpg_UY688_.jpg" group-title="✨ War movies ✨",Operation Kabul (2025) Hindi Dubbed
+https://speedostream1.com/embed-c4608ryqa2bk.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMjA1MzE5NTMyNl5BMl5BanBnXkFtZTgwODA4MzI0MjE@._V1_FMjpg_UY684_.jpg" group-title="✨ War movies ✨",The Admiral: Roaring Currents (2014) Hindi Dubbed
+https://speedostream1.com/embed-dh26u1wclsm9.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BM2FmMmU1NjgtYmE0My00Mzg1LThmNTUtNGYzYzg0ZThkNGYzXkEyXkFqcGc@._V1_FMjpg_UY720_.jpg" group-title="✨ War movies ✨",Halcones (2026) Hindi Dubbed
+https://speedostream1.com/embed-03jtac8tuzoi.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMjUyODI1NmEtNjM0MS00NjMzLTlkMzAtMmRhZmFmMTY3ZjQwXkEyXkFqcGc@._V1_FMjpg_UY682_.jpg" group-title="✨ War movies ✨",Rangoon (2017)
+https://speedostream1.com/embed-7gxs5gnjzfoj.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BNDc0YWIyZGMtYTYyNC00MTBjLWFlMjItZWRjMjBhMTkyZGZiXkEyXkFqcGc@._V1_FMjpg_UY600_.jpg" group-title="✨ War movies ✨",World War II: Behind Enemy Lines (2026) Season 1 Hindi Dubbed (Netflix)
+https://speedostream1.com/embed-66eaqdgktzkm.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BNmFmNWI4OWYtZTFhNC00MTU2LWI1NTctMjczZjE1NGE5YjliXkEyXkFqcGc@._V1_FMjpg_UY600_.jpg" group-title="✨ War movies ✨",Moulin (2026) Hindi Dubbed
+https://speedostream1.com/embed-6pnzfy5fdmdz.html
 #EXTINF:-1 group-title="Music" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/yrf-music.png",YRF Music
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01412-xiaomiasia-yrfmusic-xiaomi/playlist.m3u8
 #EXTINF:-1 group-title="Music" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/zoom.png",Zoom
@@ -3932,22 +4278,6 @@ https://vglivessai.akamaized.net/ptnr-lgtv/title-Pitaara_Comedy_LG/sg/v1/master/
 https://vglivessai.akamaized.net/ptnr-lg/title-COMEDY_TADKA-LGIndia/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/79a85c7e-a12a-4739-a575-66b4684f91fa/master.m3u8
 #EXTINF:-1 group-title="Comedy" tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/zeelg/LG%20logo%20artwork/400x200/zcomedynation.png",Zee Comedy Nation
 https://amg00862-amg00862c5-amgplt0173.playout.now3.amagi.tv/playlist/amg00862-amg00862c5-amgplt0173/playlist.m3u8
-#EXTINF:-1 group-title="Srilanka tour of India" tvg-logo="https://iili.io/LwD9EPoJ.png",Ind vs SL [Hindi]
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=b9f1cb8a1361457bbd8097f8c2590000:1960274b7ba344cb899eba2e80916774
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest.type=mpd
-#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)
-#EXTHTTP:{"Cookie":"hdntl=exp=1798416061~acl=%2f*~id=8a3ca6fb1e0946ed374f19a43284a4a3~data=hdntl~hmac=99125436990033c37ee20b10f2c10680aab338426a39b5997c5f03bd2e5c7a9a","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
-https://livetv.hotstar.com/mp1/gec-india-1540068295/5a4eb3ac6e424eef8a30962d2232f80f/index.mpd
-#EXTINF:-1 group-title="Srilanka tour of India" tvg-logo="https://iili.io/LwD9EPoJ.png",Ind vs SL [Telugu]
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=4634b32328f242e3be51c3e06cde0000:42e90ab215bf4a438b55851b5e0f50dc
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest.type=mpd
-#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)
-#EXTHTTP:{"Cookie":"hdntl=exp=1798416061~acl=%2f*~id=8a3ca6fb1e0946ed374f19a43284a4a3~data=hdntl~hmac=99125436990033c37ee20b10f2c10680aab338426a39b5997c5f03bd2e5c7a9a","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
-https://livetv.hotstar.com/mp2/gec-india-1540068280/e8c0ed405e544793a1f827c477839581/index.mpd
 #EXTINF:-1 group-title="Srilanka tour of India" tvg-logo="https://iili.io/LwD9EPoJ.png",Ind vs SL [Kan]
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=eb2f9710abf44bb1bcf51400ccc00000:5f29f372823346e78934431f2a924065
