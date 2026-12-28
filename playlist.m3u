@@ -1,7 +1,11 @@
 #EXTM3U
 #EXTM3U
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/PRTSTREAM/Cricket-/main/logos/vs.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Australia – New Zealand s-1
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?m6z9p4r787a48p4dz2ju/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/PRTSTREAM/Cricket-/main/logos/vs.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Australia – New Zealand s-3
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?d8a38298674a349f2dcc/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/PRTSTREAM/Cricket-/main/logos/vs.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Australia – New Zealand s-5
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?3yuoc80yel5a87np0pn3/index.m3u8
 #EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://tv.assets.pressassociation.io/2400c5e8-1089-52e5-89e3-8b72e46b2d34.jpg",Live Test Cricket
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
@@ -10,13 +14,9 @@ https://prtstream-sports-channel.poonamchouhan076.workers.dev/?d8a38298674a349f2
 #EXTHTTP:{"Cookie":"hdntl=exp=1797745428~acl=%2f*~id=ab405d25cbb27ddc0cda6148b5f04321~data=hdntl~hmac=a5e0d1d5dcd189151f8e575fdafab7e268e6062e353396aa773a2d75cae720c9","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/cricket.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Australia – New Zealand
-https://prtstream-sports-channel.poonamchouhan076.workers.dev/?d8a38298674a349f2dcc/index.m3u8
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?m6z9p4r787a48p4dz2ju/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/nfl.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Dallas Cowboys – Jacksonville Jaguars
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?8c8pqu69om352erv3ihn/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/nba.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Golden State – Minnesota
-https://prtstream-sports-channel.poonamchouhan076.workers.dev/?m96tk1sld6z067qadnsa/index.m3u8
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Germany U-20 – Finland U-20
-https://prtstream-sports-channel.poonamchouhan076.workers.dev/?1831x8qgz241c2ljgpp7/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/nba.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",LA Lakers – Memphis
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?9qctlix53q7k4ic1gp7w/index.m3u8
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMGRiZWU1YzQtODBkMi00NDZhLWE0YWMtMjk5OTZjYzVmNjE3XkEyXkFqcGc@._V1_FMjpg_UY600_.jpg" group-title="✨New Movies",Jumanji: Open World (2026) Hindi Dubbed
@@ -1027,13 +1027,13 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814
 https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd
-#EXTINF:-1 tvg-id="D45W9Y7S" tvg-name="Sky Sports F1" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/d/d9/Sky_Sports_F1_logo_2020.svg/1280px-Sky_Sports_F1_logo_2020.svg.png" group-title="❚█══🔴 LIVE SPORTS | STREAMX STREAM══█❚",Sky Sports F1
+#EXTINF:-1 tvg-id="RXPZ4SAX" tvg-name="Sky Sports F1" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/d/d9/Sky_Sports_F1_logo_2020.svg/1280px-Sky_Sports_F1_logo_2020.svg.png" group-title="❚█══🔴 LIVE SPORTS | STREAMX STREAM══█❚",Sky Sports F1
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=0d7d09d646a2a4edd51b87563abe77a3:a1e63461298a129daa947f42cbad4aa2
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/l1pw9fzori/out/v1/68469cf8a4ba49608a0e0fab18d45aee/cenc.mpd
-#EXTINF:-1 tvg-id="1BBKK20X" tvg-name="TSN" tvg-logo="https://cdn.prod.website-files.com/5d655866b2055c7cbb5d79a1/5d7a6396e5f68d18117c7c14_tsnarticle88_1.jpg" group-title="❚█══🔴 LIVE SPORTS | STREAMX STREAM══█❚",TSN
+#EXTINF:-1 tvg-id="EUKYJU70" tvg-name="TSN" tvg-logo="https://cdn.prod.website-files.com/5d655866b2055c7cbb5d79a1/5d7a6396e5f68d18117c7c14_tsnarticle88_1.jpg" group-title="❚█══🔴 LIVE SPORTS | STREAMX STREAM══█❚",TSN
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -4545,6 +4545,22 @@ https://speedostream1.com/embed-7p0a86qucbtr.html
 https://speedostream1.com/embed-u85cxng86bdl.html
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BNTc0YmQxMjEtODI5MC00NjFiLTlkMWUtOGQ5NjFmYWUyZGJhXkEyXkFqcGc@._V1_FMjpg_UY711_.jpg" group-title="✨ Science fiction movies ✨",Dune: Part Two (2024) Hindi Dubbed
 https://speedostream1.com/embed-vzr12q8t66zv.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BYzE0MTM2MWEtNTE3NC00OGYwLTliYjAtMzIyMDYxNjgyNWU5XkEyXkFqcGc@._V1_FMjpg_UY717_.jpg" group-title="✨ Thriller movies ✨",Ramam Raghavam (2025) Hindi Dubbed
+https://speedostream1.com/embed-cy2tytuccymq.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMjE5NWQ0ODYtOWU0NS00YWQ0LTlhNGYtZDgxZDZiYTYyMjI3XkEyXkFqcGc@._V1_FMjpg_UY710_.jpg" group-title="✨ Thriller movies ✨",Dark (2019) Season 2 Episode 5 Hindi Dubbed (Netflix)
+https://speedostream1.com/embed-yjxylk5vbj3m.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BZDliNzM2ZTQtYTI4ZC00Mzg2LWE1YzItZTJlZDFiNDJjMDFlXkEyXkFqcGc@._V1_FMjpg_UY662_.jpg" group-title="✨ Thriller movies ✨",Dracula: The Original Living Vampire (2022) Hindi Dubbed
+https://speedostream1.com/embed-qxiyh82pobh6.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMjg5OWQxNzMtM2VkMS00ODA4LTg1MWMtNmIyYzhlNTRmNjg0XkEyXkFqcGc@._V1_FMjpg_UY720_.jpg" group-title="✨ Thriller movies ✨",Kaisi Ye Paheli (2025)
+https://speedostream1.com/embed-71qy4orknh5d.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMGI5ZGMzZDAtMmY3OC00MGM2LWI1Y2QtYmUxNGQyNGVmMDBlXkEyXkFqcGc@._V1_FMjpg_UY723_.jpg" group-title="✨ Thriller movies ✨",Coin (2026) Hindi Dubbed
+https://speedostream1.com/embed-wxya8q7et8az.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMGE3MWMwOTUtNGY2OS00NTRhLTgwMDQtMjA1NjE4MzNhMWQ0XkEyXkFqcGc@._V1_FMjpg_UY640_.jpg" group-title="✨ Thriller movies ✨",Secrets (2025) Hindi Dubbed
+https://speedostream1.com/embed-fooykud6f1ho.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BYjMyYjhhM2EtODY3NC00MzA5LWEwZWItNDZiNjNiODZhZTljXkEyXkFqcGc@._V1_FMjpg_UY480_.jpg" group-title="✨ Thriller movies ✨",The Game: You Never Play Alone (2025) Season 1 (Netflix)
+https://speedostream1.com/embed-kcc8n0b81pqy.html
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMTQ4MDczNDYwNV5BMl5BanBnXkFtZTcwNjMwMDk5OA@@._V1_FMjpg_UY711_.jpg" group-title="✨ Thriller movies ✨",House of Cards (2025) Season 1 Hindi Dubbed (Netflix)
+https://speedostream1.com/embed-atcme343tyqw.html
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BZTE1NjNhM2ItOThiMy00YmQzLWI0MWUtOTk0Y2QyY2U3YWNjXkEyXkFqcGc@._V1_FMjpg_UY640_.jpg" group-title="✨ Thriller movies ✨",Bloody Ballet (2018) Hindi Dubbed
 https://speedostream1.com/embed-igsxi6sznic6.html
 #EXTINF:-1 tvg-logo="https://www.studioflicks.com/movie/boo/i1rMX2HwlcyjTHExUxKGw0PkKLj.jpg" group-title="✨ Thriller movies ✨",Boo (2023)
@@ -4559,22 +4575,6 @@ https://speedostream1.com/embed-l75jsqo0my4v.html
 https://speedostream1.com/embed-twl2v8r27f4i.html
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BYzRiOWU3ZjYtMWUzNC00OTk4LWI2NDEtM2UzMjBhNzNmYTk0XkEyXkFqcGc@._V1_FMjpg_UY600_.jpg" group-title="✨ Thriller movies ✨",Bougainvillea (2024) Hindi Dubbed
 https://speedostream1.com/embed-pltz0qy6gs3y.html
-#EXTINF:-1 tvg-logo="https://d2gb25gcqep0v6.cloudfront.net/tentkotta-images/videos/thumbnails/VOU7yln6.webp" group-title="✨ Thriller movies ✨",Pogumidam Vegu Thooramillai (2024) Hindi Dubbed
-https://speedostream1.com/embed-l3tb7tjccv4v.html
-#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BZjRlMzZmYTItMDFhNS00YzlkLWFjODEtODM5YTM5YjkxMzJlXkEyXkFqcGc@._V1_FMjpg_UY710_.jpg" group-title="✨ Thriller movies ✨",Paatal Lok (2025) Season 2 (Amazon Prime)
-https://speedostream1.com/embed-yau5bo5pssd5.html
-#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BYjVmZWZkMTktODNiYS00YTYzLWE4NDAtYTgwOGFhYjc4ZGQ4XkEyXkFqcGc@._V1_FMjpg_UY600_.jpg" group-title="✨ Thriller movies ✨",The Night Agent (2025) Season 2 Hindi Dubbed (Netflix)
-https://speedostream1.com/embed-o31i8z7mgir5.html
-#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BNjk4YTdkYzgtZTFmNi00Nzc0LWJiOWItYWUzMTM4MmMzYmQ3XkEyXkFqcGc@._V1_FMjpg_UY711_.jpg" group-title="✨ Thriller movies ✨",True Detective (2015) Season 2 Hindi Dubbed (Netflix)
-https://speedostream1.com/embed-frlooeg0oo4p.html
-#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BOTgyOGQ3ZTEtMGQ0Ni00YjI1LTgxYjItOTJjMjhiZWE1YWZkXkEyXkFqcGc@._V1_FMjpg_UY710_.jpg" group-title="✨ Thriller movies ✨",The Recruit (2025) Season 2 Hindi Dubbed (Netflix)
-https://speedostream1.com/embed-hp940nuzqsw8.html
-#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BM2U4ZWQwMDEtMTcwOC00ZTZlLThhY2MtMTE1YzMzOWZkMzc1XkEyXkFqcGc@._V1_FMjpg_UY600_.jpg" group-title="✨ Thriller movies ✨",King (2026)
-https://speedostream1.com/embed-xrraxufpdcos.html
-#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMTk4NjQwYTAtMmZlOC00NTU5LWEwNmMtN2JiMGIxMjhiZDBiXkEyXkFqcGc@._V1_FMjpg_UY600_.jpg" group-title="✨ Thriller movies ✨",Squid Game (2025) Season 3 Hindi Dubbed (Netflix)
-https://speedostream1.com/embed-35bhm9n4oo8y.html
-#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BNjlhZTFkM2ItOTQ2NC00ZDQ2LWEzMmQtOTdkMzEyNWE2ZDk3XkEyXkFqcGc@._V1_FMjpg_UY710_.jpg" group-title="✨ Thriller movies ✨",True Detective (2014) Season 1 Hindi Dubbed (Netflix)
-https://speedostream1.com/embed-1qel7t5f7v8o.html
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BOWRjZTZkMjQtNjhjYS00YThjLWI3OWUtYzRhZjE3NWQxYzE5XkEyXkFqcGc@._V1_FMjpg_UY642_.jpg" group-title="✨ War movies ✨",Rise of the Conqueror (2026) Hindi Dubbed
 https://speedostream1.com/embed-5przm68r8a5t.html
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMmVhMmMxNmYtYTRkOS00NWQzLTk5ZDEtM2JhNjNjYjg0YmYxXkEyXkFqcGc@._V1_FMjpg_UY480_.jpg" group-title="✨ War movies ✨",Kurukshetra (2025) Season 1 Part 1 (Netflix)
