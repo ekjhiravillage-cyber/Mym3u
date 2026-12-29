@@ -64,6 +64,8 @@ https://prtstream-sports-channel.poonamchouhan076.workers.dev/?e7ju4jee2r3z1iz8s
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?d8a38298674a349f2dcc/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",World Cup, Besancon
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?pt6wntein063548q844w/index.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",World Championships
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?kd84hj7165bdgh43fmg3/index.m3u8
 #EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://iili.io/nk7dOkg.jpg",Macau Hou Chon vs Busan KCC Egis | BEIN SPORTS 2 [LIVE]
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8
@@ -1078,13 +1080,13 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814
 https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd
-#EXTINF:-1 tvg-id="69S4EI3A" tvg-name="Sky Sports F1" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/d/d9/Sky_Sports_F1_logo_2020.svg/1280px-Sky_Sports_F1_logo_2020.svg.png" group-title="❚█══🔴 LIVE SPORTS | STREAMX STREAM══█❚",Sky Sports F1
+#EXTINF:-1 tvg-id="F2XAWGLA" tvg-name="Sky Sports F1" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/d/d9/Sky_Sports_F1_logo_2020.svg/1280px-Sky_Sports_F1_logo_2020.svg.png" group-title="❚█══🔴 LIVE SPORTS | STREAMX STREAM══█❚",Sky Sports F1
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=0d7d09d646a2a4edd51b87563abe77a3:a1e63461298a129daa947f42cbad4aa2
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/l1pw9fzori/out/v1/68469cf8a4ba49608a0e0fab18d45aee/cenc.mpd
-#EXTINF:-1 tvg-id="Q34H16X7" tvg-name="TSN" tvg-logo="https://cdn.prod.website-files.com/5d655866b2055c7cbb5d79a1/5d7a6396e5f68d18117c7c14_tsnarticle88_1.jpg" group-title="❚█══🔴 LIVE SPORTS | STREAMX STREAM══█❚",TSN
+#EXTINF:-1 tvg-id="RS8T28TK" tvg-name="TSN" tvg-logo="https://cdn.prod.website-files.com/5d655866b2055c7cbb5d79a1/5d7a6396e5f68d18117c7c14_tsnarticle88_1.jpg" group-title="❚█══🔴 LIVE SPORTS | STREAMX STREAM══█❚",TSN
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -1316,8 +1318,6 @@ https://livestream.sunnxt.com/1893b9ab790747cb80a584873a608dcb/KochuTVB_IN_index
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=19d8a5cc002f411b89b33925acdc33e0:2a9aa7a3f69834c4f348430cc3f658bb
 https://livestream.sunnxt.com/ed4c67ad957644b69361651d9101107e/ChintuTVB_IN_index.mpd
-#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031582/1798545943517882_WFT_Promo_landscape_thumb.jpg" group-title="✨Upcoming Events✨", Upcoming - Who's Free Today??? | 29 Dec Upcoming
-https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031545/1798449347291407_ISL_Bengaluru-FC-vs-Kerala-Blasters-FC_Promo_DDT_landscape_thumb.jpg" group-title="✨Upcoming Events✨", Upcoming - MG Indian Super League 2026-27 | 29 Dec Upcoming
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031457/1798189804805382_sports_promo_landscape_thumb.jpg" group-title="✨Upcoming Events✨", Upcoming - 26 Ke Special 26 | 29 Dec Upcoming
