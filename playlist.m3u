@@ -1,7 +1,7 @@
 #EXTM3U
 #EXTM3U
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031487/1798284854700155_SuperSmash_mens_Northern_Brave_vs_Central_Stags_landscape_thumb.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", Northern Brave vs Central Stags - 30 Dec 2026  [ENG] - Men's Super Smash 2026/27
-https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive3012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798659432~acl=/*~id=68382740943176925996007870817017~hmac=e75f5ce239ef531ada534557529088aa24ed1ef4ee47dce1cdab6c8274ab4813
+https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive3012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798660037~acl=/*~id=10958730374134301068222059655073~hmac=79af9e39a3eef4cf88f40d717bfac729b0df2daf64be70356221b85d1feca607
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/PRTSTREAM/Cricket-/main/logos/vs-australia-new-zealand-s-1-d94cb44401e9.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Australia – New Zealand s-1
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?d8a38298674a349f2dcc/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/PRTSTREAM/Cricket-/main/logos/vs-australia-new-zealand-s-2-8abf03859b5a.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Australia – New Zealand s-2
@@ -24,7 +24,7 @@ https://in-mc-vod.fancode.com/mumbai/4250034_english_hls_b2f8fdeaca98600_1ta-di_
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/cricket.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Australia – New Zealand
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?d8a38298674a349f2dcc/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/au.webp" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Brisbane Roar (W) – Perth Glory (W)
-https://prtstream-sports-channel.poonamchouhan076.workers.dev/?m7ld8u4835skh4pbh471/index.m3u8
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?hju4oxh37lu90y7qqip8/index.m3u8
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HYBjbztakAAokTH?format=jpg&name=small" group-title="✨New Movies",Vrushakarma (2026) Hindi Dubbed
 https://speedostream1.com/embed-e4jh6i0d7t3t.html
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BZWJhNmU0NzEtOTU0ZC00Y2Y5LWE0M2UtYzJhYzQ0NTg4OGJmXkEyXkFqcGc@._V1_.jpg_UY725_.jpg" group-title="✨New Movies",Killer (2026) Hindi Dubbed
@@ -1067,13 +1067,13 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814
 https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd
-#EXTINF:-1 tvg-id="EVXKYT2H" tvg-name="Sky Sports F1" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/d/d9/Sky_Sports_F1_logo_2020.svg/1280px-Sky_Sports_F1_logo_2020.svg.png" group-title="❚█══🔴 LIVE SPORTS | STREAMX STREAM══█❚",Sky Sports F1
+#EXTINF:-1 tvg-id="ZPAU3NSU" tvg-name="Sky Sports F1" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/d/d9/Sky_Sports_F1_logo_2020.svg/1280px-Sky_Sports_F1_logo_2020.svg.png" group-title="❚█══🔴 LIVE SPORTS | STREAMX STREAM══█❚",Sky Sports F1
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=0d7d09d646a2a4edd51b87563abe77a3:a1e63461298a129daa947f42cbad4aa2
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/l1pw9fzori/out/v1/68469cf8a4ba49608a0e0fab18d45aee/cenc.mpd
-#EXTINF:-1 tvg-id="2WXBYIX6" tvg-name="TSN" tvg-logo="https://cdn.prod.website-files.com/5d655866b2055c7cbb5d79a1/5d7a6396e5f68d18117c7c14_tsnarticle88_1.jpg" group-title="❚█══🔴 LIVE SPORTS | STREAMX STREAM══█❚",TSN
+#EXTINF:-1 tvg-id="3Y29HKC9" tvg-name="TSN" tvg-logo="https://cdn.prod.website-files.com/5d655866b2055c7cbb5d79a1/5d7a6396e5f68d18117c7c14_tsnarticle88_1.jpg" group-title="❚█══🔴 LIVE SPORTS | STREAMX STREAM══█❚",TSN
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -1110,7 +1110,7 @@ https://in-mc-vod.fancode.com/mumbai/4250034_english_hls_b2f8fdeaca98600_1ta-di_
 #EXTINF:-1 tvg-id="northern-brave-vs-central-stags---30-dec-2026---eng----men-s-super-smash-2026-27" tvg-name="Northern Brave vs Central Stags - 30 Dec 2026  [ENG] - Men's Super Smash 2026/27" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031487/1798284854700155_SuperSmash_mens_Northern_Brave_vs_Central_Stags_landscape_thumb.jpg" group-title="❚█══🔴 LIVE SPORTS | STREAMX STREAM══█❚",Northern Brave vs Central Stags - 30 Dec 2026  [ENG] - Men's Super Smash 2026/27
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
-https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive3012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798659432~acl=/*~id=68382740943176925996007870817017~hmac=e75f5ce239ef531ada534557529088aa24ed1ef4ee47dce1cdab6c8274ab4813
+https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive3012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798660037~acl=/*~id=10958730374134301068222059655073~hmac=79af9e39a3eef4cf88f40d717bfac729b0df2daf64be70356221b85d1feca607
 #EXTINF:-1 tvg-id="194408" tvg-name="Sun TV" tvg-logo="https://sund-images.sunnxt.com/194408/1000x1000_SunTV_194408_a54b0f81-2c2a-475f-ac37-794334397024.png" group-title="❚█══🔴 SUNNXT | STREAMX STREAM══█❚",Sun TV
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -1321,15 +1321,15 @@ https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_6
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000026531/1792220168107930_Indian_Super_League_Football_Landscape_Thumb_Dated.jpg" group-title="✨Upcoming Events✨", Upcoming - MG Indian Super League 2026-27 | 30 Dec Upcoming
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251283_53175_SCO_THU_fc-web_1797426126336.jpg" group-title="✨Upcoming Events✨", Perth Scorchers vs Sydney Thunder (Big Bash League, 2026-27) | 01:45:00 PM 30-12-
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251283_53175_SCO_THU_fc-web_1797426126336.jpg" group-title="✨Upcoming Events✨", Sydney Thunder vs Perth Scorchers (Big Bash League, 2026-27) | 01:45:00 PM 30-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251695_53196_SER_WAL_fc-Web.jpg" group-title="✨Upcoming Events✨", Seven Rings vs Walton (BCB D3 Trophy T20 2026-27) | 05:30:00 PM 30-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251284_53175_STR_STA_fc-web_1797426126390.jpg" group-title="✨Upcoming Events✨", Adelaide Strikers vs Melbourne Stars (Big Bash League, 2026-27) | 01:45:00 PM 31-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251696_53196_CIB_FRT_fc-Web.jpg" group-title="✨Upcoming Events✨", Citizens Bank vs Fortune (BCB D3 Trophy T20 2026-27) | 12:00:00 PM 31-12-
-https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249885_53101_BRB_PG_fc-Web_1792223292512.jpg" group-title="✨Upcoming Events✨", Brisbane Roar vs Perth Glory (A-League 2026-27) | 02:10:00 PM 30-12-
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251696_53196_CIB_FRT_fc-Web.jpg" group-title="✨Upcoming Events✨", Citizens Bank vs Fortune (BCB D3 Trophy T20 2026-27) | 12:00:00 PM 31-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251697_53196_ACM_BLS_fc-Web.jpg" group-title="✨Upcoming Events✨", Blue Star vs ACME (BCB D3 Trophy T20 2026-27) | 05:30:00 PM 31-12-
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
