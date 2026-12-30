@@ -102,10 +102,10 @@ https://pixeldrain.dev/api/file/D9gTZLs9?download
 https://pixeldrain.dev/api/file/SyhNQGMi?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6164.png"  group-title="🎬 new 4k",Itllu Arjuna (2026) (Hindi + Telugu) Dual Audio UnCut South Movie HD ESub
 https://pixeldrain.dev/api/file/xTB3qczo?download
-#EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6162.png"  group-title="🎬 new 4k",Prahaar - The Untold Story of Ujjwal Nikam (2026) Bollywood Hindi Movie HD ESub [720p]
-https://pixeldrain.dev/api/file/uo4DxV8q?download
-#EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6161.png"  group-title="🎬 new 4k",Nayyi Navelli (2026) Bollywood Hindi Movie HD ESub [720p]
-https://pixeldrain.dev/api/file/JeGxWePr?download
+#EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6162.png"  group-title="🎬 new 4k",Prahaar - The Untold Story of Ujjwal Nikam (2026) Bollywood Hindi Movie HD ESub
+https://pixeldrain.dev/api/file/M2eP3QEG?download
+#EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6161.png"  group-title="🎬 new 4k",Nayyi Navelli (2026) Bollywood Hindi Movie HD ESub
+https://pixeldrain.dev/api/file/UTSpY2gX?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6168.png"  group-title="🎬 new 4k",Constable (2025) (Hindi + Telugu) Dual Audio UnCut South Movie HD ESub
 https://pixeldrain.dev/api/file/z9BaZ3gA?download
 #EXTINF:-1 tvg-logo="https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6167.png"  group-title="🎬 new 4k",How to Make a Killing (2026) (Hindi + English) Dual Audio Hollywood Movie BluRay HD ESub
@@ -1088,13 +1088,13 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814
 https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd
-#EXTINF:-1 tvg-id="VWK10LH2" tvg-name="Sky Sports F1" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/d/d9/Sky_Sports_F1_logo_2020.svg/1280px-Sky_Sports_F1_logo_2020.svg.png" group-title="❚█══🔴 LIVE SPORTS | STREAMX STREAM══█❚",Sky Sports F1
+#EXTINF:-1 tvg-id="TPAAVW4F" tvg-name="Sky Sports F1" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/d/d9/Sky_Sports_F1_logo_2020.svg/1280px-Sky_Sports_F1_logo_2020.svg.png" group-title="❚█══🔴 LIVE SPORTS | STREAMX STREAM══█❚",Sky Sports F1
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=0d7d09d646a2a4edd51b87563abe77a3:a1e63461298a129daa947f42cbad4aa2
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/l1pw9fzori/out/v1/68469cf8a4ba49608a0e0fab18d45aee/cenc.mpd
-#EXTINF:-1 tvg-id="BVVIFF0X" tvg-name="TSN" tvg-logo="https://cdn.prod.website-files.com/5d655866b2055c7cbb5d79a1/5d7a6396e5f68d18117c7c14_tsnarticle88_1.jpg" group-title="❚█══🔴 LIVE SPORTS | STREAMX STREAM══█❚",TSN
+#EXTINF:-1 tvg-id="TW2MK191" tvg-name="TSN" tvg-logo="https://cdn.prod.website-files.com/5d655866b2055c7cbb5d79a1/5d7a6396e5f68d18117c7c14_tsnarticle88_1.jpg" group-title="❚█══🔴 LIVE SPORTS | STREAMX STREAM══█❚",TSN
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
