@@ -1,6 +1,6 @@
 #EXTM3U
 #EXTM3U
-#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Star-epg/main/output/logos/ddsports-dd-sports-asian-open-short-track-speed-ska-a2de8f88c2ec.png",Asian Open Short Track Speed Skating Trophy
+#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Star-epg/main/output/logos/ddsports-dd-sports-khelo-india-university-games-968530426e01.png",Khelo India University Games
 #EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8
 #EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Star-epg/main/output/logos/news18bangla-news18-bangla-newsroom-live-cf6d94ed814f.png",Newsroom Live
@@ -13,25 +13,21 @@ https://jcevents.hotstar.com/bpk-tv/JS_News18Bangla/JioHotstar/JS_News18Bangla.m
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest.type=mpd
 https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd
-#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Star-epg/main/output/logos/eurosport-eurosport-big-cricket-league-ad0d1f86c406.png",Big Cricket League
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest.type=mpd
-https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-ncaaf-espn-live-college-football-958c27505159.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Live: College Football
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?970jtnv9mw71332m8g6u/index.m3u8
 #EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-iihf-tsn-1-live-2027-iihf-world-junior-cham-7aa4faf7350f.png",Live: 2027 IIHF World Junior Championship
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest.type=mpd
 https://otte-qw.live.pv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd
-#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-ncaaf-tsn-3-live-college-football-playoffs-p-092c8771d4ad.png",Live: College Football Playoffs: Pregame
+#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tsn-3-live-cfp-quarterfinal-at-the-vrb-f7665391f761.png",Live: CFP Quarterfinal at the VRBO Fiesta Bowl
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest.type=mpd
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd
-#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-tsn-4-live-raptors-game-day-66f202e0cbf2.png",Live: Raptors Game Day
+#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-tsn-4-live-nba-basketball-16488307ac2a.png",Live: NBA Basketball
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7
 #KODIPROP:inputstream=inputstream.adaptive
@@ -43,6 +39,8 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest.type=mpd
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd
+#EXTINF:-1 tvg-id="wrestling-1" tvg-logo="https://watchwrestling.re/wp-content/uploads/2024/03/Watch-AEW-Dynamite-Live-41724-–-17-April-2024.webp" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",AEW Dynamite Best of 2026 12/30/26 – 30th December 2026 [Stream 1 HD]
+https://hugh-cdn.fromthyheart.site/dailymotion/live/playlist/11.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Germany U-20 – Slovakia U-20
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?1831x8qgz241c2ljgpp7/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/nhl.jpeg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Florida – Buffalo
@@ -1093,13 +1091,13 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814
 https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd
-#EXTINF:-1 tvg-id="PXVTNOC3" tvg-name="Sky Sports F1" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/d/d9/Sky_Sports_F1_logo_2020.svg/1280px-Sky_Sports_F1_logo_2020.svg.png" group-title="❚█══🔴 LIVE SPORTS | STREAMX STREAM══█❚",Sky Sports F1
+#EXTINF:-1 tvg-id="21V1S1H8" tvg-name="Sky Sports F1" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/d/d9/Sky_Sports_F1_logo_2020.svg/1280px-Sky_Sports_F1_logo_2020.svg.png" group-title="❚█══🔴 LIVE SPORTS | STREAMX STREAM══█❚",Sky Sports F1
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=0d7d09d646a2a4edd51b87563abe77a3:a1e63461298a129daa947f42cbad4aa2
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/l1pw9fzori/out/v1/68469cf8a4ba49608a0e0fab18d45aee/cenc.mpd
-#EXTINF:-1 tvg-id="VUUJZ3A3" tvg-name="TSN" tvg-logo="https://cdn.prod.website-files.com/5d655866b2055c7cbb5d79a1/5d7a6396e5f68d18117c7c14_tsnarticle88_1.jpg" group-title="❚█══🔴 LIVE SPORTS | STREAMX STREAM══█❚",TSN
+#EXTINF:-1 tvg-id="G6QH23EE" tvg-name="TSN" tvg-logo="https://cdn.prod.website-files.com/5d655866b2055c7cbb5d79a1/5d7a6396e5f68d18117c7c14_tsnarticle88_1.jpg" group-title="❚█══🔴 LIVE SPORTS | STREAMX STREAM══█❚",TSN
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -3350,7 +3348,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/AndTVHD_MOB/WDVLive/index.mpd
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=e8fc99adc88b552a9fa41905433a09b8:8a1345c0be77a09c130e1f40bb5dceb6,40796fd55be55c63917af1f105dffc58:a060ee37308605ac1d785ced3ed9ed23,cc39a8d1e2175257bdd2c13d824f37a4:9d721d88f727d6df0531114588ca4a35,4a34b7acdc0252f5b5a7564e1b7f7a55:cf4fb146911bc5077cd66a1d51f494d6,8617f30c72615b0f931f69707c5af9ab:b801ae7991c063b57fbda6b4ec9520af
-#EXTVLCOPT:http-cookie=__hdnea__=st=1798666227~exp=1798687827~acl=/bpk-tv/ZeeAnmol_BTS/WDVLive/*~hmac=81c10c4a1c171d8d8c6148a2b2ddd3e0a18336a517be38eef1b65e16b44e1eb7
+#EXTVLCOPT:http-cookie=__hdnea__=st=1798677314~exp=1798698914~acl=/bpk-tv/ZeeAnmol_BTS/WDVLive/*~hmac=9a6762783ed5f5e12c413e7cf132fe39566f44ce2c3654388ca721ed7c53c5f4
 https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeAnmol_BTS/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="474" tvg-name="Sony Pal" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/SonyPAL.png" group-title="Entertainment",Sony Pal
 #KODIPROP:inputstream=inputstream.adaptive
@@ -7709,7 +7707,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Asianet_Movies_HD_MOB/WDVLive/index.mpd
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=c45b434f882f52719016cf7d2ef8538c:1e84a0fed1a2e416c16fa1f22649e0f1,38557b45b7ce52d6b63f10466af0dca2:9f36fa29c278390144c47a1590d9abbd,c2dc2776122a5eda83a284504830107a:607e57f7a55552d3cba407cf31adb76c,782df1bdadaf502bb3e9804ec5418c9c:92bc6be912c11a48d53751cb3106fe16,409fb50367c15b64af726ff58f52a8e8:9a28f562697f32e67a9723fa22b417ee
-#EXTVLCOPT:http-cookie=__hdnea__=st=1798666229~exp=1798687829~acl=/bpk-tv/Asianet_Movies_BTS/WDVLive/*~hmac=ff12ac880f5de2844d5aaa2bc6bb558bf2512719e9d7dcaf627441198f0a12df
+#EXTVLCOPT:http-cookie=__hdnea__=st=1798677317~exp=1798698917~acl=/bpk-tv/Asianet_Movies_BTS/WDVLive/*~hmac=4449082d05004d5a4c440b3b774e66d47e8c42e3f205ed23ef46015af57ac851
 https://jiotvpllive.cdn.jio.com/bpk-tv/Asianet_Movies_BTS/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="463" tvg-name="Discovery HD English" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/DiscoveryHDEng.png" group-title="Infotainment",Discovery HD English
 #KODIPROP:inputstream=inputstream.adaptive
@@ -8289,7 +8287,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/North_East_Live_MOB/WDVLive/index.mpd
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=0fde405bcc1f54b48231b7431cc0c63d:f107c7a664c81c4ed4d98e68f3843410,853bfdd79a44576cb81b71f79c967f44:1ed5a63d06c716638e5c2920246ddacb,cb911ef0e3175235b0be854812de7da4:6e1a2fad082118b2b8c2eef13372e83d,88863efd51b2585aae5375e2fe8b0970:dad0203063b40a1e062f2e7ca46e3dbb,43ed2b05170a554bb5325802f3dce3c2:48bb34f725b642c8217a003b1a311661
-#EXTVLCOPT:http-cookie=__hdnea__=st=1798666227~exp=1798687827~acl=/bpk-tv/ZeeTelugu_BTS/WDVLive/*~hmac=7fd09bb2f0716a18f6b00916c6e9548cfc50d8510930efaad88d24f68db38e73
+#EXTVLCOPT:http-cookie=__hdnea__=st=1798677314~exp=1798698914~acl=/bpk-tv/ZeeTelugu_BTS/WDVLive/*~hmac=aabeaeb2963da4c6b04a4616fa5b2d457c7a6dbba5208387dfad0acb796e678f
 https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeTelugu_BTS/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="639" tvg-name="Ramdhenu" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Ramdhenu.png" group-title="Assamese",Ramdhenu
 #KODIPROP:inputstream=inputstream.adaptive
@@ -8876,7 +8874,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Colors_Kannada_HD_MOB/WDVLive/index.mpd
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=ec20650df1c05eb28f27abfea9896127:a5a441ddedde99fe45403abd05acd3af,6f5a365ebad05933abf9d544f28f9a8a:eebc03ee1261f8a54778027c3e18919d,082282bb870055eea896e1442fd36722:ead1ec1c78f8e55124687987aec04db8,a472ac0cb17b59848b1e8a0b37685f5d:3a91e873c2f68b7ad8b2510146dd9d39,9b608f7ebaa85045a84ca1ad57f752cf:fb057aa26eaa860fab662ce439f7912f
-#EXTVLCOPT:http-cookie=__hdnea__=st=1798666228~exp=1798687828~acl=/bpk-tv/Maa_Movies_HD_BTS/WDVLive/*~hmac=c660a31ddcebb2b03e4c95c694f4a2faf960172200fa605a1e77a481b19bfefb
+#EXTVLCOPT:http-cookie=__hdnea__=st=1798677316~exp=1798698916~acl=/bpk-tv/Maa_Movies_HD_BTS/WDVLive/*~hmac=24c4d3fcc3612d066b6c2325ef7768bdbc48c57d4a1dd267fec974e6286c2fbd
 https://jiotvpllive.cdn.jio.com/bpk-tv/Maa_Movies_HD_BTS/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="1111" tvg-name="Star Maa Movies" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Maa_Movies.png" group-title="Telugu",Star Maa Movies
 #KODIPROP:inputstream=inputstream.adaptive
@@ -10400,7 +10398,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/India_Science_MOB/WDVLive/index.mpd
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=e90d00c5099755e7b76e7685d9c47031:e207c34a7bb96c1358f0a6d07e346cde,6c4621fc1fe05431ae86c0f164eb74c6:a4d109643ca29aee90764626e32b95a7,c100c0921e925d039164164ea00e2bde:ab9885ffd118fd27f6b3aea883b68f26,897e5520524e51fb96169f650f63c10b:b295b0d3515265476c408bb0d47376aa,97ede61584ca5b8e816b406b0e5480d6:00103156e0716aed34688d1855abec74
-#EXTVLCOPT:http-cookie=__hdnea__=st=1798666227~exp=1798687827~acl=/bpk-tv/Shemaroo_MarathiBana_BTS/WDVLive/*~hmac=14299c304ef097a7965e755d731327fb9d52fbb51d13fc336ad3262e162a65ec
+#EXTVLCOPT:http-cookie=__hdnea__=st=1798677315~exp=1798698915~acl=/bpk-tv/Shemaroo_MarathiBana_BTS/WDVLive/*~hmac=e588d0d1e35222efd8d4ec9240f16a883a899ff1668dfdc7b7ac2e862b160452
 https://jiotvpllive.cdn.jio.com/bpk-tv/Shemaroo_MarathiBana_BTS/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="1453" tvg-name="Balle Balle TV" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Balle_Balle_TV.png" group-title="Punjabi",Balle Balle TV
 #KODIPROP:inputstream=inputstream.adaptive
@@ -12278,7 +12276,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Vijay_Takkar_MOB/WDVLive/index.mpd
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=2b7d642f9131595d91c70feb015e185e:4ad82d6840af4127076475428f7a946a,e686634e3b0559e1b16e9b20984acb4a:b3a25d429f39832d3ab5ec4202bf21ee,782231e47ec45bf1b8e92378c521218d:7b76189e6a1ea691490f5443cdf8b2b6,0dcdf6830c455a82aa70d3d23a03fd2d:5006019c5cfda5ae1d338bf681e1e38f,917cb01d6ea8552ea0cbee12f97d934f:ecb9aece4b442a6506674332238fbaff
-#EXTVLCOPT:http-cookie=__hdnea__=st=1798666229~exp=1798687829~acl=/bpk-tv/Star_Movies_Select_BTS/WDVLive/*~hmac=7f4c1819ebbda4af68da7f844f45fee042af2312a8b1908b43dfc6a2d03a7a94
+#EXTVLCOPT:http-cookie=__hdnea__=st=1798677317~exp=1798698917~acl=/bpk-tv/Star_Movies_Select_BTS/WDVLive/*~hmac=6070b818698ced7620e3e648d8e384da2a8fbad0b4cd82d1f24d6481eca1d08f
 https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Movies_Select_BTS/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="3279" tvg-name="OM TV" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/OM_TV.png" group-title="English",OM TV
 #KODIPROP:inputstream=inputstream.adaptive
