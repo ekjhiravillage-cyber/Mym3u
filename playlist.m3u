@@ -7,6 +7,8 @@
 #KODIPROP:inputstream.adaptive.manifest.type=mpd
 #EXTHTTP:{"Cookie":"hdntl=exp=1797745428~acl=%2f*~id=ab405d25cbb27ddc0cda6148b5f04321~data=hdntl~hmac=a5e0d1d5dcd189151f8e575fdafab7e268e6062e353396aa773a2d75cae720c9","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
+#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://tv.assets.pressassociation.io/633c36fa-c71b-507d-becf-01925026ff37.jpg",Live Big Bash League
+https://crimson-dew-93bb.prtstream.workers.dev/?url=https%3A%2F%2Fbl.rutube.ru%2Flivestream%2F7c13a51576b9ff2601f08f5d57dd5169%2Findex.m3u8%3Fs%3DESeK2qWTROnqUU-EqdtYBw%26e%3D2075227853%26scheme%3Dhttps
 #EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Star-epg/main/output/logos/ddsports-dd-sports-elite-delhi-state-boxing-champio-4d57499de122.png",Elite Delhi State Boxing Championship
 #EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8
@@ -18,10 +20,16 @@ https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/in
 https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-espn-live-nbl-south-east-melbourne-pho-e9abbc7751ad.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",LIVE: NBL - South East Melbourne Phoenix (Round 15) vs. Illawarra Hawks
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?970jtnv9mw71332m8g6u/index.m3u8
+#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-bbl-sky-sports-cricket-live-big-bash-877c1a8f8209.png",Live: Big Bash
+https://crimson-dew-93bb.prtstream.workers.dev/?url=https%3A%2F%2Fbl.rutube.ru%2Flivestream%2F7c13a51576b9ff2601f08f5d57dd5169%2Findex.m3u8%3Fs%3DESeK2qWTROnqUU-EqdtYBw%26e%3D2075227853%26scheme%3Dhttps
+#EXTINF:-1 tvg-id="4251284" tvg-name="Adelaide Strikers Vs Melbourne Stars" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251284_53175_STR_STA_fc-app_1797426128015.jpg" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Adelaide Strikers Vs Melbourne Stars
+https://in-mc-vod.fancode.com/mumbai/4251284_english_hls_aabfe3315495512_7ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 tvg-id="4251696" tvg-name="Citizens Bank Vs Fortune" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251696_53196_CIB_FRT_fc-App.jpg" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Citizens Bank Vs Fortune
 https://in-mc-vod.fancode.com/mumbai/4251696_english_hls_33af64d1cb58752_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 tvg-id="4249886" tvg-name="Central Coast Mariners Vs Melbourne City" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249886_53101_CCM_MLC_fc-Web_1792223294793.jpg" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Central Coast Mariners Vs Melbourne City
 https://in-mc-vod.fancode.com/mumbai/4249886_english_hls_a67bcd87ce52054_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/au.webp" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Central Coast Mariners – Melbourne City
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?d8a38298674a349f2dcc/index.m3u8
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMTBkNGExNDMtOWU3NS00ZDAzLTk4ZjQtZGU2MjliY2UxM2VjXkEyXkFqcGc@._V1_FMjpg_UY640_.jpg" group-title="✨New Movies",Cosmic Samson (2026) Hindi Dubbed
 https://speedostream1.com/embed-wdwy3ssftdrt.html
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BOWM1ZmU2YzMtNGI1MC00YWZjLWJhMjctMmNiYzU3NTQ2N2JiXkEyXkFqcGc@._V1_FMjpg_UY711_.jpg" group-title="✨New Movies",Phule (2025)
