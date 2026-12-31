@@ -79,13 +79,13 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814
 https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd
-#EXTINF:-1 tvg-id="QAFWADYF" tvg-name="Sky Sports F1" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/d/d9/Sky_Sports_F1_logo_2020.svg/1280px-Sky_Sports_F1_logo_2020.svg.png" group-title="❚█══🔴 LIVE SPORTS | STREAMX STREAM══█❚",Sky Sports F1
+#EXTINF:-1 tvg-id="I80GS99O" tvg-name="Sky Sports F1" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/d/d9/Sky_Sports_F1_logo_2020.svg/1280px-Sky_Sports_F1_logo_2020.svg.png" group-title="❚█══🔴 LIVE SPORTS | STREAMX STREAM══█❚",Sky Sports F1
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=0d7d09d646a2a4edd51b87563abe77a3:a1e63461298a129daa947f42cbad4aa2
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/l1pw9fzori/out/v1/68469cf8a4ba49608a0e0fab18d45aee/cenc.mpd
-#EXTINF:-1 tvg-id="DRWEWYD6" tvg-name="TSN" tvg-logo="https://cdn.prod.website-files.com/5d655866b2055c7cbb5d79a1/5d7a6396e5f68d18117c7c14_tsnarticle88_1.jpg" group-title="❚█══🔴 LIVE SPORTS | STREAMX STREAM══█❚",TSN
+#EXTINF:-1 tvg-id="IJBTXIVM" tvg-name="TSN" tvg-logo="https://cdn.prod.website-files.com/5d655866b2055c7cbb5d79a1/5d7a6396e5f68d18117c7c14_tsnarticle88_1.jpg" group-title="❚█══🔴 LIVE SPORTS | STREAMX STREAM══█❚",TSN
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -9079,14 +9079,14 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/TEST10_HD_MOB/WDVLive/index.mpd
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=2421306ef4a87aa8537b103d7a22ffcb:e377e2dd5ed82d3c1fb6af23c9f69a64,9dde228e06765b84a8085f48dd006a58:d7a4af6bf5c237ce0618bab754d4d372,afc0d39ac6a31dbd416d21e1aaaf244f:32cb2c631f0ada1c6b5d366143d4b12b,a4fff0efc8ee5e55a958dfa6cfa5606c:2703a17188a5175b4d1bcb67f7ea9869
+#KODIPROP:inputstream.adaptive.license_key=9dde228e06765b84a8085f48dd006a58:d7aa12bdafd708df3818bab754d4d372,a4fff0efc8ee5e55a958dfa6cfa5606c:2703a17188a5175b4d1bcb67f7ea9869
 #EXTVLCOPT:http-cookie=__hdnea__=st=1798719238~exp=1798805638~acl=/*~hmac=0d9079c952a3553ef13dad34d66725d200434494f2455a1d755868db19ce93cb
 https://jiotvmblive.cdn.jio.com/bpk-tv/Sonic_Telugu_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="1243" tvg-name="Sonic Kannada" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Sonic_Kannada.png" group-title="Kannada",Sonic Kannada
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=6cf1045c66ec5b1681bbf34a0971ab86:f0c1edef4ea6b46c8ec0fe04627d8afb
+#KODIPROP:inputstream.adaptive.license_key=89f866badd285b85b81bde1ee29c2a3a:90efbd453ab5c1c76d588a3aeacc56af,febad6d4323d52fcaa0f0576d2c74db3:78211c941d5857f6c0c429dcf6ef0f8d
 #EXTVLCOPT:http-cookie=__hdnea__=st=1798719238~exp=1798805638~acl=/*~hmac=0d9079c952a3553ef13dad34d66725d200434494f2455a1d755868db19ce93cb
 https://jiotvmblive.cdn.jio.com/bpk-tv/Sonic_Kannada_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="1244" tvg-name="Nick Kannada" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Nick_Kannada.png" group-title="Kannada",Nick Kannada
@@ -9275,7 +9275,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Sonic_Bangla_MOB/WDVLive/index.mpd
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=c329e1a4429c525cad86d4346efcd68a:7c21c2f9cddaa5c084bf1d5b02fb4610
+#KODIPROP:inputstream.adaptive.license_key=222b276de3f95edfb9b0a2519e030895:1174a55d4e7dec73be83ab8aee4ec950,616f95da87b7546f92440bc74e3bb9f1:67e41f1bdfbc9718c7f2f714029ead1d
 #EXTVLCOPT:http-cookie=__hdnea__=st=1798719238~exp=1798805638~acl=/*~hmac=0d9079c952a3553ef13dad34d66725d200434494f2455a1d755868db19ce93cb
 https://jiotvmblive.cdn.jio.com/bpk-tv/Sonic_Marathi_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="1354" tvg-name="Zee Telugu HD" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeTeluguHD.png" group-title="Telugu",Zee Telugu HD
