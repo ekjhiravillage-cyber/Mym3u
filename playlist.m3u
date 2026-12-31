@@ -11,8 +11,6 @@ https://d1iwj24qiokrul.cloudfront.net/live/media/Sun_Gemini_Comedy/dash/Sun_Gemi
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=67436b18c21441679b9a4b1389776a0d:32335a5e24fddc6f84c08de0c487ca88
 https://d1iwj24qiokrul.cloudfront.net/live/media/Sun_Surya_Music/dash/Sun_Surya_Music.mpd
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-ncaaf-espn-live-college-football-958c27505159.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Live: College Football
-https://prtstream-sports-channel.poonamchouhan076.workers.dev/?970jtnv9mw71332m8g6u/index.m3u8
 #EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-sky-sports-racing-hd-live-australian-r-6565650e9bc0.png",Live: Australian Racing
 https://crimson-dew-93bb.prtstream.workers.dev/?url=https%3A%2F%2Fbl.rutube.ru%2Flivestream%2F362d68a2d5d5b48dbf23522573e64d57%2Findex.m3u8%3Fs%3D6bnWD3PZMSkhKk60sdV4sg%26e%3D2075228089%26scheme%3Dhttps
 #EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tsn-1-live-sportscentre-fe807c2f6a36.png",Live: SportsCentre
@@ -39,12 +37,10 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest.type=mpd
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd
-#EXTINF:-1 tvg-id="wrestling-1" tvg-logo="https://watchwrestling.re/wp-content/uploads/2024/03/Watch-AEW-Dynamite-Live-41724-–-17-April-2024.webp" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",AEW Dynamite Best of 2026 12/30/26 – 30th December 2026 [Stream 1 HD]
-https://hugh-cdn.fromthyheart.site/dailymotion/live/playlist/11.m3u8
-#EXTINF:-1 tvg-id="wrestling-2" tvg-logo="https://watchwrestling.re/wp-content/uploads/2024/03/Watch-AEW-Dynamite-Live-41724-–-17-April-2024.webp" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",AEW Dynamite Best of 2026 12/30/26 – 30th December 2026 [Stream 1 HD]
-https://prd.jwpltx.com/v1/jwplayer6/ping.gif?h=830593327&e=e&n=8432837156019638&aid=_&amp=0&at=1&c=-1&ccp=0&cp=0&d=0&eb=0&ed=6&emi=1ur4nft1n4mm&et=classic&i=1&lid=13i8jav1uubo&lsa=set&mt=0&pbd=1&pbr=1&pgi=ped3t1lrf3zx&ph=1&pid=KB5zFt7A&pii=0&pl=354&plc=1&pli=7yn54emiizgj&pp=hlsjs&prc=1&ps=2&pss=1&pt=Demo%20HLS&pu=https%3A%2F%2Fdjt2.com%2F&pv=8.51.22&pyc=0&s=0&sdk=0&ss=1&stc=1&stpe=0&tv=4.0.23&vb=0&vi=0&vl=90&wd=630&ab=0&cae=0&cb=1&cdid=hls-stream-player&cme=0&dd=1&flc=0&fv=&ga=0&lng=en&mk=hls&mu=https%3A%2F%2Fhugh-cdn.fromthyheart.site%2Fdailymotion%2Flive%2Fplaylist%2F11.m3u8&pbc=0&pd=2&plng=en&plt=400&pni=0&po=0&sp=0&st=60&sa=1798690619440
-#EXTINF:-1 tvg-id="wrestling-3" tvg-logo="https://watchwrestling.re/wp-content/uploads/2024/03/Watch-AEW-Dynamite-Live-41724-–-17-April-2024.webp" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",AEW Dynamite Best of 2026 12/30/26 – 30th December 2026 [Stream 4 FHD]
+#EXTINF:-1 tvg-id="wrestling-1" tvg-logo="https://watchwrestling.re/wp-content/uploads/2024/03/Watch-AEW-Dynamite-Live-41724-–-17-April-2024.webp" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",AEW Dynamite Best of 2026 12/30/26 – 30th December 2026 [Stream 4 FHD]
 https://hugh-cdn.fromthyheart.site/dailymotion/live/playlist/12.m3u8
+#EXTINF:-1 tvg-id="wrestling-2" tvg-logo="https://watchwrestling.re/wp-content/uploads/2024/03/Watch-AEW-Dynamite-Live-41724-–-17-April-2024.webp" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",AEW Dynamite Best of 2026 12/30/26 – 30th December 2026 [Stream 4 FHD]
+https://hugh-cdn.fromthyheart.site/dailymotion/live/playlist/11.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/nba.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Phoenix – Philadelphia
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?l42o36o78mbzn869qr1h/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/nba.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Utah – New York
@@ -55,8 +51,6 @@ https://prtstream-sports-channel.poonamchouhan076.workers.dev/?14kryg161qqbml4iy
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?oekgipcvhdb63fka4672/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/nba.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Golden State – Houston
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?9qctlix53q7k4ic1gp7w/index.m3u8
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Utah Utes – Miami Hurricanes
-https://prtstream-sports-channel.poonamchouhan076.workers.dev/?m072sb7dj91laliriwe0/index.m3u8
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMTBkNGExNDMtOWU3NS00ZDAzLTk4ZjQtZGU2MjliY2UxM2VjXkEyXkFqcGc@._V1_FMjpg_UY640_.jpg" group-title="✨New Movies",Cosmic Samson (2026) Hindi Dubbed
 https://speedostream1.com/embed-wdwy3ssftdrt.html
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BOWM1ZmU2YzMtNGI1MC00YWZjLWJhMjctMmNiYzU3NTQ2N2JiXkEyXkFqcGc@._V1_FMjpg_UY711_.jpg" group-title="✨New Movies",Phule (2025)
@@ -1101,13 +1095,13 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814
 https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd
-#EXTINF:-1 tvg-id="R8A1OYQC" tvg-name="Sky Sports F1" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/d/d9/Sky_Sports_F1_logo_2020.svg/1280px-Sky_Sports_F1_logo_2020.svg.png" group-title="❚█══🔴 LIVE SPORTS | STREAMX STREAM══█❚",Sky Sports F1
+#EXTINF:-1 tvg-id="U23EP5PR" tvg-name="Sky Sports F1" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/d/d9/Sky_Sports_F1_logo_2020.svg/1280px-Sky_Sports_F1_logo_2020.svg.png" group-title="❚█══🔴 LIVE SPORTS | STREAMX STREAM══█❚",Sky Sports F1
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=0d7d09d646a2a4edd51b87563abe77a3:a1e63461298a129daa947f42cbad4aa2
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/l1pw9fzori/out/v1/68469cf8a4ba49608a0e0fab18d45aee/cenc.mpd
-#EXTINF:-1 tvg-id="6ZA8E1PX" tvg-name="TSN" tvg-logo="https://cdn.prod.website-files.com/5d655866b2055c7cbb5d79a1/5d7a6396e5f68d18117c7c14_tsnarticle88_1.jpg" group-title="❚█══🔴 LIVE SPORTS | STREAMX STREAM══█❚",TSN
+#EXTINF:-1 tvg-id="PAQA1CZK" tvg-name="TSN" tvg-logo="https://cdn.prod.website-files.com/5d655866b2055c7cbb5d79a1/5d7a6396e5f68d18117c7c14_tsnarticle88_1.jpg" group-title="❚█══🔴 LIVE SPORTS | STREAMX STREAM══█❚",TSN
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
