@@ -1,7 +1,7 @@
 #EXTM3U
 #EXTM3U
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031652/1798708025713107_United_Cup_2027_day1_landscape_thumb.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", Day 1 - 1 Jan 2027 [ENG] - United Cup 2027
-https://sonyeventsglobal.akamaized.net/hls/live/2120299/Tennis_U0101/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798844063~acl=/*~id=59648874999718739794422528194723~hmac=f4901d37a5d4e0d1ba3caaf792b2c99f4de0e444e8350e19a58d4d02c7ac53ba
+https://sonyeventsglobal.akamaized.net/hls/live/2120299/Tennis_U0101/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798844669~acl=/*~id=58145757999753716296378834813881~hmac=b6b612d6a05f626884c9c491c32b48ebba89a0da4e324f1f09b6aef7f5489fae
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/PRTSTREAM/Cricket-/main/logos/fallback-melbourne-renegades-sydney-sixers-s-1-701b82e86de5.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Melbourne Renegades – Sydney Sixers s-1
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?azpjer93x9y2481v2785/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/PRTSTREAM/Cricket-/main/logos/fallback-melbourne-renegades-sydney-sixers-s-2-eb4ebf2b1139.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Melbourne Renegades – Sydney Sixers s-2
@@ -29,18 +29,6 @@ https://crimson-dew-93bb.prtstream.workers.dev/?url=https%3A%2F%2Fbl.rutube.ru%2
 #EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Star-epg/main/output/logos/ddsports-dd-sports-khelo-india-tribal-games-15a9e47d67bd.png",Khelo India Tribal Games
 #EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8
-#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Star-epg/main/output/logos/news18rajasthan-news18-rajasthan-rajasthan-live-11b76f2a5767.png",Rajasthan Live
-#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)
-#EXTHTTP:{"Cookie":"hdntl=exp=1798848074~acl=%2f*~id=afc4005e6d5c9678da10b287d1ae3cc5~data=hdntl~hmac=a36b0a999b7ae56a23436143041b6bbd61b078805a173cef165e4460e70806af","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
-https://jcevents.hotstar.com/bpk-tv/JS_News18Rajasthan/JioHotstar/JS_News18Rajasthan.m3u8
-#EXTINF:-1 tvg-id="9825964" tvg-name="Zee Business" tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Star-epg/main/output/logos/zeebusiness-zee-business-news-live-1fa9c59eacc8.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",News Live
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=000b916d60c142c0bc8720ea641b20cb:e7415817ac7a9f8c590919fc3dc6dbc1
-https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Business/dash/Zee_Business.mpd
-#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Star-epg/main/output/logos/news18odia-news18-odia-news-18-live-5ef3b17f5ec9.png",News 18 Live
-#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)
-#EXTHTTP:{"Cookie":"hdntl=exp=1798848074~acl=%2f*~id=afc4005e6d5c9678da10b287d1ae3cc5~data=hdntl~hmac=a36b0a999b7ae56a23436143041b6bbd61b078805a173cef165e4460e70806af","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
-https://jcevents.hotstar.com/bpk-tv/JS_News18Odia/JioHotstar/JS_News18Odia.m3u8
 #EXTINF:-1 tvg-id="9883901" tvg-name="Sun Gemini Comedy" tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Star-epg/main/output/logos/sungeminicomedy-sun-gemini-comedy-koruko-comedy-live-calle-530843ef8a66.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Koruko Comedy - Live Callers
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=489c249d6e4e40b6a241db1fed9214be:c17b234799eef830c894a4cfa8648ff0
@@ -143,13 +131,13 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814
 https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd
-#EXTINF:-1 tvg-id="AOCZ79PF" tvg-name="Sky Sports F1" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/d/d9/Sky_Sports_F1_logo_2020.svg/1280px-Sky_Sports_F1_logo_2020.svg.png" group-title="❚█══🔴 LIVE SPORTS | STREAMX STREAM══█❚",Sky Sports F1
+#EXTINF:-1 tvg-id="XSCL5LKC" tvg-name="Sky Sports F1" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/d/d9/Sky_Sports_F1_logo_2020.svg/1280px-Sky_Sports_F1_logo_2020.svg.png" group-title="❚█══🔴 LIVE SPORTS | STREAMX STREAM══█❚",Sky Sports F1
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=0d7d09d646a2a4edd51b87563abe77a3:a1e63461298a129daa947f42cbad4aa2
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/l1pw9fzori/out/v1/68469cf8a4ba49608a0e0fab18d45aee/cenc.mpd
-#EXTINF:-1 tvg-id="LJG4JOME" tvg-name="TSN" tvg-logo="https://cdn.prod.website-files.com/5d655866b2055c7cbb5d79a1/5d7a6396e5f68d18117c7c14_tsnarticle88_1.jpg" group-title="❚█══🔴 LIVE SPORTS | STREAMX STREAM══█❚",TSN
+#EXTINF:-1 tvg-id="XVISZOSF" tvg-name="TSN" tvg-logo="https://cdn.prod.website-files.com/5d655866b2055c7cbb5d79a1/5d7a6396e5f68d18117c7c14_tsnarticle88_1.jpg" group-title="❚█══🔴 LIVE SPORTS | STREAMX STREAM══█❚",TSN
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -190,7 +178,7 @@ https://in-mc-vod.fancode.com/mumbai/4251698_english_hls_23cdd4f5e571809_1ta-di_
 #EXTINF:-1 tvg-id="day-1---1-jan-2027--eng----united-cup-2027" tvg-name="Day 1 - 1 Jan 2027 [ENG] - United Cup 2027" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031652/1798708025713107_United_Cup_2027_day1_landscape_thumb.jpg" group-title="❚█══🔴 LIVE SPORTS | STREAMX STREAM══█❚",Day 1 - 1 Jan 2027 [ENG] - United Cup 2027
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
-https://sonyeventsglobal.akamaized.net/hls/live/2120299/Tennis_U0101/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798844063~acl=/*~id=59648874999718739794422528194723~hmac=f4901d37a5d4e0d1ba3caaf792b2c99f4de0e444e8350e19a58d4d02c7ac53ba
+https://sonyeventsglobal.akamaized.net/hls/live/2120299/Tennis_U0101/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798844669~acl=/*~id=58145757999753716296378834813881~hmac=b6b612d6a05f626884c9c491c32b48ebba89a0da4e324f1f09b6aef7f5489fae
 #EXTINF:-1 tvg-id="194408" tvg-name="Sun TV" tvg-logo="https://sund-images.sunnxt.com/194408/1000x1000_SunTV_194408_a54b0f81-2c2a-475f-ac37-794334397024.png" group-title="❚█══🔴 SUNNXT | STREAMX STREAM══█❚",Sun TV
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -401,9 +389,9 @@ https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_6
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000026531/1792220168107930_Indian_Super_League_Football_Landscape_Thumb_Dated.jpg" group-title="✨Upcoming Events✨", Upcoming - MG Indian Super League 2026-27 | 1 Jan Upcoming
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251699_53196_SER_BLS_fc-Web.jpg" group-title="✨Upcoming Events✨", Seven Rings vs Blue Star (BCB D3 Trophy T20 2026-27) | 06:15:00 PM 01-01-2027
-https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251287_53175_THU_SCO_fc-web_1797426127829.jpg" group-title="✨Upcoming Events✨", Sydney Thunder vs Perth Scorchers (Big Bash League, 2026-27) | 01:45:00 PM 02-01-2027
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251699_53196_SER_BLS_fc-Web.jpg" group-title="✨Upcoming Events✨", Seven Rings vs Blue Star (BCB D3 Trophy T20 2026-27) | 06:15:00 PM 01-01-2027
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250035_52993_MLW_WOL_fc-web.jpg" group-title="✨Upcoming Events✨", Millwall F.C. vs Wolverhampton Wanderers F.C. (EFL Championship 2026-27) | 06:00:00 PM 01-01-2027
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
@@ -419,9 +407,9 @@ https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_6
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4247743_53004_RVL_ATM_FC-Web.png" group-title="✨Upcoming Events✨", Rayo Vallecano vs Atletico de Madrid (LALIGA 2026-27) | 06:30:00 PM 02-01-2027
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249889_53101_WEL_NJ_fc-Web_1792223292705.jpg" group-title="✨Upcoming Events✨", Wellington Phoenix vs Newcastle Jets (A-League 2026-27) | 09:30:00 AM 02-01-2027
-https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251011_53025_DIR_ASF_FC-Web_1795077036911.png" group-title="✨Upcoming Events✨", Diriyah vs Al-Shabab FC (Roshn Saudi League 2026-2027) | 08:25:00 PM 02-01-2027
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249889_53101_WEL_NJ_fc-Web_1792223292705.jpg" group-title="✨Upcoming Events✨", Wellington Phoenix vs Newcastle Jets (A-League 2026-27) | 09:30:00 AM 02-01-2027
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4247746_53004_LET_VAL_FC-Web.png" group-title="✨Upcoming Events✨", Levante vs Valencia CF (LALIGA 2026-27) | 08:45:00 PM 02-01-2027
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
