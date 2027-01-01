@@ -1,7 +1,7 @@
 #EXTM3U
 #EXTM3U
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031652/1798708025713107_United_Cup_2027_day1_landscape_thumb.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", Day 1 - 1 Jan 2027 [ENG] - United Cup 2027
-https://sonyeventsglobal.akamaized.net/hls/live/2120299/Tennis_U0101/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798831347~acl=/*~id=10116199202044499793769926710196~hmac=8457cecb4ea03dd55c10845a593f63b29781d4b5d9a4dd4dc4884eec31068283
+https://sonyeventsglobal.akamaized.net/hls/live/2120299/Tennis_U0101/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798831953~acl=/*~id=34096204733067381116430177629242~hmac=2d9933cd2be573479ce6baa0b7b2a75753abad35c50d361bd0a3741fa6570423
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/PRTSTREAM/Cricket-/main/logos/fallback-melbourne-renegades-sydney-sixers-s-1-701b82e86de5.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Melbourne Renegades – Sydney Sixers s-1
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?azpjer93x9y2481v2785/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/PRTSTREAM/Cricket-/main/logos/fallback-melbourne-renegades-sydney-sixers-s-2-eb4ebf2b1139.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Melbourne Renegades – Sydney Sixers s-2
@@ -14,13 +14,15 @@ https://prtstream-sports-channel.poonamchouhan076.workers.dev/?n3af625p2we29ef9y
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest.type=mpd
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd
-#EXTINF:-1 tvg-logo="https://tv.assets.pressassociation.io/ad66b63e-31bc-5881-9cc3-b3175b4bab1c.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Live United Cup Tennis
-https://prtstream-sports-channel.poonamchouhan076.workers.dev/?0xkrzvr4l59mi1tcl89z/index.m3u8
 #EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://tv.assets.pressassociation.io/27063de3-7b82-5d6a-9536-cfcf63c534af.jpg",Live Big Bash League
 https://crimson-dew-93bb.prtstream.workers.dev/?url=https%3A%2F%2Fbl.rutube.ru%2Flivestream%2F7c13a51576b9ff2601f08f5d57dd5169%2Findex.m3u8%3Fs%3DESeK2qWTROnqUU-EqdtYBw%26e%3D2075227853%26scheme%3Dhttps
 #EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Star-epg/main/output/logos/ddsports-dd-sports-billie-jean-king-cup-tennis-087b58cae640.png",Billie Jean King Cup Tennis
 #EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8
+#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Star-epg/main/output/logos/news18odia-news18-odia-odisha-live-6a88b6562130.png",Odisha Live
+#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)
+#EXTHTTP:{"Cookie":"hdntl=exp=1798848074~acl=%2f*~id=afc4005e6d5c9678da10b287d1ae3cc5~data=hdntl~hmac=a36b0a999b7ae56a23436143041b6bbd61b078805a173cef165e4460e70806af","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
+https://jcevents.hotstar.com/bpk-tv/JS_News18Odia/JioHotstar/JS_News18Odia.m3u8
 #EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Star-epg/main/output/logos/eurosporthd-eurosport-hd-big-bash-league-cricket-933fbbc5edea.png",Big Bash League Cricket
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814
@@ -37,10 +39,10 @@ https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd
 https://crimson-dew-93bb.prtstream.workers.dev/?url=https%3A%2F%2Fbl.rutube.ru%2Flivestream%2F7c13a51576b9ff2601f08f5d57dd5169%2Findex.m3u8%3Fs%3DESeK2qWTROnqUU-EqdtYBw%26e%3D2075227853%26scheme%3Dhttps
 #EXTINF:-1 tvg-id="4251285" tvg-name="Sydney Sixers Vs Melbourne Renegades" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251285_53175_REN_SIX_fc-app_1797426126823.jpg" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Sydney Sixers Vs Melbourne Renegades
 https://in-mc-vod.fancode.com/mumbai/4251285_english_hls_f7bcc6aca390044_7ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#EXTINF:-1 tvg-id="4251698" tvg-name="Citizens Bank Vs Walton" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251698_53196_CIB_WAL_fc-App.jpg" tvg-language="English" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Citizens Bank Vs Walton
+https://in-mc-vod.fancode.com/mumbai/4251698_english_hls_23cdd4f5e571809_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/cricket.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Melbourne Renegades – Sydney Sixers
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?azpjer93x9y2481v2785/index.m3u8
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Donna Vekic (W) – Yulia Putintseva (W)
-https://prtstream-sports-channel.poonamchouhan076.workers.dev/?bnz0krk79iy7ha3cg849/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/au.webp" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Newcastle Jets (W) – Wellington Phoenix (W)
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?d8a38298674a349f2dcc/index.m3u8
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HYwnFhzawAAM51H?format=webp&name=small" group-title="✨New Movies",Alias Rukmini (2026) Hindi Dubbed
@@ -107,13 +109,13 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814
 https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd
-#EXTINF:-1 tvg-id="AEYL3LY3" tvg-name="Sky Sports F1" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/d/d9/Sky_Sports_F1_logo_2020.svg/1280px-Sky_Sports_F1_logo_2020.svg.png" group-title="❚█══🔴 LIVE SPORTS | STREAMX STREAM══█❚",Sky Sports F1
+#EXTINF:-1 tvg-id="VOZOYPSX" tvg-name="Sky Sports F1" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/d/d9/Sky_Sports_F1_logo_2020.svg/1280px-Sky_Sports_F1_logo_2020.svg.png" group-title="❚█══🔴 LIVE SPORTS | STREAMX STREAM══█❚",Sky Sports F1
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=0d7d09d646a2a4edd51b87563abe77a3:a1e63461298a129daa947f42cbad4aa2
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/l1pw9fzori/out/v1/68469cf8a4ba49608a0e0fab18d45aee/cenc.mpd
-#EXTINF:-1 tvg-id="ADFJN09M" tvg-name="TSN" tvg-logo="https://cdn.prod.website-files.com/5d655866b2055c7cbb5d79a1/5d7a6396e5f68d18117c7c14_tsnarticle88_1.jpg" group-title="❚█══🔴 LIVE SPORTS | STREAMX STREAM══█❚",TSN
+#EXTINF:-1 tvg-id="3ME6D9Q8" tvg-name="TSN" tvg-logo="https://cdn.prod.website-files.com/5d655866b2055c7cbb5d79a1/5d7a6396e5f68d18117c7c14_tsnarticle88_1.jpg" group-title="❚█══🔴 LIVE SPORTS | STREAMX STREAM══█❚",TSN
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -147,6 +149,10 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 https://in-mc-vod.fancode.com/mumbai/4251285_english_hls_f7bcc6aca390044_7ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#EXTINF:-1 tvg-id="4251698" tvg-name="ENG | Citizens Bank Vs Walton" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251698_53196_CIB_WAL_fc-App.jpg" group-title="❚█══🔴 LIVE SPORTS | STREAMX STREAM══█❚",ENG | Citizens Bank Vs Walton
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+https://in-mc-vod.fancode.com/mumbai/4251698_english_hls_23cdd4f5e571809_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 tvg-id="day-1---1-jan-2027--eng----united-cup-2027" tvg-name="Day 1 - 1 Jan 2027 [ENG] - United Cup 2027" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031652/1798708025713107_United_Cup_2027_day1_landscape_thumb.jpg" group-title="❚█══🔴 LIVE SPORTS | STREAMX STREAM══█❚",Day 1 - 1 Jan 2027 [ENG] - United Cup 2027
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -362,8 +368,6 @@ https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_6
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000026531/1792220168107930_Indian_Super_League_Football_Landscape_Thumb_Dated.jpg" group-title="✨Upcoming Events✨", Upcoming - MG Indian Super League 2026-27 | 1 Jan Upcoming
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251286_53175_HEA_HUR_fc-web_1797426126413.jpg" group-title="✨Upcoming Events✨", Brisbane Heat vs Hobart Hurricanes (Big Bash League, 2026-27) | 01:45:00 PM 01-01-2027
-https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251698_53196_CIB_WAL_fc-Web.jpg" group-title="✨Upcoming Events✨", Citizens Bank vs Walton (BCB D3 Trophy T20 2026-27) | 01:15:00 PM 01-01-2027
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251699_53196_SER_BLS_fc-Web.jpg" group-title="✨Upcoming Events✨", Seven Rings vs Blue Star (BCB D3 Trophy T20 2026-27) | 06:15:00 PM 01-01-2027
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
