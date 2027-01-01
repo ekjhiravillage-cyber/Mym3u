@@ -1,7 +1,5 @@
 #EXTM3U
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031652/1798708025713107_United_Cup_2027_day1_landscape_thumb.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", Day 1 - 1 Jan 2027 [ENG] - United Cup 2027
-https://sonyeventsglobal.akamaized.net/hls/live/2120299/Tennis_U0101/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798808977~acl=/*~id=40404878253796355676155398445379~hmac=577769c6bd8f58501efe77be8a93c3683d1f94d6369f0403e6edddd5d4d3f7c0
 #EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Star-epg/main/output/logos/ddsports-dd-sports-khel-swasthya-aur-shiksha-a779aff30fe7.png",Khel, Swasthya Aur Shiksha
 #EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8
@@ -23,6 +21,8 @@ https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd
 https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nfl-dazn-1-live-nfl-3c2b8a264b18.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Live: NFL
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?3m4pmvm21dqlb3mom85g/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nfl-espn-live-the-nfl-on-cbs-0a9beaee4358.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Live: The NFL on CBS
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?970jtnv9mw71332m8g6u/index.m3u8
 #EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-iihf-tsn-1-live-2027-iihf-world-junior-cham-7aa4faf7350f.png",Live: 2027 IIHF World Junior Championship
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d
@@ -41,22 +41,22 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest.type=mpd
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd
-#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tsn-5-live-tnf-tonight-ca8298af3c55.png",Live: TNF Tonight
+#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nfl-tsn-5-live-nfl-football-a023411476d7.png",Live: NFL Football
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest.type=mpd
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/nhl.jpeg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Utah Mammoth – Colorado
-https://prtstream-sports-channel.poonamchouhan076.workers.dev/?5cbaf36btsm895jbfxqk/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/nba.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Sacramento – Brooklyn Nets
-https://prtstream-sports-channel.poonamchouhan076.workers.dev/?l6be99nbwjmnd94uix5e/index.m3u8
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Czech Republic U-20 – Canada U-20
-https://prtstream-sports-channel.poonamchouhan076.workers.dev/?1831x8qgz241c2ljgpp7/index.m3u8
+#EXTINF:-1 tvg-id="wrestling-1" tvg-logo="https://watchwrestling.re/wp-content/uploads/2024/01/Watch-TNA-Wrestling-11124-–-11-January-2024.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",TNA Impact Wrestling 12/31/26 – 31st December 2026 [Stream 1 HD]
+https://word.onnext.site/dailymotion/live/playlist/51.m3u8
+#EXTINF:-1 tvg-id="wrestling-2" tvg-logo="https://watchwrestling.re/wp-content/uploads/2024/01/Watch-TNA-Wrestling-11124-–-11-January-2024.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",TNA Impact Wrestling 12/31/26 – 31st December 2026 [Stream 4 HD]
+https://hugh-cdn.fromthyheart.site/dailymotion/live/playlist/51.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/nhl.jpeg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Calgary – Winnipeg
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?unjjv4br5s32yqa4i68f/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/nba.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Oklahoma – Miami
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?p776x56t2m8nadkak6fb/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/nfl.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Cincinnati Bengals – Baltimore Ravens
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?kd84hj7165bdgh43fmg3/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Anastasia Zakharova (W) – Irina-Camelia Begu (W)
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?rd7jas3a8pslgjkyv8ob/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Missouri Tigers – Baylor Bears
@@ -125,13 +125,13 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814
 https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd
-#EXTINF:-1 tvg-id="R6G7VDJP" tvg-name="Sky Sports F1" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/d/d9/Sky_Sports_F1_logo_2020.svg/1280px-Sky_Sports_F1_logo_2020.svg.png" group-title="❚█══🔴 LIVE SPORTS | STREAMX STREAM══█❚",Sky Sports F1
+#EXTINF:-1 tvg-id="QSW8CYTL" tvg-name="Sky Sports F1" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/d/d9/Sky_Sports_F1_logo_2020.svg/1280px-Sky_Sports_F1_logo_2020.svg.png" group-title="❚█══🔴 LIVE SPORTS | STREAMX STREAM══█❚",Sky Sports F1
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=0d7d09d646a2a4edd51b87563abe77a3:a1e63461298a129daa947f42cbad4aa2
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/l1pw9fzori/out/v1/68469cf8a4ba49608a0e0fab18d45aee/cenc.mpd
-#EXTINF:-1 tvg-id="WWDVMAAW" tvg-name="TSN" tvg-logo="https://cdn.prod.website-files.com/5d655866b2055c7cbb5d79a1/5d7a6396e5f68d18117c7c14_tsnarticle88_1.jpg" group-title="❚█══🔴 LIVE SPORTS | STREAMX STREAM══█❚",TSN
+#EXTINF:-1 tvg-id="NOQDBRL1" tvg-name="TSN" tvg-logo="https://cdn.prod.website-files.com/5d655866b2055c7cbb5d79a1/5d7a6396e5f68d18117c7c14_tsnarticle88_1.jpg" group-title="❚█══🔴 LIVE SPORTS | STREAMX STREAM══█❚",TSN
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -359,20 +359,6 @@ https://livestream.sunnxt.com/1893b9ab790747cb80a584873a608dcb/KochuTVB_IN_index
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=19d8a5cc002f411b89b33925acdc33e0:2a9aa7a3f69834c4f348430cc3f658bb
 https://livestream.sunnxt.com/ed4c67ad957644b69361651d9101107e/ChintuTVB_IN_index.mpd
-#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031545/1798449347291407_ISL_Bengaluru-FC-vs-Kerala-Blasters-FC_Promo_DDT_landscape_thumb.jpg" group-title="✨Upcoming Events✨", Upcoming - MG Indian Super League 2026-27 | 1 Jan Upcoming
-https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
-#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031597/1798553199155339_26Ke_khaas_26_dated_landscape_thumb.jpg" group-title="✨Upcoming Events✨", Upcoming - 26 Ke Special 26 | 1 Jan Upcoming
-https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
-#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031660/1798712878558372_SL_vs_NZ_promo_landscape_thumb.jpg" group-title="✨Upcoming Events✨", Upcoming - Sri Lanka tour of New Zealand 2027 | 1 Jan Upcoming
-https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
-#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031591/1798551796294980_AO27_promo_landscape_thumb.jpg" group-title="✨Upcoming Events✨", Upcoming - Australian Open 2027 | 1 Jan Upcoming
-https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
-#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030776/1796717852920635_asia_cup_champions_india_oct_2025_landscape_thumbnail.jpg" group-title="✨Upcoming Events✨", Upcoming - Asia Cup 2027 | 1 Jan Upcoming
-https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
-#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030577/1796315713018837_AsiaCup27_promo_landscape_thumb.jpg" group-title="✨Upcoming Events✨", Upcoming - DP World Asia Cup 2027 | 1 Jan Upcoming
-https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
-#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000026531/1792220168107930_Indian_Super_League_Football_Landscape_Thumb_Dated.jpg" group-title="✨Upcoming Events✨", Upcoming - MG Indian Super League 2026-27 | 1 Jan Upcoming
-https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251285_53175_REN_SIX_fc-web_1797426126522.jpg" group-title="✨Upcoming Events✨", Melbourne Renegades vs Sydney Sixers (Big Bash League, 2026-27) | 10:30:00 AM 01-01-2027
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251286_53175_HEA_HUR_fc-web_1797426126413.jpg" group-title="✨Upcoming Events✨", Brisbane Heat vs Hobart Hurricanes (Big Bash League, 2026-27) | 01:45:00 PM 01-01-2027
