@@ -1,7 +1,7 @@
 #EXTM3U
 #EXTM3U
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031652/1798708025713107_United_Cup_2027_day1_landscape_thumb.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", Day 1 - 1 Jan 2027 [ENG] - United Cup 2027
-https://sonyeventsglobal.akamaized.net/hls/live/2120299/Tennis_U0101/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798836191~acl=/*~id=19232141704017051948376206465977~hmac=d6579e0dd1452d938a1a4789e9323d121274133f8d303182e282a73587e13981
+https://sonyeventsglobal.akamaized.net/hls/live/2120299/Tennis_U0101/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798837402~acl=/*~id=34048857406530246161074087251579~hmac=bca519c8b121bfd139b44099dc575dc66699010adfb357c8235e33c6011dcfff
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/PRTSTREAM/Cricket-/main/logos/fallback-melbourne-renegades-sydney-sixers-s-1-701b82e86de5.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Melbourne Renegades – Sydney Sixers s-1
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?azpjer93x9y2481v2785/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/PRTSTREAM/Cricket-/main/logos/fallback-melbourne-renegades-sydney-sixers-s-2-eb4ebf2b1139.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Melbourne Renegades – Sydney Sixers s-2
@@ -30,14 +30,6 @@ https://crimson-dew-93bb.prtstream.workers.dev/?url=https%3A%2F%2Fbl.rutube.ru%2
 #EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Star-epg/main/output/logos/ddsports-dd-sports-elite-delhi-state-boxing-champio-4d57499de122.png",Elite Delhi State Boxing Championship
 #EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8
-#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Star-epg/main/output/logos/news18kannada-news18-kannada-30-minutes-30-news-live-41e2a15fe555.png",30 Minutes 30 News Live
-#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)
-#EXTHTTP:{"Cookie":"hdntl=exp=1798848074~acl=%2f*~id=afc4005e6d5c9678da10b287d1ae3cc5~data=hdntl~hmac=a36b0a999b7ae56a23436143041b6bbd61b078805a173cef165e4460e70806af","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
-https://jcevents.hotstar.com/bpk-tv/JS_News18Kannada/JioHotstar/JS_News18Kannada.m3u8
-#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Star-epg/main/output/logos/news18odia-news18-odia-news-18-live-5ef3b17f5ec9.png",News 18 Live
-#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)
-#EXTHTTP:{"Cookie":"hdntl=exp=1798848074~acl=%2f*~id=afc4005e6d5c9678da10b287d1ae3cc5~data=hdntl~hmac=a36b0a999b7ae56a23436143041b6bbd61b078805a173cef165e4460e70806af","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
-https://jcevents.hotstar.com/bpk-tv/JS_News18Odia/JioHotstar/JS_News18Odia.m3u8
 #EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Star-epg/main/output/logos/eurosporthd-eurosport-hd-big-bash-league-cricket-933fbbc5edea.png",Big Bash League Cricket
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814
@@ -134,13 +126,13 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814
 https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd
-#EXTINF:-1 tvg-id="AZA55PKB" tvg-name="Sky Sports F1" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/d/d9/Sky_Sports_F1_logo_2020.svg/1280px-Sky_Sports_F1_logo_2020.svg.png" group-title="❚█══🔴 LIVE SPORTS | STREAMX STREAM══█❚",Sky Sports F1
+#EXTINF:-1 tvg-id="3MCR1P4W" tvg-name="Sky Sports F1" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/d/d9/Sky_Sports_F1_logo_2020.svg/1280px-Sky_Sports_F1_logo_2020.svg.png" group-title="❚█══🔴 LIVE SPORTS | STREAMX STREAM══█❚",Sky Sports F1
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=0d7d09d646a2a4edd51b87563abe77a3:a1e63461298a129daa947f42cbad4aa2
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/l1pw9fzori/out/v1/68469cf8a4ba49608a0e0fab18d45aee/cenc.mpd
-#EXTINF:-1 tvg-id="YOD0MB4Y" tvg-name="TSN" tvg-logo="https://cdn.prod.website-files.com/5d655866b2055c7cbb5d79a1/5d7a6396e5f68d18117c7c14_tsnarticle88_1.jpg" group-title="❚█══🔴 LIVE SPORTS | STREAMX STREAM══█❚",TSN
+#EXTINF:-1 tvg-id="PNH56LHY" tvg-name="TSN" tvg-logo="https://cdn.prod.website-files.com/5d655866b2055c7cbb5d79a1/5d7a6396e5f68d18117c7c14_tsnarticle88_1.jpg" group-title="❚█══🔴 LIVE SPORTS | STREAMX STREAM══█❚",TSN
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -185,7 +177,7 @@ https://in-mc-vod.fancode.com/mumbai/4249888_english_hls_385ce4217062855_1ta-di_
 #EXTINF:-1 tvg-id="day-1---1-jan-2027--eng----united-cup-2027" tvg-name="Day 1 - 1 Jan 2027 [ENG] - United Cup 2027" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031652/1798708025713107_United_Cup_2027_day1_landscape_thumb.jpg" group-title="❚█══🔴 LIVE SPORTS | STREAMX STREAM══█❚",Day 1 - 1 Jan 2027 [ENG] - United Cup 2027
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
-https://sonyeventsglobal.akamaized.net/hls/live/2120299/Tennis_U0101/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798836191~acl=/*~id=19232141704017051948376206465977~hmac=d6579e0dd1452d938a1a4789e9323d121274133f8d303182e282a73587e13981
+https://sonyeventsglobal.akamaized.net/hls/live/2120299/Tennis_U0101/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798837402~acl=/*~id=34048857406530246161074087251579~hmac=bca519c8b121bfd139b44099dc575dc66699010adfb357c8235e33c6011dcfff
 #EXTINF:-1 tvg-id="194408" tvg-name="Sun TV" tvg-logo="https://sund-images.sunnxt.com/194408/1000x1000_SunTV_194408_a54b0f81-2c2a-475f-ac37-794334397024.png" group-title="❚█══🔴 SUNNXT | STREAMX STREAM══█❚",Sun TV
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -467,6 +459,8 @@ https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_6
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/ATP-250---Brisbane-2027-old-.png" group-title="✨Upcoming Events✨", ATP 250 - Brisbane International Presented by ANZ 2027 vs Brisbane (ATP 250 - Brisbane 2027) | 03:00:00 PM 04-01-2027
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4247738_53004_RB_ALA_FC-Web.png" group-title="✨Upcoming Events✨", Real Betis vs Deportivo Alaves (LALIGA 2026-27) | 01:30:00 AM 05-01-2027
+https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
+#EXTINF:-1 tvg-logo="https://images.fancode.com/aig/match/v1797164445601/4251643_CASACARDS_APP.png" group-title="✨Upcoming Events✨", Leganes vs RC Celta Fortuna (LALIGA Hypermotion 2026-27) | 11:30:00 PM 04-01-2027
 https://github.com/poonamchouhan54/love-/raw/refs/heads/main/km_20260620_1440p_60f_20260620_202510.mp4
 #EXTINF:-1 group-title="Sports" tvg-logo="https://play-lh.googleusercontent.com/er4ksK8s_fxjt_TM-mtCKsxi6PU7JZ7JA3jR5z0t0XvL2nBcI5aqQYkrjw8IAklO_Nip1CnXDd6gd92GeoJwdg",PGA Tour
 https://dbrb49pjoymg4.cloudfront.net/10001/99991281/hls/playlist.m3u8?ads.xumo_channelId=99991281
@@ -2225,7 +2219,7 @@ https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_BHARAT/dash/Zee_BHARAT.mpd
 https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Bihar_Jharkhand/dash/Zee_Bihar_Jharkhand.mpd
 #EXTINF:-1 tvg-id="9624887" tvg-name="Zee Biskope" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/bb424c74bfd54392a86b4a343996b6d5/version/0" group-title="Entertainment",Zee Biskope
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=69f36f864cb242c28ff5fee33de3491b:7f6e0230332ba77ac555525b52cfcf57
+#KODIPROP:inputstream.adaptive.license_key=69f36f864cb242c28ff5fee33de3491b:1588ea7d6482aa07f31864a2b58ffe88
 https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Biskope/dash/Zee_Biskope.mpd
 #EXTINF:-1 tvg-id="9825964" tvg-name="Zee Business" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/0eee91d012274ebd863d40ddfb7e497d/version/0" group-title="Entertainment",Zee Business
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
