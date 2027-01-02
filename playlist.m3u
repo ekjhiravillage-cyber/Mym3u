@@ -1,7 +1,7 @@
 #EXTM3U
 #EXTM3U
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031654/1798708831331811_United_Cup_2027_day2_live_landscape_thumb.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨", Day 2 - 2 Jan 2027 [ENG] - United Cup 2027
-https://sonyeventsglobal.akamaized.net/hls/live/2120300/Tennis_U0101/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798922809~acl=/*~id=89094706305422298927777789748656~hmac=4a481f5bf7a0242bea072c871a119d110956b78ca0eb3f7fd753d6d7c214fc29
+https://sonyeventsglobal.akamaized.net/hls/live/2120300/Tennis_U0101/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798923416~acl=/*~id=18463996764598726321026489930522~hmac=e6ee888fd0af65cf2f511375b6b6e521ba5fcbf3ee932447d4241560cd84b495
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/PRTSTREAM/Cricket-/main/logos/fallback-sydney-thunder-perth-scorchers-s-1-b5cda32acf21.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Sydney Thunder – Perth Scorchers s-1
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?azpjer93x9y2481v2785/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/PRTSTREAM/Cricket-/main/logos/fallback-sydney-thunder-perth-scorchers-s-2-280e76ded041.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Sydney Thunder – Perth Scorchers s-2
@@ -71,6 +71,10 @@ https://prtstream-sports-channel.poonamchouhan076.workers.dev/?69dj0v071m8069def
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?rr23clka2be0uk1p5se6/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Adelaide 36ers – SE Melbourne Phoenix
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?03dxb1p7li9rqhiiv10l/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Livesx/main/myimg/au.webp" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Sydney – Brisbane Roar
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?d8a38298674a349f2dcc/index.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflWrcis31efacM8R_JLv6YHRC-GND9ctj1vbe184ZQOvOd2V4heknEsuo&s=10" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",World Cup, Kranjska Gora
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?m7ld8u4835skh4pbh471/index.m3u8
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BNjk1NjAxMDgtOGU5Yi00MWE5LWFmYjUtMzNmMGM0YmRlZTgxXkEyXkFqcGc@._V1_FMjpg_UY600_.jpg" group-title="✨New Movies",All the Truth in My Lies (2026) Season 1 Hindi Dubbed (Netflix)
 https://speedostream1.com/embed-qobrc8c2zupm.html
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BNzMzNzE5ZWUtZDJmNC00MWJlLWE4ZTAtYWFjZWFmYTk5NGJjXkEyXkFqcGc@._V1_FMjpg_UY684_.jpg" group-title="✨New Movies",Final Table (2026) Season 1 Hindi Dubbed
@@ -135,13 +139,13 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814
 https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd
-#EXTINF:-1 tvg-id="CP10S1L1" tvg-name="Sky Sports F1" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/d/d9/Sky_Sports_F1_logo_2020.svg/1280px-Sky_Sports_F1_logo_2020.svg.png" group-title="❚█══🔴 LIVE SPORTS | STREAMX STREAM══█❚",Sky Sports F1
+#EXTINF:-1 tvg-id="EYMUN44L" tvg-name="Sky Sports F1" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/d/d9/Sky_Sports_F1_logo_2020.svg/1280px-Sky_Sports_F1_logo_2020.svg.png" group-title="❚█══🔴 LIVE SPORTS | STREAMX STREAM══█❚",Sky Sports F1
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=0d7d09d646a2a4edd51b87563abe77a3:a1e63461298a129daa947f42cbad4aa2
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/l1pw9fzori/out/v1/68469cf8a4ba49608a0e0fab18d45aee/cenc.mpd
-#EXTINF:-1 tvg-id="01034NST" tvg-name="TSN" tvg-logo="https://cdn.prod.website-files.com/5d655866b2055c7cbb5d79a1/5d7a6396e5f68d18117c7c14_tsnarticle88_1.jpg" group-title="❚█══🔴 LIVE SPORTS | STREAMX STREAM══█❚",TSN
+#EXTINF:-1 tvg-id="I3HQO3CB" tvg-name="TSN" tvg-logo="https://cdn.prod.website-files.com/5d655866b2055c7cbb5d79a1/5d7a6396e5f68d18117c7c14_tsnarticle88_1.jpg" group-title="❚█══🔴 LIVE SPORTS | STREAMX STREAM══█❚",TSN
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -182,7 +186,7 @@ https://in-mc-vod.fancode.com/mumbai/4249890_english_hls_dc3b6379366787_1ta-di_h
 #EXTINF:-1 tvg-id="day-2---2-jan-2027--eng----united-cup-2027" tvg-name="Day 2 - 2 Jan 2027 [ENG] - United Cup 2027" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031654/1798708831331811_United_Cup_2027_day2_live_landscape_thumb.jpg" group-title="❚█══🔴 LIVE SPORTS | STREAMX STREAM══█❚",Day 2 - 2 Jan 2027 [ENG] - United Cup 2027
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
-https://sonyeventsglobal.akamaized.net/hls/live/2120300/Tennis_U0101/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798922809~acl=/*~id=89094706305422298927777789748656~hmac=4a481f5bf7a0242bea072c871a119d110956b78ca0eb3f7fd753d6d7c214fc29
+https://sonyeventsglobal.akamaized.net/hls/live/2120300/Tennis_U0101/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798923416~acl=/*~id=18463996764598726321026489930522~hmac=e6ee888fd0af65cf2f511375b6b6e521ba5fcbf3ee932447d4241560cd84b495
 #EXTINF:-1 tvg-id="194408" tvg-name="Sun TV" tvg-logo="https://sund-images.sunnxt.com/194408/1000x1000_SunTV_194408_a54b0f81-2c2a-475f-ac37-794334397024.png" group-title="❚█══🔴 SUNNXT | STREAMX STREAM══█❚",Sun TV
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -12674,7 +12678,7 @@ https://speedostream1.com/embed-l2igqm742wli.html
 #EXTINF:-1 tvg-logo="https://ingfree.website/ib/ukUc9kwiDV.jpg" group-title="✨ Hot series ✨",Imarti (2026) Season 1 Episode 1 (Chill Originals)
 https://speedostream1.com/embed-6n8yr40298lw.html
 #EXTINF:-1 tvg-id="1090561236_ENG" tvg-name="Day 2 - 2 Jan 2027 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031654/1798708831331811_United_Cup_2027_day2_live_landscape_thumb.jpg" group-title="🇧🇩BD User",Day 2 - 2 Jan 2027 [ENG]
-https://sonyeventsglobal.akamaized.net/hls/live/2120300/Tennis_U0101/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798919778~acl=/*~id=38318630826059091486075599343631~hmac=1e2883bb95ff72866c8ed686cda39e7b91ecf7d7f8c45122d29bf808be7e002f
+https://sonyeventsglobal.akamaized.net/hls/live/2120300/Tennis_U0101/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798922809~acl=/*~id=89094706305422298927777789748656~hmac=4a481f5bf7a0242bea072c871a119d110956b78ca0eb3f7fd753d6d7c214fc29
 #EXTINF:-1 tvg-id="019de785-3984-7c6c-b734-30d6bb22b3b8" tvg-name="Ananda TV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_fb867854a7203c153946b83ab4e972e6_playmist_ananda_tv_400x400.jpg" group-title="🇧🇩BD User",Ananda TV
 https://tvsen6.aynaott.com/LeUAsthsyhAsdfdBf/index.m3u8
 #EXTINF:-1 tvg-id="019de785-396e-7c75-b530-cb197f010279" tvg-name="Asian TV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_a5ac9561e182c07073e46bc30b3c8cab_playmist_asian_tv.png" group-title="🇧🇩BD User",Asian TV
